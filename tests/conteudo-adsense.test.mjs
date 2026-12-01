@@ -102,7 +102,12 @@ check("Kung Fu Castle is in the menu but still noindex and out of the sitemap", 
 check("every game page has complete og:* (type, siteName, locale) and an og:image route", () => {
   for (const slug of JOGOS) {
     const src = semComentarios(source(`src/app/[locale]/jogos/${slug}/page.js`));
-    assert.match(src, /openGraph: \{\s*type: "website",\s*siteName: siteName\(locale\),\s*locale: isPt \? "pt_BR" : "en_US",/, slug);
+    // Cada chave conferida dentro do bloco openGraph, em qualquer ordem.
+    const og = src.match(/openGraph: \{([\s\S]*?)\n    \},/);
+    assert.ok(og, `${slug}: sem bloco openGraph`);
+    assert.match(og[1], /type: "website"/, slug);
+    assert.match(og[1], /siteName: siteName\(locale\)/, slug);
+    assert.match(og[1], /locale: isPt \? "pt_BR" : "en_US"/, slug);
     assert.ok(
       fs.existsSync(repoPath(`src/app/[locale]/jogos/${slug}/opengraph-image.js`)),
       `${slug} sem opengraph-image (WhatsApp sem prévia)`
