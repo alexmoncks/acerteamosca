@@ -11,10 +11,10 @@ export async function generateMetadata({ params }) {
   return {
     title: isPt
       ? "Wordle em Português — Jogue Grátis Online | Acerte a Mosca"
-      : "Wordle in Portuguese — Play Free Online | Nailed The Fly",
+      : "Wordle Online — Play Free | Nailed The Fly",
     description: isPt
       ? "Jogue Wordle em português! Adivinhe a palavra de 5 letras em 6 tentativas. Jogo online grátis sem download, funciona no celular e computador."
-      : "Play Wordle in Portuguese! Guess the 5-letter word in 6 tries. Free online game, no download, works on mobile and desktop.",
+      : "Play Wordle online! Guess the 5-letter English word in 6 tries, with a new word every match. Free online game, no download, works on mobile and desktop.",
     keywords: isPt
       ? ["wordle português", "wordle brasileiro", "wordle online", "jogo de palavras", "adivinhar palavra"]
       : ["wordle portuguese", "wordle brazilian", "wordle online", "word game", "guess the word"],
@@ -23,7 +23,7 @@ export async function generateMetadata({ params }) {
       type: "website",
       siteName: siteName(locale),
       locale: isPt ? "pt_BR" : "en_US",
-      title: isPt ? "Wordle em Português - Jogue Grátis" : "Wordle in Portuguese - Play Free",
+      title: isPt ? "Wordle em Português - Jogue Grátis" : "Wordle Online - Play Free",
       description: isPt
         ? "Adivinhe a palavra de 5 letras em 6 tentativas! Jogo online grátis."
         : "Guess the 5-letter word in 6 tries! Free online game.",
@@ -42,7 +42,7 @@ function buildJsonLd(locale) {
     name: "Wordle BR",
     description: isPt
       ? "Jogue Wordle em português! Adivinhe a palavra de 5 letras em 6 tentativas."
-      : "Play Wordle in Portuguese! Guess the 5-letter word in 6 tries.",
+      : "Play Wordle online! Guess the 5-letter English word in 6 tries.",
     url: isPt
       ? "https://acerteamosca.com.br/jogos/wordle"
       : "https://nailedthefly.com/jogos/wordle",
@@ -104,12 +104,12 @@ const content = {
   en: {
     title: "About Wordle BR",
     intro:
-      "Wordle is the word-guessing puzzle that took the world by storm. Your mission: find a hidden 5-letter word in 6 tries. Each guess reveals which letters are in the right position, which exist in the word but elsewhere, and which are not part of the answer. This Brazilian Portuguese version follows the same rules with a curated Portuguese dictionary.",
+      "Wordle is the word-guessing puzzle that took the world by storm. Your mission: find a hidden 5-letter word in 6 tries. Each guess reveals which letters are in the right position, which exist in the word but elsewhere, and which are not part of the answer. On this English page you play with English words; the Portuguese version, on the Brazilian site, uses its own word list.",
     details: [
       {
         summary: "How to play",
         body: [
-          "Type a valid 5-letter Portuguese word and submit. Letters turn green when correctly placed, yellow when present but in the wrong position, and gray when not in the word at all.",
+          "Type a valid 5-letter English word and submit. Letters turn green when correctly placed, yellow when present but in the wrong position, and gray when not in the word at all.",
           "Use each round of feedback to narrow down the answer. You have six attempts before the word reveals itself. Words are written without accents, so just type the letters. Every match draws a new word, so you can play as many rounds as you like without waiting for the next day.",
         ],
       },
@@ -123,15 +123,15 @@ const content = {
       {
         summary: "Tips and strategies",
         body: [
-          "Start with vowel-rich words with no repeated letters, like AUDIO, IDEAL or MEIGA to quickly filter common letters. Avoid repeating letters in early tries to maximize the information you extract from each attempt.",
-          "Once you know two or three correct letters, think of high-frequency Portuguese words: AGORA, MUNDO, PORTA, NOITE are strong candidates. Use the second guess to test consonants completely different from your first. And remember position matters — a yellow tile in slot two is NOT in slot two of the answer.",
+          "Start with words that have no repeated letters and several common vowels and consonants, like RAISE, SLATE or CRANE, to quickly filter common letters. Avoid repeating letters in early tries to maximize the information you extract from each attempt.",
+          "Once you know two or three correct letters, think of common everyday words that fit them, such as WATER, HOUSE, PLANT or LIGHT. Use the second guess to test consonants completely different from your first. And remember position matters — a yellow tile in slot two is NOT in slot two of the answer.",
         ],
       },
       {
         summary: "Origin of the game",
         body: [
           "Wordle was created in 2021 by Welsh software engineer Josh Wardle as a gift for his partner, a word-game enthusiast. He launched it on a simple personal site, and by January 2022 it had millions of daily players.",
-          "The New York Times acquired the game that same month for a low-seven-figure sum. The phenomenon spawned hundreds of language adaptations and clones worldwide. Wordle BR is the Brazilian-Portuguese take on the format, keeping the original rules but using a curated Portuguese dictionary focused on everyday vocabulary spoken in Brazil today — no archaic terms or obscure regionalisms.",
+          "The New York Times acquired the game that same month for a low-seven-figure sum. The phenomenon spawned hundreds of language adaptations and clones worldwide. Wordle BR was born as the Brazilian-Portuguese take on the format, with a curated list of everyday Brazilian words; this English page keeps the same rules with a list of common English words.",
         ],
       },
     ],
