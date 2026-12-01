@@ -74,21 +74,21 @@ const content = {
       {
         summary: "Como jogar",
         body: [
-          "O objetivo é simples: não deixe a bola passar pela sua paddle. Cada vez que o adversário perde a bola, você marca um ponto. O primeiro a chegar à pontuação limite vence a partida. No modo solo você enfrenta a CPU, que vai ficando mais esperta conforme o tempo avança.",
-          "No multiplayer online, você entra em uma sala e aguarda um oponente. A bola começa devagar e acelera a cada rebatida, tornando o jogo cada vez mais frenético. O controle da paddle é vertical — sobe e desce para interceptar a trajetória da bola antes que ela escape.",
+          "O objetivo é simples: não deixe a bola passar pela sua raquete. Cada vez que o adversário perde a bola, você marca um ponto, e vence quem chegar a 10 pontos primeiro. No modo solo você enfrenta a CPU, escolhendo antes entre fácil, médio e difícil: no difícil, ela se mexe mais rápido, reage de mais longe e erra menos.",
+          "As raquetes ficam na horizontal, uma embaixo e outra em cima da tela, e andam para os lados para interceptar a bola. A bola começa devagar e acelera a cada rebatida, tornando o jogo cada vez mais frenético. No multiplayer online, você cria uma sala ou entra na de outra pessoa com o código e joga em tempo real.",
         ],
       },
       {
         summary: "Controles",
         body: [
-          "No computador, use as teclas de seta para cima e para baixo, ou W e S, para mover sua paddle. No celular ou tablet, arraste o dedo verticalmente na tela — a paddle acompanha o movimento do seu toque.",
+          "No computador, contra a CPU, use A e D para mover a raquete para os lados e S para sacar. No modo local, para dois no mesmo teclado, o segundo jogador usa ← e → e saca com ↑. No online, cada um joga no próprio aparelho com ← e → e saca com ↑. No celular ou tablet aparecem três botões na tela: ◀ e ▶ movem a raquete e ▲ saca.",
           "O jogo responde rápido, então treine a antecipação: o segredo não é reagir quando a bola já chegou perto, mas sim se posicionar antes.",
         ],
       },
       {
         summary: "Dicas e estratégias",
         body: [
-          "Antecipar a trajetória da bola é mais importante do que ter reflexo rápido — observe a direção logo depois de cada rebatida para já ir se posicionando. Acertar a bola na borda superior ou inferior da paddle muda o ângulo de saída: isso confunde o oponente e cria aberturas difíceis de cobrir. No multiplayer, varie o ritmo e finque as paradas em vez de só defender — um movimento brusco pode fazer o oponente errar. Mantenha a paddle centralizada quando a bola estiver no lado do adversário; assim você cobre mais área.",
+          "Antecipar a trajetória da bola é mais importante do que ter reflexo rápido — observe a direção logo depois de cada rebatida para já ir se posicionando. O ponto da raquete em que a bola bate define o ângulo: no centro ela volta reta, nas pontas sai inclinada para o lado. Rebater com a ponta confunde o oponente e cria aberturas difíceis de cobrir. Como a bola acelera a cada rebatida, ralis longos ficam perigosos para os dois lados. Mantenha a raquete centralizada quando a bola estiver no lado do adversário; assim você cobre mais área.",
         ],
       },
       {
@@ -108,21 +108,21 @@ const content = {
       {
         summary: "How to play",
         body: [
-          "The goal is straightforward: don't let the ball slip past your paddle. Every time your opponent misses the ball, you score a point. The first player to reach the score limit wins. In solo mode you face the CPU, which gets progressively trickier over time.",
-          "In online multiplayer, you join a room and wait for an opponent. The ball starts slow and speeds up with each hit, making the game increasingly frantic. Your paddle moves vertically — up and down — to intercept the ball before it escapes past your side.",
+          "The goal is straightforward: don't let the ball slip past your paddle. Every time your opponent misses the ball, you score a point, and the first to 10 points wins. In solo mode you face the CPU, choosing easy, medium or hard first: on hard it moves faster, reacts from further away and misses less.",
+          "The paddles are horizontal, one at the bottom and one at the top of the screen, and slide sideways to intercept the ball. The ball starts slow and speeds up with each hit, making the game increasingly frantic. In online multiplayer you create a room or join someone else's with the code and play in real time.",
         ],
       },
       {
         summary: "Controls",
         body: [
-          "On desktop, use the Up and Down arrow keys, or W and S, to move your paddle. On mobile or tablet, drag your finger vertically on the screen — the paddle follows your touch movement.",
+          "On desktop, against the CPU, use A and D to slide your paddle sideways and S to serve. In local mode, for two on one keyboard, the second player uses ← and → and serves with ↑. Online, each player uses ← and → on their own device and serves with ↑. On mobile or tablet three on-screen buttons appear: ◀ and ▶ move the paddle and ▲ serves.",
           "The game responds quickly, so practice anticipation: the secret is not to react when the ball is already close, but to position yourself before it arrives.",
         ],
       },
       {
         summary: "Tips and strategies",
         body: [
-          "Anticipating the ball's trajectory matters more than raw reflexes — watch the direction right after each hit and start moving before the ball is halfway across. Hitting the ball with the edge of your paddle changes the exit angle, which confuses opponents and creates hard-to-cover openings. In multiplayer, vary your rhythm instead of playing a purely defensive game — a sudden move can force an opponent's mistake. Keep your paddle centered when the ball is on your opponent's side so you cover the most ground.",
+          "Anticipating the ball's trajectory matters more than raw reflexes — watch the direction right after each hit and start moving before the ball is halfway across. Where the ball hits your paddle sets the angle: the centre sends it back straight, the ends send it off sideways. Hitting with the end of the paddle confuses opponents and creates hard-to-cover openings. Since the ball speeds up with every hit, long rallies get dangerous for both sides. Keep your paddle centered when the ball is on your opponent's side so you cover the most ground.",
         ],
       },
       {

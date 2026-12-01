@@ -75,7 +75,7 @@ const content = {
         summary: "Como jogar",
         body: [
           "O tabuleiro tem 4×4 casas preenchidas por blocos numerados. Você move todos os blocos ao mesmo tempo: ao pressionar uma seta, todos deslizam naquela direção. Quando dois blocos de mesmo número se encontram, eles somam e formam um único bloco de valor dobrado. A cada jogada um novo bloco — de valor 2 ou 4 — aparece em uma posição aleatória vazia.",
-          "O jogo termina quando o tabuleiro fica completamente lotado e não há mais nenhuma combinação possível. No modo corrida multiplayer online, a batalha é contra outros jogadores em tempo real: quem chegar ao 2048 primeiro vence. Raciocínio rápido e planejamento de dois ou três movimentos à frente fazem toda a diferença.",
+          "No modo solo, formar o bloco 2048 encerra a partida com vitória; antes disso, ela termina em derrota se o tabuleiro ficar lotado sem nenhuma combinação possível. No modo corrida multiplayer online, a batalha é contra outra pessoa em tempo real: quem chegar ao 2048 primeiro vence, e quem ficar sem movimentos antes perde. Raciocínio rápido e planejamento de dois ou três movimentos à frente fazem toda a diferença.",
         ],
       },
       {
@@ -110,7 +110,7 @@ const content = {
         summary: "How to play",
         body: [
           "The board is a 4×4 grid filled with numbered tiles. Every move slides all tiles simultaneously in the chosen direction. When two tiles of the same number collide, they merge into one tile with double the value. After every move, a new tile — worth 2 or 4 — spawns at a random empty cell.",
-          "The game ends when the board is completely full and no merges are possible. In online multiplayer race mode, the first player to reach the 2048 tile wins. Planning two or three moves ahead and keeping the board organized separates the champions from the also-rans.",
+          "In solo mode, making the 2048 tile ends the match with a win; before that, it ends in a loss if the board fills up with no merge possible. In online multiplayer race mode you face another person in real time: the first to reach 2048 wins, and whoever runs out of moves first loses. Planning two or three moves ahead and keeping the board organized separates the champions from the also-rans.",
         ],
       },
       {

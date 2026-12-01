@@ -74,14 +74,14 @@ const content = {
       {
         summary: "Como jogar",
         body: [
-          "O jacaré começa na parte de baixo da tela. O percurso tem duas fases: primeiro você cruza três faixas de rua com carros passando em velocidades diferentes. Depois enfrenta o rio, onde precisa pular em troncos e tartarugas em movimento para não cair na água. O objetivo é chegar a uma das casinhas no topo da tela.",
-          "Se todos os espaços das casinhas forem ocupados, a fase avança e a velocidade dos obstáculos aumenta. Carros causam morte por colisão direta. Cair na água sem estar em cima de um tronco ou tartaruga também elimina o jacaré. Atenção: algumas tartarugas afundam periodicamente — pular nelas no momento errado é armadilha certa.",
+          "O jacaré começa na parte de baixo da tela. O percurso tem duas partes: primeiro você cruza cinco faixas de rua — carro, caminhão, moto, outro carro e ônibus — com veículos em velocidades e sentidos diferentes. Depois enfrenta o rio, onde precisa pular em troncos e tartarugas em movimento para não cair na água. O objetivo é chegar a uma das cinco casinhas no topo da tela, e cada vida tem 30 segundos para isso (25 a partir da fase 4).",
+          "Quando as cinco casinhas estão ocupadas, a fase avança e a velocidade dos obstáculos aumenta. Ser atropelado, cair na água, entrar numa casinha já ocupada ou deixar o tempo acabar custa uma vida. Você começa com três e ganha uma vida extra a cada 1.000 pontos, até o máximo de cinco. Atenção: uma das fileiras de tartarugas afunda de tempos em tempos — elas piscam antes — e, a partir da fase 2, a ponta de alguns troncos leva um jacaré inimigo.",
         ],
       },
       {
         summary: "Controles",
         body: [
-          "No computador, use as teclas de seta — cima, baixo, esquerda e direita — para mover o jacaré uma casa por vez em cada direção. Cada pressionamento equivale a um salto. No celular ou tablet, deslize o dedo (swipe) na direção desejada ou use o D-pad virtual exibido na tela.",
+          "No computador, use as setas ou W, A, S e D para mover o jacaré uma casa por vez em cada direção; cada toque na tecla é um salto, e P pausa o jogo. No celular ou tablet, use o direcional virtual que aparece na tela.",
           "Movimentos precisos e no timing certo são mais importantes do que velocidade bruta. O jacaré não anda — ele salta de posição em posição, então planeje cada salto com cuidado.",
         ],
       },
@@ -96,7 +96,7 @@ const content = {
         summary: "Origem do jogo",
         body: [
           "O Jogo do Jacaré é inspirado no Frogger, criado pela Konami em 1981 sob a liderança de Akira Hashimoto. Frogger foi um dos primeiros jogos arcade a introduzir a mecânica de 'atravessar lanes' com obstáculos em velocidades distintas — um conceito tão simples quanto genial que deu origem a um gênero inteiro.",
-          "Frogger vendeu mais de 20 milhões de cabinetes de fliperama e inspirou incontáveis derivados ao longo das décadas, incluindo o hit mobile Crossy Road (2014). A versão do Jacaré traz essa mecânica clássica com identidade brasileira, oferecendo o mesmo desafio atemporal de reflexo e planejamento que você pode jogar online grátis no navegador hoje.",
+          "Frogger inspirou incontáveis derivados ao longo das décadas, incluindo o sucesso de celular Crossy Road (2014). A versão do Jacaré traz essa mecânica clássica com identidade brasileira, oferecendo o mesmo desafio de reflexo e planejamento que você pode jogar online grátis no navegador hoje.",
         ],
       },
     ],
@@ -109,14 +109,14 @@ const content = {
       {
         summary: "How to play",
         body: [
-          "The crocodile starts at the bottom of the screen. The journey has two phases: first, cross three lanes of road traffic with cars zooming past at different speeds. Then tackle the river, where you must hop on moving logs and turtles without falling into the water. The goal is to land safely in one of the homes at the top of the screen.",
-          "Once all home slots are filled, the level advances and obstacles move faster. Cars kill on direct collision. Falling into the water without standing on a log or turtle also ends your run. Watch out: some turtles periodically submerge — jumping on them at the wrong moment is a guaranteed trap.",
+          "The crocodile starts at the bottom of the screen. The journey has two parts: first, cross five road lanes — car, truck, motorbike, another car and bus — with traffic at different speeds and in both directions. Then tackle the river, where you must hop on moving logs and turtles without falling into the water. The goal is to reach one of the five homes at the top of the screen, and each life has 30 seconds to do it (25 from stage 4).",
+          "Once all five homes are filled, the stage advances and obstacles move faster. Getting hit, falling into the water, jumping into a home that is already taken or running out of time costs a life. You start with three and earn an extra life every 1,000 points, up to a maximum of five. Watch out: one row of turtles dives from time to time — they blink first — and from stage 2 the end of some logs carries an enemy alligator.",
         ],
       },
       {
         summary: "Controls",
         body: [
-          "On desktop, use the arrow keys — up, down, left, right — to move the croc one cell at a time in each direction. Each keypress equals one jump. On mobile or tablet, swipe in the desired direction or use the on-screen virtual D-pad.",
+          "On desktop, use the arrow keys or W, A, S and D to move the croc one cell at a time in each direction; each keypress is one jump, and P pauses the game. On mobile or tablet, use the virtual joystick shown on screen.",
           "Precise movement and good timing matter far more than raw speed. The croc doesn't walk — it jumps from position to position, so plan each leap carefully before committing.",
         ],
       },
@@ -131,7 +131,7 @@ const content = {
         summary: "Origin of the game",
         body: [
           "Jacare is inspired by Frogger, created by Konami in 1981 under the direction of Akira Hashimoto. Frogger was one of the first arcade games to introduce the lane-crossing mechanic with obstacles moving at different speeds — a concept as simple as it is brilliant, spawning an entire genre.",
-          "Frogger sold over 20 million arcade units and inspired countless successors over the decades, including the mobile hit Crossy Road (2014). The Jacare version brings this timeless mechanic with a Brazilian identity, delivering the same classic challenge of reflex and planning you can enjoy free online in your browser today.",
+          "Frogger inspired countless successors over the decades, including the mobile hit Crossy Road (2014). The Jacare version brings this timeless mechanic with a Brazilian identity, delivering the same classic challenge of reflex and planning you can enjoy free online in your browser today.",
         ],
       },
     ],

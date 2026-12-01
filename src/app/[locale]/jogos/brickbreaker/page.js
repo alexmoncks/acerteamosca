@@ -69,13 +69,13 @@ const content = {
   pt: {
     title: "Sobre o Brick Breaker",
     intro:
-      "Brick Breaker é o arcade clássico de rebater bola e destruir blocos, reinventado com 25 fases, 5 mundos temáticos, power-ups e inimigos que descem pra atrapalhar a sua vida. Jogue online e grátis, direto no navegador, no computador ou no celular — sem download, sem cadastro.",
+      "Brick Breaker é o arcade clássico de rebater bola e destruir blocos, reinventado com 25 fases, 5 mundos temáticos, power-ups e inimigos que descem pra atrapalhar a sua vida. Jogue online e grátis, direto no navegador, no computador ou no celular, sem download.",
     details: [
       {
         summary: "Como jogar",
         body: [
-          "Seu objetivo é destruir todos os blocos de cada fase usando a bola. Para isso, controle a paddle horizontal na parte de baixo da tela e rebata a bola antes que ela caia. Quando todos os blocos somem, você avança para a próxima fase. Se a bola cair três vezes, a partida acaba.",
-          "Alguns blocos precisam de mais de uma pancada para quebrar, e outros soltam power-ups ao serem destruídos. Inimigos aparecem em fases avançadas e descem em direção à sua paddle — você precisa destruí-los também para limpar o campo. Cada mundo tem seu padrão de blocos e novos desafios.",
+          "Seu objetivo é destruir todos os blocos quebráveis de cada fase usando a bola. Para isso, controle a raquete horizontal na parte de baixo da tela e rebata a bola antes que ela caia. Quando todos os blocos quebráveis somem, você avança para a próxima fase. Você começa com 3 vidas, pode chegar a 5 com a cápsula LIFE, e a partida acaba quando elas terminam.",
+          "Alguns blocos precisam de mais de uma pancada para quebrar, outros são indestrutíveis, e os blocos especiais soltam cápsulas de power-up ao serem destruídos. A partir da fase 3 aparecem inimigos que descem em direção à raquete: se um deles encostar nela, você perde uma vida. A bola os destrói ao passar. Cada mundo tem seu padrão de blocos e novos desafios.",
         ],
       },
       {
@@ -88,7 +88,7 @@ const content = {
       {
         summary: "Dicas e estratégias",
         body: [
-          "Posicione a paddle de forma a direcionar a bola para áreas com muitos blocos agrupados — assim você faz mais dano por rebatida. Pegue os power-ups estrategicamente: paddle maior e multibolas são os melhores aliados, mas laser pode ser útil contra inimigos. Não ignore os inimigos que descem — eles roubam sua atenção e podem travar sua passagem para a fase seguinte. Aprenda o padrão de blocos de cada mundo para saber onde concentrar o ataque logo de cara. Se estiver sem power-ups numa fase difícil, jogue mais devagar e controle cada rebatida com calma.",
+          "Posicione a raquete de forma a direcionar a bola para áreas com muitos blocos agrupados — assim você faz mais dano por rebatida. As cápsulas têm o nome escrito: TRIPLE, STICKY, CANNON, BIG, FIRE, SHIELD e LIFE; pegue-as com a raquete, mas nunca deixe a bola cair só para alcançar uma delas. Não ignore os inimigos que descem: desvie a raquete deles ou acerte-os com a bola antes que cheguem lá embaixo. Aprenda o padrão de blocos de cada mundo para saber onde concentrar o ataque logo de cara. Se estiver sem power-ups numa fase difícil, jogue mais devagar e controle cada rebatida com calma.",
         ],
       },
       {
@@ -103,13 +103,13 @@ const content = {
   en: {
     title: "About Brick Breaker",
     intro:
-      "Brick Breaker is the classic ball-and-paddle arcade game, reinvented with 25 levels, 5 themed worlds, power-ups, and enemies that drop down to make your life harder. Play online and free, right in your browser, on desktop or mobile — no download, no sign-up.",
+      "Brick Breaker is the classic ball-and-paddle arcade game, reinvented with 25 levels, 5 themed worlds, power-ups, and enemies that drop down to make your life harder. Play online and free, right in your browser, on desktop or mobile, with no download.",
     details: [
       {
         summary: "How to play",
         body: [
-          "Your goal is to destroy all the bricks in each level using the ball. Control the horizontal paddle at the bottom of the screen and keep bouncing the ball before it falls. When all bricks are cleared, you move on to the next level. Lose the ball three times and the game is over.",
-          "Some bricks need more than one hit to break, and others drop power-ups when destroyed. Enemies appear in later levels and descend toward your paddle — you need to take them out too to clear the field. Each world brings its own brick patterns and new challenges.",
+          "Your goal is to destroy all the breakable bricks in each level using the ball. Control the horizontal paddle at the bottom of the screen and keep bouncing the ball before it falls. When all breakable bricks are cleared, you move on to the next level. You start with 3 lives, can reach 5 with the LIFE capsule, and the game ends when they run out.",
+          "Some bricks need more than one hit to break, others are indestructible, and special bricks drop power-up capsules when destroyed. From level 3, enemies appear and descend toward your paddle: if one touches it, you lose a life. The ball destroys them as it passes. Each world brings its own brick patterns and new challenges.",
         ],
       },
       {
@@ -122,7 +122,7 @@ const content = {
       {
         summary: "Tips and strategies",
         body: [
-          "Aim the ball toward clusters of bricks so each bounce does maximum damage. Grab power-ups strategically — wider paddle and multi-ball are your best friends, but a laser can be handy for taking down enemies. Don't ignore the enemies descending toward you — they steal your attention and can block your path to the next level. Learn each world's brick layout so you know where to concentrate your attack from the start. If you're out of power-ups on a tough level, slow down and control each bounce deliberately instead of panicking.",
+          "Aim the ball toward clusters of bricks so each bounce does maximum damage. Capsules have their name written on them: TRIPLE, STICKY, CANNON, BIG, FIRE, SHIELD and LIFE; catch them with the paddle, but never let the ball drop just to reach one. Don't ignore the descending enemies: move your paddle out of their way or hit them with the ball before they get down. Learn each world's brick layout so you know where to concentrate your attack from the start. If you're out of power-ups on a tough level, slow down and control each bounce deliberately instead of panicking.",
         ],
       },
       {

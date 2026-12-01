@@ -74,29 +74,29 @@ const content = {
       {
         summary: "Como jogar",
         body: [
-          "Sua nave avança automaticamente para cima enquanto o corredor espacial rola em sua direção. Você controla o movimento lateral — desvie de meteoros, estruturas e inimigos que aparecem em padrões variados. Atire nos aliens para ganhar pontos e eliminar ameaças antes que colidam com você.",
-          "O jogo fica progressivamente mais difícil: a velocidade aumenta, os padrões de inimigos ficam mais complexos e os obstáculos aparecem com menos tempo de reação. Aprenda os padrões de cada zona do corredor e você sobreviverá muito mais tempo. O objetivo é simples: aguentar o máximo possível e bater seu próprio recorde de pontuação.",
+          "Sua nave avança automaticamente enquanto o corredor espacial rola em sua direção. Você controla o movimento lateral e os tiros, que saem retos para cima. Encostar numa parede do corredor ou num inimigo acaba com a partida na hora. Há quatro tipos de ameaça: inimigos vermelhos, que caem com um tiro; laranja, que fazem zigue-zague; roxos, maiores, que aguentam três tiros; e asteroides cinza, que não quebram e precisam ser desviados.",
+          "Como no River Raid, a energia da nave cai sem parar: se chegar a zero, a partida acaba. As cápsulas verdes que descem pelo corredor recarregam a energia, então vale ir buscá-las. Com a distância, o corredor rola mais rápido, os inimigos aparecem com mais frequência e os tipos mais resistentes ficam mais comuns. O objetivo é ir o mais longe possível e bater o seu próprio recorde.",
         ],
       },
       {
         summary: "Controles",
         body: [
-          "No computador, use as setas esquerda e direita para mover a nave lateralmente e a barra de espaço para atirar. No celular ou tablet, um stick virtual aparece na tela para o movimento e um botão de disparo fica à disposição do polegar.",
+          "No computador, use as setas esquerda e direita para mover a nave lateralmente e a barra de espaço para atirar. No celular ou tablet aparecem os botões ◀ e ▶ para o movimento, o botão FIRE e uma chave de tiro automático (AUTO-FIRE), que deixa o polegar livre para desviar.",
           "O controle é responsivo e direto — sem complicações extras. O desafio vem da velocidade crescente do jogo, não da complexidade dos controles.",
         ],
       },
       {
         summary: "Dicas e estratégias",
         body: [
-          "Aprenda os padrões de spawn de cada zona: os inimigos geralmente aparecem em formações repetíveis, então antecipar a posição deles é mais eficaz do que reagir no último segundo. Atire levemente à frente do alvo em movimento — não no alvo diretamente, mas onde ele estará daqui a um instante.",
-          "Priorize eliminar os inimigos que ameaçam sua trajetória em vez de perseguir pontuação isolada. Se houver sistema de combustível ou energia, nunca deixe chegar próximo de zero — passe pelos postos de reabastecimento sempre que aparecerem. Decorar os atalhos e rotas mais seguras do corredor é o que separa os sobreviventes dos campeões de pontuação neste jogo online grátis.",
+          "Os inimigos surgem em posições sorteadas, então não adianta decorar um padrão: o que funciona é ler a tela cedo. Como os tiros sobem em linha reta, posicione a nave embaixo do alvo antes de atirar, e com os inimigos em zigue-zague espere o momento em que eles cruzam a sua linha.",
+          "Priorize eliminar os inimigos que ameaçam sua trajetória em vez de perseguir pontuação isolada, e não gaste tiros nos asteroides. Fique de olho na barra de energia: quando ela estiver baixa, vale arriscar um desvio para pegar a próxima cápsula verde. Nas partes estreitas do corredor, fique longe das paredes — um toque nelas acaba com a partida.",
         ],
       },
       {
         summary: "Origem do gênero",
         body: [
           "Deep Attack é uma homenagem ao River Raid, lançado pela Activision em 1982. O jogo foi criado por Carol Shaw, pioneira da indústria e uma das primeiras mulheres contratadas como designer de videogames numa grande publisher. No River Raid, você pilota um avião de combate por um rio, atirando em barcos e helicópteros e parando em postos de combustível para não ficar sem energia.",
-          "River Raid foi um dos primeiros jogos com geração procedural de fases — os cenários eram quasi-infinitos, criados por um algoritmo simples mas eficiente. A mecânica foi revolucionária para a época e influenciou toda uma geração de shooters de scrolling vertical, de 1942 a Raiden, passando por Space Harrier. Deep Attack adapta essa fórmula clássica para o espaço sideral, trazendo o espírito do arcade dos anos 80 para o navegador moderno como jogo online grátis.",
+          "River Raid foi um dos primeiros jogos com geração procedural de fases — os cenários eram quase infinitos, criados por um algoritmo simples mas eficiente. A mecânica foi revolucionária para a época e influenciou toda uma geração de shooters de scrolling vertical. Deep Attack adapta essa fórmula clássica para o espaço sideral, trazendo o espírito do arcade dos anos 80 para o navegador moderno como jogo online grátis.",
         ],
       },
     ],
@@ -109,29 +109,29 @@ const content = {
       {
         summary: "How to play",
         body: [
-          "Your ship automatically advances upward while the space corridor scrolls toward you. You control lateral movement — dodge meteors, structures and enemies that appear in varied patterns. Shoot aliens to score points and eliminate threats before they collide with you.",
-          "The game gets progressively harder: speed increases, enemy patterns grow more complex, and obstacles give you less reaction time. Learn the patterns in each corridor zone and you'll survive much longer. The goal is simple: hold on as long as possible and beat your own high score.",
+          "Your ship advances automatically while the space corridor scrolls toward you. You control sideways movement and shooting, and your shots fly straight up. Touching a corridor wall or an enemy ends the run on the spot. There are four kinds of threat: red enemies that go down in one shot; orange ones that zigzag; bigger purple ones that take three shots; and grey asteroids that cannot be destroyed and must be dodged.",
+          "As in River Raid, your ship's energy drains constantly: if it hits zero, the run is over. The green capsules drifting down the corridor refill it, so it pays to go and grab them. The further you go, the faster the corridor scrolls, the more often enemies appear and the more common the tougher types become. The goal is to get as far as you can and beat your own high score.",
         ],
       },
       {
         summary: "Controls",
         body: [
-          "On desktop, use the left and right arrow keys to move your ship laterally and the spacebar to fire. On mobile or tablet, a virtual joystick appears on screen for movement and a fire button sits within thumb reach.",
+          "On desktop, use the left and right arrow keys to move your ship sideways and the spacebar to fire. On mobile or tablet you get ◀ and ▶ buttons for movement, a FIRE button and an AUTO-FIRE toggle that frees your thumb for dodging.",
           "Controls are responsive and straightforward — no extra complexity. The challenge comes from the game's increasing speed, not from difficult inputs.",
         ],
       },
       {
         summary: "Tips and strategies",
         body: [
-          "Learn the spawn patterns in each zone: enemies generally appear in repeatable formations, so anticipating their position is far more effective than reacting at the last second. Lead your shots slightly ahead of moving targets — aim not at where the enemy is, but where it will be a moment from now.",
-          "Prioritize eliminating enemies that threaten your path rather than chasing isolated score opportunities. If the game has a fuel or energy system, never let it get close to zero — pass through refueling stations whenever they appear. Memorizing the safest routes and shortcuts through the corridor is what separates survivors from high-score champions in this free online browser game.",
+          "Enemies spawn at random positions, so memorising a pattern does not help: what works is reading the screen early. Since your shots go straight up, line your ship up under the target before firing, and with zigzagging enemies wait for the moment they cross your line.",
+          "Prioritize eliminating enemies that threaten your path rather than chasing isolated points, and don't waste shots on asteroids. Keep an eye on the energy bar: when it is low, it is worth a detour to grab the next green capsule. In the narrow parts of the corridor, stay away from the walls — a single touch ends the run.",
         ],
       },
       {
         summary: "Origin of the genre",
         body: [
           "Deep Attack is a tribute to River Raid, released by Activision in 1982. The game was created by Carol Shaw, an industry pioneer and one of the first women hired as a video game designer at a major publisher. In River Raid you pilot a combat jet along a river, shooting boats and helicopters while stopping at fuel depots to avoid running out of energy.",
-          "River Raid was one of the first games to feature procedurally generated levels — the stages were quasi-infinite, produced by a simple but effective algorithm. The mechanic was revolutionary for its time and influenced an entire generation of vertical-scrolling shooters, from 1942 to Raiden and Space Harrier. Deep Attack adapts that classic formula to outer space, bringing the spirit of 1980s arcade gaming into the modern browser as a free online game.",
+          "River Raid was one of the first games to feature procedurally generated levels — the stages were quasi-infinite, produced by a simple but effective algorithm. The mechanic was revolutionary for its time and influenced an entire generation of vertical-scrolling shooters. Deep Attack adapts that classic formula to outer space, bringing the spirit of 1980s arcade gaming into the modern browser as a free online game.",
         ],
       },
     ],

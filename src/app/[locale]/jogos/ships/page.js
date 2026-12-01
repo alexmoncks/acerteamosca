@@ -74,14 +74,14 @@ const content = {
       {
         summary: "Como jogar",
         body: [
-          "Cada partida acontece numa arena fechada cheia de paredes. Sua nave gira para mirar e avança em linha reta. O objetivo é simples: atingir a nave do oponente antes de ser atingido. O detalhe que muda tudo é que os tiros não somem quando batem nas paredes — eles ricocheteiam com ângulo de reflexão, exatamente como uma bola de bilhar.",
-          "No modo solo você enfrenta a CPU em dificuldade crescente. No multiplayer online, você desafia outros jogadores reais em tempo real. Cada partida exige que você pense em geometria: não basta apontar para o inimigo, é preciso calcular os rebounds para acertar por onde ele menos espera.",
+          "Cada partida acontece numa arena fechada cheia de paredes. Sua nave anda como um tanque: gira para mirar, avança e dá ré. O objetivo é atingir a nave do oponente antes de ser atingido; cada acerto vale um ponto e vence quem chegar a 10. O detalhe que muda tudo é que os tiros não somem na primeira parede — eles ricocheteiam com ângulo de reflexão, como uma bola de bilhar, até duas vezes.",
+          "No modo solo você enfrenta a CPU, escolhendo entre fácil, médio e difícil. No computador há também o modo local, para duas pessoas no mesmo teclado, e no multiplayer online você desafia outra pessoa em tempo real. Cada partida exige que você pense em geometria: não basta apontar para o inimigo, é preciso calcular os rebotes para acertar por onde ele menos espera.",
         ],
       },
       {
         summary: "Controles",
         body: [
-          "No computador, use as setas direcionais para girar a nave e avançar, e a barra de espaço para atirar. No celular ou tablet, um stick virtual aparece na tela para movimentar a nave e um botão de tiro fica à disposição do polegar.",
+          "No computador, contra a CPU, A e D giram a nave, W acelera para a frente, S dá ré, e Espaço ou F atira. No modo local, o segundo jogador usa as setas e atira com Enter ou /. No online, cada um joga no próprio aparelho e pode usar WASD ou as setas. No celular ou tablet aparecem um direcional analógico para movimentar a nave e o botão FIRE.",
           "Os controles são simples de aprender, mas dominá-los de verdade leva algumas partidas — especialmente prever a trajetória dos ricochetes em alta velocidade.",
         ],
       },
@@ -89,7 +89,7 @@ const content = {
         summary: "Dicas e estratégias",
         body: [
           "A primeira dica de ouro: use as paredes a seu favor. Atirar diretamente no oponente é o movimento mais previsível — e o mais fácil de desviar. Aprenda a calcular ricochetes para que o tiro chegue pelas laterais ou pelas costas do inimigo.",
-          "Fique em movimento constante: uma nave parada é alvo fácil. Prefira movimentos circulares perto das paredes, que criam ângulos naturais para rebotes. No multiplayer online, observe o estilo do adversário nas primeiras rodadas: alguns jogadores sempre fogem em linha reta, outros ficam rodando no centro. Adapte sua estratégia a cada perfil. E lembre-se: seus próprios tiros ricocheteados podem te acertar de volta, então cuidado com disparos em espaços pequenos.",
+          "Fique em movimento constante: uma nave parada é alvo fácil. Prefira movimentos circulares perto das paredes, que criam ângulos naturais para rebotes. No multiplayer online, observe o estilo do adversário nas primeiras rodadas: alguns jogadores sempre fogem em linha reta, outros ficam rodando no centro. Adapte sua estratégia a cada perfil. E não desperdice tiros: cada nave tem um tiro por vez na tela, e enquanto ele ricocheteia você não pode disparar outro. O seu próprio tiro não acerta você, então pode usar as paredes sem medo.",
         ],
       },
       {
@@ -109,14 +109,14 @@ const content = {
       {
         summary: "How to play",
         body: [
-          "Each match takes place in a closed arena filled with walls. Your ship rotates to aim and moves forward in a straight line. The goal is straightforward: hit the enemy ship before they hit you. The twist that makes everything interesting is that shots don't disappear when they hit walls — they bounce off at a reflection angle, exactly like a billiard ball.",
-          "Solo mode pits you against the CPU at increasing difficulty levels. Online multiplayer lets you challenge real players in real time. Every match demands geometric thinking: don't just point at the enemy, calculate the rebounds to hit them from unexpected angles.",
+          "Each match takes place in a closed arena filled with walls. Your ship drives like a tank: it rotates to aim, moves forward and reverses. The goal is to hit the enemy ship before they hit you; each hit is worth a point and the first to 10 wins. The twist that makes everything interesting is that shots don't disappear at the first wall — they bounce off at a reflection angle, like a billiard ball, up to twice.",
+          "Solo mode pits you against the CPU on easy, medium or hard. On desktop there is also a local mode for two people on one keyboard, and online multiplayer lets you challenge someone in real time. Every match demands geometric thinking: don't just point at the enemy, calculate the rebounds to hit them from unexpected angles.",
         ],
       },
       {
         summary: "Controls",
         body: [
-          "On desktop, use the arrow keys to rotate and move your ship, and the spacebar to fire. On mobile or tablet, a virtual joystick appears on screen to steer and a fire button sits within thumb reach.",
+          "On desktop, against the CPU, A and D rotate the ship, W moves forward, S reverses, and Space or F fires. In local mode the second player uses the arrow keys and fires with Enter or /. Online, each player can use WASD or the arrows on their own device. On mobile or tablet you get an analogue stick to steer and a FIRE button.",
           "The controls are easy to pick up, but truly mastering them — especially predicting ricochet trajectories at high speed — takes a few matches to get comfortable with.",
         ],
       },
@@ -124,7 +124,7 @@ const content = {
         summary: "Tips and strategies",
         body: [
           "Golden tip number one: use the walls as your allies. Firing directly at the opponent is the most predictable move and the easiest to dodge. Learn to calculate ricochets so your shot arrives from the side or behind the enemy.",
-          "Keep moving constantly — a stationary ship is an easy target. Circular movement close to the walls creates natural bounce angles. In online multiplayer, study your opponent's style in the first few seconds: some always flee in straight lines, others spin around the center. Adapt to each profile. And watch out: your own ricocheted shots can come back and hit you, so be careful when firing in tight spaces.",
+          "Keep moving constantly — a stationary ship is an easy target. Circular movement close to the walls creates natural bounce angles. In online multiplayer, study your opponent's style in the first few seconds: some always flee in straight lines, others spin around the center. Adapt to each profile. And don't waste shots: each ship has one shot on screen at a time, and while it is bouncing around you cannot fire another. Your own shot never hits you, so use the walls freely.",
         ],
       },
       {

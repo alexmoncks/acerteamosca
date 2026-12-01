@@ -127,27 +127,27 @@ const content = {
       {
         summary: "Como jogar",
         body: [
-          "Sua nave ARROW-7 move-se horizontalmente na parte de baixo da tela enquanto hordas de inimigos alienígenas descem em formação. Atire para cima, destrua tudo que aparecer e desvie dos tiros e meteoros que vêm em sua direção. Colete power-ups para fortalecer sua nave. Ao final de cada grupo de fases, um boss colossal entra em cena.",
-          "O jogo tem 25 fases divididas em 5 mundos temáticos, cada um com cenários, inimigos e bosses únicos. Derrotar o boss de cada mundo libera o próximo. A dificuldade escala progressivamente — os primeiros mundos são uma entrada suave, mas a partir do terceiro as coisas ficam sérias.",
+          "Sua nave ARROW-7 se move livremente pela tela, nas quatro direções, enquanto hordas de inimigos alienígenas descem em formação. Atire para cima, destrua tudo que aparecer e desvie dos tiros e meteoros que vêm em sua direção. Colete power-ups para fortalecer sua nave. A quinta fase de cada mundo é a de um chefe colossal.",
+          "O jogo tem 25 fases divididas em 5 mundos temáticos, cada um com cenários, inimigos e chefes únicos; vencer o chefe de um mundo leva a partida ao mundo seguinte. Você começa com 3 vidas, 5 bombas e 3 continues — ao continuar, volta na fase em que parou e mantém os pontos. A dificuldade é escolhida no menu entre Novato, Médio, Experiente e “Tá Maluco?”, e muda a resistência dos inimigos e dos chefes, a frequência dos tiros inimigos e a chance de cair power-up.",
         ],
       },
       {
         summary: "Controles",
         body: [
-          "No computador, use as teclas de seta esquerda e direita (ou A e D) para mover a nave, e a barra de espaço para atirar. Alguns modos têm tiro automático ativo por padrão. No celular, use os botões de controle on-screen: um D-pad virtual para mover e botão de tiro na lateral.",
+          "No computador, use as setas ou W, A, S e D para mover a nave nas quatro direções, Espaço ou N para atirar e M para soltar uma bomba. No celular, arraste o dedo na tela para mover a nave — enquanto o dedo está na tela, ela atira sozinha — e use o botão de bomba.",
           "Atire continuamente e concentre-se em desviar — ficar parado é a forma mais rápida de morrer.",
         ],
       },
       {
         summary: "Dicas e estratégias",
         body: [
-          "Aprenda os padrões de ataque dos bosses antes de tentar fazer dano — cada boss tem uma janela de vulnerabilidade específica. Mantenha o dedo sempre no movimento lateral para esquivar de projéteis: ficar estático é convite para levar hit. Priorize os inimigos que disparam antes dos que só avançam — projéteis cruzados são mais perigosos que inimigos kamikaze. Guarde seus power-ups mais poderosos para as batalhas de boss, onde cada hit conta muito mais. Observe os padrões das ondas: muitos grupos de inimigos se repetem com variações previsíveis.",
+          "Nos primeiros segundos de cada chefe, concentre-se em desviar para ler o padrão de ataque antes de partir para o dano. Use a tela inteira: a nave sobe e desce, e às vezes o lugar mais seguro não é o rodapé. Priorize os inimigos que disparam antes dos que só avançam — projéteis cruzados são mais perigosos que inimigos kamikaze. Guarde as bombas para as lutas com chefes e para os apertos: cada uma apaga todos os tiros inimigos da tela, causa dano em todos os inimigos e deixa a nave invulnerável por um instante.",
         ],
       },
       {
         summary: "Origem do gênero",
         body: [
-          "Space Invaders, criado por Tomohiro Nishikado para a Taito em 1978, praticamente inventou o gênero shoot 'em up e provocou um fenômeno cultural sem precedentes: o jogo causou uma escassez literal de moedas de 100 ienes no Japão porque as pessoas despejavam tudo nos fliperamas. Foi o primeiro arcade a atingir um bilhão de dólares em faturamento.",
+          "Space Invaders, criado por Tomohiro Nishikado para a Taito em 1978, praticamente inventou o gênero shoot 'em up e virou um fenômeno cultural no Japão e no mundo: as casas de fliperama se encheram de máquinas dedicadas a ele, e até hoje circula a lenda de que o jogo teria causado falta de moedas de 100 ienes no país.",
           "Em 1981 o Galaga da Namco refinou a fórmula com formações de inimigos mais complexas e a mecânica de bosses — referência direta que 3INVADER homenageia. 3INVADER expande essa herança com mundos temáticos, narrativa de invasão alienígena e bosses com múltiplas fases de ataque, trazendo o clássico shoot em up arcade para o navegador online grátis.",
         ],
       },
@@ -161,27 +161,27 @@ const content = {
       {
         summary: "How to play",
         body: [
-          "Your ARROW-7 moves horizontally along the bottom of the screen while waves of alien enemies descend in formation. Shoot upward, destroy everything in your path, and dodge the incoming fire and meteors. Collect power-ups to strengthen your ship. At the end of each group of levels, a colossal boss takes the stage.",
-          "The game features 25 levels divided into 5 themed worlds, each with unique scenery, enemies, and bosses. Defeating each world's boss unlocks the next. Difficulty scales progressively — the first worlds ease you in gently, but from the third world onward things get serious fast.",
+          "Your ARROW-7 moves freely around the screen in all four directions while waves of alien enemies descend in formation. Shoot upward, destroy everything in your path, and dodge the incoming fire and meteors. Collect power-ups to strengthen your ship. The fifth stage of each world belongs to a colossal boss.",
+          "The game features 25 levels divided into 5 themed worlds, each with unique scenery, enemies, and bosses; beating a world's boss moves the run on to the next world. You start with 3 lives, 5 bombs and 3 continues — continuing puts you back on the stage where you fell and keeps your score. Difficulty is picked in the menu from Rookie, Normal, Veteran and “Are You Crazy?”, and it changes how tough enemies and bosses are, how often enemies shoot and how often power-ups drop.",
         ],
       },
       {
         summary: "Controls",
         body: [
-          "On desktop, use the Left and Right arrow keys (or A and D) to move your ship, and the Space bar to fire. Some modes have auto-fire enabled by default. On mobile, use the on-screen controls: a virtual D-pad to move and a fire button on the side.",
+          "On desktop, use the arrow keys or W, A, S and D to move the ship in four directions, Space or N to fire and M to drop a bomb. On mobile, drag your finger on the screen to move the ship — while your finger is down it fires on its own — and use the bomb button.",
           "Keep shooting continuously and focus on dodging — staying still is the fastest way to get destroyed.",
         ],
       },
       {
         summary: "Tips and strategies",
         body: [
-          "Learn each boss's attack patterns before focusing on dealing damage — every boss has a specific vulnerability window. Keep moving laterally at all times to dodge projectiles: standing still is an open invitation to get hit. Prioritize enemies that shoot over enemies that only charge — crossed projectile patterns are more dangerous than kamikazes. Save your most powerful power-ups for boss fights, where every hit counts much more. Watch the wave patterns: many enemy groups repeat with predictable variations you can anticipate.",
+          "In the first seconds of each boss fight, focus on dodging to read the attack pattern before going for damage. Use the whole screen: the ship moves up and down too, and sometimes the safest spot is not the bottom edge. Prioritize enemies that shoot over enemies that only charge — crossed projectile patterns are more dangerous than kamikazes. Save bombs for boss fights and tight spots: each one wipes every enemy shot off the screen, damages every enemy and makes your ship invulnerable for a moment.",
         ],
       },
       {
         summary: "Origin of the genre",
         body: [
-          "Space Invaders, created by Tomohiro Nishikado for Taito in 1978, practically invented the shoot 'em up genre and triggered an unprecedented cultural phenomenon: the game caused a literal shortage of 100-yen coins in Japan because players were dumping everything they had into arcade machines. It was the first arcade game to earn a billion dollars in revenue.",
+          "Space Invaders, created by Tomohiro Nishikado for Taito in 1978, practically invented the shoot 'em up genre and became a cultural phenomenon in Japan and worldwide: arcades filled up with machines dedicated to it, and the legend that it caused a shortage of 100-yen coins in Japan still circulates today.",
           "In 1981 Namco's Galaga refined the formula with more complex enemy formations and boss mechanics — a direct reference that 3INVADER pays homage to. 3INVADER expands that legacy with themed worlds, an alien invasion narrative, and multi-phase boss attacks, bringing the classic arcade shoot 'em up to your free online browser.",
         ],
       },

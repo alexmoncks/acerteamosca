@@ -74,14 +74,14 @@ const content = {
       {
         summary: "Como jogar",
         body: [
-          "Um canhão posicionado na parte inferior da tela atira bolhas coloridas uma de cada vez. Mire apontando o cursor na direção desejada e atire. Quando três ou mais bolhas da mesma cor se tocam, todas explodem — e bolhas que ficaram penduradas sem apoio após a explosão também caem, gerando combos.",
-          "As bolhas descem gradualmente com o tempo: se chegarem à linha do canhão, o jogo acaba. Por isso a urgência aumenta a cada rodada. Fique de olho na próxima bolha da fila para já planejar o próximo tiro. O jogo termina quando você limpar toda a tela ou quando as bolhas chegarem ao limite.",
+          "Um canhão posicionado na parte inferior da tela atira bolhas coloridas uma de cada vez. Gire o canhão para a direção desejada e atire. Quando três ou mais bolhas da mesma cor se tocam, todas explodem — e bolhas que ficaram penduradas sem apoio após a explosão também caem, gerando combos.",
+          "A cada 5 tiros, uma fileira nova entra por cima e empurra todas as bolhas para baixo: se elas chegarem à linha do canhão, o jogo acaba. Por isso a urgência aumenta a cada rodada. Limpar a tela inteira não encerra a partida: vale 500 pontos de bônus e um novo conjunto de bolhas aparece, então o jogo continua enquanto você aguentar.",
         ],
       },
       {
         summary: "Controles",
         body: [
-          "No computador, mova o mouse para apontar o canhão na direção desejada e clique para atirar a bolha. No celular ou tablet, toque na posição da tela onde quer que a bolha vá — o canhão atira automaticamente na direção do toque.",
+          "No computador, use as setas ← e → para girar o canhão e Espaço ou ↑ para atirar; P pausa o jogo. No celular ou tablet aparecem três botões na tela: ◀ e ▶ giram o canhão e FIRE atira.",
           "Uma linha pontilhada indica a trajetória prevista do tiro. Use essa guia para planejar ricochetes nas paredes laterais e alcançar cantos difíceis.",
         ],
       },
@@ -89,14 +89,14 @@ const content = {
         summary: "Dicas e estratégias",
         body: [
           "O ricochete nas paredes é o recurso mais poderoso do jogo: uma bolha que bate na parede e volta pode alcançar grupos escondidos atrás de outras bolhas, derrubando cascatas inteiras. Pratique calcular o ângulo de reflexo — é como jogar sinuca com bolhas coloridas.",
-          "Priorize derrubar grupos presos no teto: quando uma bolha que sustentava vários grupos é destruída, tudo que estava pendurado cai de uma vez, criando combos massivos. Guarde bolhas raras para quando surgir a oportunidade certa. E sempre observe a cor da próxima bolha na fila para não desperdiçar um tiro perfeito.",
+          "Priorize derrubar grupos presos no teto: quando uma bolha que sustentava vários grupos é destruída, tudo que estava pendurado cai de uma vez, criando combos massivos. Conte os tiros: perto do quinto, prefira jogadas que abram espaço, porque logo em seguida entra uma fileira nova por cima.",
         ],
       },
       {
         summary: "Origem do jogo",
         body: [
           "O Bubble Shooter tem raízes no Puzzle Bobble, lançado pela Taito em 1994 nos arcades japoneses e conhecido no Ocidente como Bust-a-Move. Era um spin-off dos personagens de Bubble Bobble (1986) — os dragõezinhos que sopravam bolhas. A mecânica de canhão + combinação de cores foi uma revolução no gênero puzzle da época.",
-          "Com a chegada dos portais de jogos Flash nos anos 2000, o Bubble Shooter virou um dos títulos mais jogados da internet, alcançando centenas de milhões de partidas. Hoje é um dos gêneros mais populares em celular, com dezenas de variações. A versão online grátis que você joga aqui no navegador preserva a mecânica pura do clássico original.",
+          "Com a chegada dos portais de jogos Flash nos anos 2000, o Bubble Shooter virou um dos títulos mais jogados da internet. Hoje é um dos gêneros mais populares em celular, com dezenas de variações. A versão online grátis que você joga aqui no navegador preserva a mecânica pura do clássico original.",
         ],
       },
     ],
@@ -109,14 +109,14 @@ const content = {
       {
         summary: "How to play",
         body: [
-          "A cannon at the bottom of the screen fires one colored bubble at a time. Aim by pointing your cursor in the desired direction and shoot. When three or more bubbles of the same color touch, they all pop — and any bubbles left hanging without support after the explosion drop too, creating chain combos.",
-          "The bubble cluster slowly descends over time: if it reaches the cannon line, the game is over. This creates urgency as the rounds progress. Keep an eye on the next bubble in the queue so you can already plan your next move. The game ends when you clear the board or when the bubbles hit the limit.",
+          "A cannon at the bottom of the screen fires one colored bubble at a time. Rotate the cannon to the direction you want and shoot. When three or more bubbles of the same color touch, they all pop — and any bubbles left hanging without support after the explosion drop too, creating chain combos.",
+          "Every 5 shots a new row comes in at the top and pushes all the bubbles down: if they reach the cannon line, the game is over. This creates urgency as the rounds progress. Clearing the whole board does not end the match: it is worth a 500-point bonus and a fresh set of bubbles appears, so the game goes on for as long as you can hold out.",
         ],
       },
       {
         summary: "Controls",
         body: [
-          "On desktop, move the mouse to aim the cannon and click to fire a bubble. On mobile or tablet, tap the position on screen where you want the bubble to go — the cannon fires automatically toward your tap.",
+          "On desktop, use the ← and → arrow keys to rotate the cannon and Space or ↑ to fire; P pauses the game. On mobile or tablet three on-screen buttons appear: ◀ and ▶ rotate the cannon and FIRE shoots.",
           "A dotted trajectory line shows the predicted path of your shot. Use this guide to plan wall ricochets and reach clusters tucked behind other bubbles.",
         ],
       },
@@ -124,14 +124,14 @@ const content = {
         summary: "Tips and strategies",
         body: [
           "Wall ricochets are the most powerful tool in the game: a bubble that bounces off a side wall can reach clusters hidden behind other bubbles, triggering massive chain reactions. Practice calculating the reflection angle — it's like playing pool with colored bubbles.",
-          "Prioritize taking out clusters anchored to the ceiling: when a supporting bubble is destroyed, everything hanging below it drops at once, creating huge combos. Save rare-colored bubbles for the right moment and always watch the next bubble in the queue so you never waste a perfect shot.",
+          "Prioritize taking out clusters anchored to the ceiling: when a supporting bubble is destroyed, everything hanging below it drops at once, creating huge combos. Count your shots: near the fifth one, prefer moves that open space, because a new row is about to come in at the top.",
         ],
       },
       {
         summary: "Origin of the game",
         body: [
           "Bubble Shooter's roots lie in Puzzle Bobble, released by Taito in 1994 in Japanese arcades and known in the West as Bust-a-Move. It was a spin-off featuring the characters from Bubble Bobble (1986) — the little dragons that blew bubbles. The cannon-plus-color-matching mechanic was a breakthrough for the puzzle genre at the time.",
-          "When Flash game portals exploded in the 2000s, Bubble Shooter became one of the most-played titles on the internet, racking up hundreds of millions of sessions. Today it's one of the most popular mobile game genres worldwide, with dozens of variations. The free online version you play here in the browser keeps the pure mechanics of the original classic.",
+          "When Flash game portals took off in the 2000s, Bubble Shooter became one of the most-played titles on the internet. Today it's one of the most popular mobile game genres worldwide, with dozens of variations. The free online version you play here in the browser keeps the pure mechanics of the original classic.",
         ],
       },
     ],

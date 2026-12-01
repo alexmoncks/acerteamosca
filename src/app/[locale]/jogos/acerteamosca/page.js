@@ -13,8 +13,8 @@ export async function generateMetadata({ params }) {
       ? "Acerte a Mosca — Jogue Grátis Online | Acerte a Mosca"
       : "Nailed The Fly — Play Free Online | Nailed The Fly",
     description: isPt
-      ? "Acerte a mosca com o chinelo antes que ela voe embora! Jogo de reflexo online grátis, direto no navegador. Quanto mais rápido, mais pontos — sem download."
-      : "Swat the annoying fly with a flip-flop before it escapes! Free online reflex game, straight in your browser. The faster you are, the higher your score — no download needed.",
+      ? "Acerte a mosca com o chinelo o máximo de vezes em 30 segundos! Jogo de reflexo online grátis, direto no navegador: a mosca acelera e o combo multiplica os pontos — sem download."
+      : "Swat the fly with a flip-flop as many times as you can in 30 seconds! Free online reflex game, straight in your browser: the fly speeds up and your combo multiplies the points — no download needed.",
     keywords: isPt
       ? ["acerte a mosca", "matar mosca", "jogo de reflexo", "whack a mole", "jogo grátis online", "acerte a mosca no navegador"]
       : ["nailed the fly", "swat the fly", "reflex game", "whack a mole", "free online game", "browser arcade"],
@@ -25,8 +25,8 @@ export async function generateMetadata({ params }) {
       locale: isPt ? "pt_BR" : "en_US",
       title: isPt ? "Acerte a Mosca - Jogue Grátis Online" : "Nailed The Fly - Play Free Online",
       description: isPt
-        ? "Acerte a mosca com o chinelo antes que ela suma! Jogo de reflexo grátis no navegador."
-        : "Swat the fly with a flip-flop before it disappears! Free reflex game in your browser.",
+        ? "Acerte a mosca com o chinelo em 30 segundos! Jogo de reflexo grátis no navegador."
+        : "Swat the fly with a flip-flop in 30 seconds! Free reflex game in your browser.",
       url: isPt
         ? "https://acerteamosca.com.br/jogos/acerteamosca"
         : "https://nailedthefly.com/jogos/acerteamosca",
@@ -41,8 +41,8 @@ function buildJsonLd(locale) {
     "@type": "VideoGame",
     name: isPt ? "Acerte a Mosca" : "Nailed The Fly",
     description: isPt
-      ? "Acerte a mosca com o chinelo antes que ela voe embora! Jogo de reflexo online grátis."
-      : "Swat the annoying fly with a flip-flop before it escapes! Free online reflex game.",
+      ? "Acerte a mosca com o chinelo em 30 segundos! Jogo de reflexo online grátis."
+      : "Swat the fly with a flip-flop in 30 seconds! Free online reflex game.",
     url: isPt
       ? "https://acerteamosca.com.br/jogos/acerteamosca"
       : "https://nailedthefly.com/jogos/acerteamosca",
@@ -69,26 +69,26 @@ const content = {
   pt: {
     title: "Sobre o Acerte a Mosca",
     intro:
-      "Acerte a Mosca é o jogo de reflexo que deu nome a esta plataforma. Uma mosca chata aparece na tela, e você precisa acertá-la com o chinelo antes que ela voe embora. Simples assim — mas fácil mesmo não é. O tempo é curto, as moscas aparecem cada vez mais rápido, e o combo pode mudar tudo na sua pontuação. Jogue grátis online, direto no navegador.",
+      "Acerte a Mosca é o jogo de reflexo que deu nome a esta plataforma. Uma mosca chata voa pela tela, e você tem 30 segundos para acertá-la com o chinelo o máximo de vezes que conseguir. Simples assim — mas fácil mesmo não é: a mosca acelera com o tempo, desvia quando você erra por pouco, e o combo pode mudar tudo na sua pontuação. Jogue grátis online, direto no navegador.",
     details: [
       {
         summary: "Como jogar",
         body: [
-          "Quando a mosca aparecer na tela, clique ou toque nela o mais rápido que conseguir. Você tem um tempo limitado por rodada — se a mosca fugir sem ser acertada, você perde aquela chance. Acertar moscas em sequência sem deixar nenhuma escapar forma um combo que multiplica seus pontos.",
-          "O jogo fica mais difícil conforme o tempo passa: as moscas aparecem por menos tempo antes de voar embora, exigindo reflexos cada vez mais afiados. Fique de olho no multiplicador de combo — vale mais tentar manter a sequência do que só correr atrás de pontos soltos.",
+          "Existe uma mosca só, e ela não vai embora: fica voando pela tela a rodada inteira. Clique ou toque nela; a cada acerto, ela foge em disparada por um instante e depois volta a voar. Acertos seguidos, sem nenhum clique errado, formam um combo que multiplica os pontos — cada acerto vale 100 pontos vezes o combo, até 10×.",
+          "O jogo fica mais difícil conforme o relógio corre: a mosca voa cada vez mais rápido, e no fim da rodada está mais de quatro vezes mais veloz do que no começo. Qualquer clique fora da mosca zera o combo, e um clique que passa raspando ainda a faz desviar. Fique de olho no multiplicador — manter a sequência vale mais do que sair clicando.",
         ],
       },
       {
         summary: "Controles",
         body: [
           "No computador, use o clique do mouse para acertar a mosca assim que ela aparecer na tela. No celular ou tablet, um toque rápido com o dedo é suficiente — o chinelo voa na direção do toque.",
-          "Não precisa mirar com precisão milimétrica: a área de acerto é generosa. O que importa é a velocidade da reação.",
+          "O acerto só conta quando o clique cai sobre a mosca, e ela fica menor quando voa para o fundo da tela — mas, lá no fundo, cada acerto vale um pouco mais.",
         ],
       },
       {
         summary: "Dicas e estratégias",
         body: [
-          "Não espere a mosca se aproximar antes de clicar — reaja assim que ela aparecer. Mantenha o cursor (ou o dedo) sempre próximo ao centro da tela para reduzir a distância de deslocamento até qualquer ponto. Priorize as moscas que somem mais rápido antes das que ficam mais tempo — elas custam mais caro em combo se fugirem. Manter o multiplicador de combo ativo vale muito mais do que correr atrás de pontos soltos no final de uma série interrompida. Se perceber que está ficando nervoso e errando, desacelere um segundo para respirar — reflexo funciona pior sob tensão excessiva.",
+          "Antes de clicar, acompanhe a mosca por um instante: ela faz curvas e muda de direção, e clicar onde ela estava é a forma mais comum de perder o combo. Mantenha o cursor (ou o dedo) perto do centro da tela para encurtar o caminho até qualquer ponto. Manter o multiplicador de combo ativo vale muito mais do que correr atrás de pontos soltos, então, na dúvida, espere o próximo momento seguro em vez de arriscar. Se perceber que está ficando nervoso e errando, desacelere um segundo para respirar — reflexo funciona pior sob tensão excessiva.",
         ],
       },
       {
@@ -103,26 +103,26 @@ const content = {
   en: {
     title: "About Nailed The Fly",
     intro:
-      "Nailed The Fly is the reflex game that gave this platform its name. An annoying fly appears on screen and you have to swat it with a flip-flop before it gets away. Sounds simple — but it isn't, not really. The timer is tight, the flies come faster and faster, and keeping a combo streak can change your score completely. Play free online, straight in your browser.",
+      "Nailed The Fly is the reflex game that gave this platform its name. An annoying fly buzzes around the screen and you have 30 seconds to swat it with a flip-flop as many times as you can. Sounds simple — but it isn't, not really: the fly speeds up over time, dodges your near misses, and keeping a combo streak can change your score completely. Play free online, straight in your browser.",
     details: [
       {
         summary: "How to play",
         body: [
-          "When a fly appears on screen, click or tap it as fast as you can. You have a limited window each round — if the fly escapes without being hit, you lose that chance. Hitting flies one after another without missing any builds a combo that multiplies your points.",
-          "The game gets harder as time goes on: flies stay visible for shorter and shorter bursts before flying away, demanding sharper and sharper reflexes. Keep an eye on your combo multiplier — maintaining a streak is worth more than chasing stray points.",
+          "There is a single fly, and it never leaves: it keeps flying around the screen for the whole round. Click or tap it; after each hit it darts away for a moment and then flies on. Consecutive hits, with no missed clicks, build a combo that multiplies your points — each hit is worth 100 points times the combo, up to 10×.",
+          "The game gets harder as the clock runs: the fly gets faster and faster, and by the end of the round it is more than four times as fast as at the start. Any click that misses the fly resets the combo, and a near miss also makes it dodge. Keep an eye on your combo multiplier — keeping the streak is worth more than clicking around.",
         ],
       },
       {
         summary: "Controls",
         body: [
           "On desktop, use a mouse click to nail the fly the moment it shows up. On mobile or tablet, a quick tap does the job — the flip-flop swings in the direction of your touch.",
-          "You don't need pixel-perfect aim: the hit area is generous. What matters is how fast you react.",
+          "A hit only counts when your click lands on the fly, and it gets smaller when it flies into the background — but back there each hit is worth a little more.",
         ],
       },
       {
         summary: "Tips and strategies",
         body: [
-          "Don't wait for the fly to drift close — react the instant it appears. Keep your cursor (or finger) near the center of the screen to minimize travel distance to any corner. Prioritize flies that disappear quickly over ones that linger longer — they cost you more in combo if they escape. Keeping your combo multiplier alive is worth far more than chasing loose points after a broken streak. If you notice yourself getting tense and missing shots, take a half-second breath — reflexes actually slow down under excessive stress.",
+          "Before clicking, follow the fly for a moment: it curves and changes direction, and clicking where it used to be is the most common way to lose a combo. Keep your cursor (or finger) near the center of the screen to shorten the trip to any spot. Keeping your combo multiplier alive is worth far more than chasing loose points, so when in doubt wait for the next safe moment instead of gambling. If you notice yourself getting tense and missing, take a half-second breath — reflexes actually slow down under excessive stress.",
         ],
       },
       {
