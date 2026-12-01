@@ -128,7 +128,7 @@ const content = {
         summary: "Como jogar",
         body: [
           "Sua nave ARROW-7 se move livremente pela tela, nas quatro direções, enquanto hordas de inimigos alienígenas descem em formação. Atire para cima, destrua tudo que aparecer e desvie dos tiros e meteoros que vêm em sua direção. Colete power-ups para fortalecer sua nave. A quinta fase de cada mundo é a de um chefe colossal.",
-          "O jogo tem 25 fases divididas em 5 mundos temáticos, cada um com cenários, inimigos e chefes únicos; vencer o chefe de um mundo leva a partida ao mundo seguinte. Você começa com 3 vidas, 5 bombas e 3 continues — ao continuar, volta na fase em que parou e mantém os pontos. A dificuldade é escolhida no menu entre Novato, Médio, Experiente e “Tá Maluco?”, e muda a resistência dos inimigos e dos chefes, a frequência dos tiros inimigos e a chance de cair power-up.",
+          "O jogo tem 25 fases divididas em 5 mundos temáticos, cada um com cenários, inimigos e chefes únicos; vencer o chefe de um mundo leva a partida ao mundo seguinte. Você começa com 3 vidas, 5 bombas e 3 continues — ao continuar, volta na fase em que parou e mantém os pontos. Se os continues acabam, a partida encerra. A dificuldade é escolhida no menu entre Novato, Médio, Experiente e “Tá Maluco?”, e muda a resistência dos inimigos e dos chefes, a frequência dos tiros inimigos e a chance de cair power-up.",
         ],
       },
       {
@@ -162,7 +162,7 @@ const content = {
         summary: "How to play",
         body: [
           "Your ARROW-7 moves freely around the screen in all four directions while waves of alien enemies descend in formation. Shoot upward, destroy everything in your path, and dodge the incoming fire and meteors. Collect power-ups to strengthen your ship. The fifth stage of each world belongs to a colossal boss.",
-          "The game features 25 levels divided into 5 themed worlds, each with unique scenery, enemies, and bosses; beating a world's boss moves the run on to the next world. You start with 3 lives, 5 bombs and 3 continues — continuing puts you back on the stage where you fell and keeps your score. Difficulty is picked in the menu from Rookie, Normal, Veteran and “Are You Crazy?”, and it changes how tough enemies and bosses are, how often enemies shoot and how often power-ups drop.",
+          "The game features 25 levels divided into 5 themed worlds, each with unique scenery, enemies, and bosses; beating a world's boss moves the run on to the next world. You start with 3 lives, 5 bombs and 3 continues — continuing puts you back on the stage where you fell and keeps your score. When the continues run out, the run is over. Difficulty is picked in the menu from Rookie, Normal, Veteran and “Are You Crazy?”, and it changes how tough enemies and bosses are, how often enemies shoot and how often power-ups drop.",
         ],
       },
       {
