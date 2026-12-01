@@ -32,13 +32,13 @@ export async function generateMetadata({ params }) {
 const contentPT = {
   title: "Sobre o Acerte a Mosca",
   intro:
-    "O Acerte a Mosca é uma plataforma brasileira de jogos HTML5 nascida do desejo simples de matar uma mosca chata com um chinelo — e que cresceu para virar uma coleção de 14+ jogos clássicos remasterizados para o navegador.",
+    "O Acerte a Mosca é uma plataforma brasileira de jogos HTML5 nascida do desejo simples de matar uma mosca chata com um chinelo — e que cresceu para virar uma coleção de 13 jogos para o navegador, entre clássicos remasterizados e criações próprias, além do Kung Fu Castle, ainda em desenvolvimento.",
   sections: [
     {
       h: "Nossa história",
       p: [
         "Tudo começou em 2024, quando o desenvolvedor Alex Marra criou uma versão digital do clássico \"acerte a mosca com o chinelo\" para se divertir entre projetos. O retorno positivo de amigos e familiares mostrou que existia espaço para uma plataforma de jogos rápidos, gratuitos e nostálgicos — sem downloads, sem anúncios invasivos no meio do gameplay e sem barreiras.",
-        "A partir daí, o catálogo foi crescendo: Pong, Wordle BR, Memory, 2048, Brick Breaker, Bubble Shooter, Jacaré, Tiro ao Alvo, Batalha Naval, 3Invader, Kung Fu Castle e muito mais. Cada jogo é desenvolvido do zero, com foco em performance no celular e em loops de gameplay curtos e satisfatórios.",
+        "A partir daí, o catálogo foi crescendo: Pong, Wordle BR, Memory, 2048, Brick Breaker, Bubble Shooter, Jacaré, Tiro ao Alvo, Batalha Naval, 3Invader e, agora em desenvolvimento, o Kung Fu Castle. O catálogo completo, com um resumo de cada jogo, está na página Jogos. Cada jogo é desenvolvido do zero, com foco em performance no celular e em loops de gameplay curtos e satisfatórios.",
       ],
     },
     {
@@ -72,13 +72,13 @@ const contentPT = {
 const contentEN = {
   title: "About Nailed The Fly",
   intro:
-    "Nailed The Fly is a Brazilian HTML5 gaming platform born from the simple desire to swat an annoying fly with a flip-flop — and which grew into a collection of 14+ classic games remastered for the browser.",
+    "Nailed The Fly is a Brazilian HTML5 gaming platform born from the simple desire to swat an annoying fly with a flip-flop — and which grew into a collection of 13 browser games, from remastered classics to original creations, plus Kung Fu Castle, still in development.",
   sections: [
     {
       h: "Our story",
       p: [
         "It all started in 2024, when developer Alex Marra built a digital version of the classic \"nail the fly with a flip-flop\" game just for fun between projects. Positive feedback from friends and family showed there was space for a platform of quick, free and nostalgic games — no downloads, no invasive ads mid-gameplay, no barriers.",
-        "From there, the catalog kept growing: Pong, Wordle, Memory, 2048, Brick Breaker, Bubble Shooter, Frogger-style Jacaré, target shooting, Battleship, 3Invader, Kung Fu Castle and more. Each game is built from scratch, focused on mobile performance and short, satisfying gameplay loops.",
+        "From there, the catalog kept growing: Pong, Wordle, Memory, 2048, Brick Breaker, Bubble Shooter, Frogger-style Jacaré, target shooting, Battleship, 3Invader and, now in development, Kung Fu Castle. The full catalogue, with a summary of each game, is on the Games page. Each game is built from scratch, focused on mobile performance and short, satisfying gameplay loops.",
       ],
     },
     {

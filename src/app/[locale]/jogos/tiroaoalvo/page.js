@@ -81,7 +81,7 @@ const content = {
       {
         summary: "Controles",
         body: [
-          "No computador, use a seta esquerda (ou a tecla Z) para acertar pratos do lado esquerdo, e a seta direita (ou a tecla X) para pratos do lado direito. No celular ou tablet, dois botões touch aparecem na tela, um de cada lado — toque no botão correspondente ao canhão que lançou o prato.",
+          "No computador, use a seta esquerda (ou a tecla A) para acertar pratos do lado esquerdo, e a seta direita (ou a tecla D) para pratos do lado direito. No celular ou tablet, dois botões touch aparecem na tela, um de cada lado — toque no botão correspondente ao canhão que lançou o prato.",
           "Não há cursor nem mira a controlar. Tudo se resume a observar de qual lado o prato foi lançado e apertar o botão certo no momento exato. Simples na teoria, exigente na prática.",
         ],
       },
@@ -116,7 +116,7 @@ const content = {
       {
         summary: "Controls",
         body: [
-          "On desktop, use the left arrow key (or Z) to hit disks from the left, and the right arrow key (or X) for disks from the right. On mobile or tablet, two touch buttons appear on screen, one on each side — tap the button matching the launcher that fired the disk.",
+          "On desktop, use the left arrow key (or A) to hit disks from the left, and the right arrow key (or D) for disks from the right. On mobile or tablet, two touch buttons appear on screen, one on each side — tap the button matching the launcher that fired the disk.",
           "There's no cursor or aiming reticle to control. Everything comes down to watching which side the disk came from and pressing the correct button at the exact right moment. Simple in theory, demanding in practice.",
         ],
       },

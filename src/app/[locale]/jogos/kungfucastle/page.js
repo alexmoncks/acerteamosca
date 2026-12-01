@@ -83,26 +83,26 @@ const content = {
   pt: {
     title: "Sobre o Kung Fu Castle",
     intro:
-      "Kung Fu Castle é um beat-em-up side-scroller de ação onde você sobe um castelo perigoso andar por andar, na força do soco e do chute. Derrube capangas, encare bosses brutais e avance pelo castelo com estilo. O jogo está em desenvolvimento ativo — já tem fases iniciais e dois bosses desafiadores: o Mestre dos Capangas e o Senhor do Castelo. Jogue online e grátis, direto no navegador.",
+      "Kung Fu Castle é um beat-em-up side-scroller de ação onde você sobe um castelo perigoso andar por andar, na força do soco e do chute. Derrube capangas, encare bosses brutais e avance pelo castelo com estilo. O jogo está em desenvolvimento ativo — já tem cinco fases, cada uma fechada por um chefe — do Mestre dos Capangas, no primeiro andar, ao Senhor do Castelo, no último. Jogue online e grátis, direto no navegador.",
     details: [
       {
         summary: "Como jogar",
         body: [
-          "Você avança lateralmente pelo castelo enfrentando ondas de capangas que aparecem de ambos os lados. Use socos, chutes e ataques especiais para derrotá-los antes de seguir em frente. Fique de olho na sua barra de vida — perder todo o HP significa recomeçar a fase. Itens de comida aparecem pelo cenário para recuperar energia.",
+          "Você avança lateralmente pelo castelo enfrentando ondas de capangas que aparecem de ambos os lados. Use socos e chutes para derrotá-los antes de seguir em frente. Fique de olho na sua barra de vida: ela se recupera devagar com o tempo, mas zerar o HP custa uma das suas três vidas.",
           "Ao final de cada andar, um boss poderoso bloqueia sua passagem. Bosses têm padrões de ataque únicos e exigem mais do que força bruta — observar e aprender os movimentos é fundamental para vencê-los. Depois de derrotar o boss, você avança para o próximo andar do castelo.",
         ],
       },
       {
         summary: "Controles",
         body: [
-          "No computador, use as teclas de seta para mover o personagem (esquerda, direita, agachar) e Z para soco e X para chute. Ataques especiais são ativados por combinações específicas. No celular, use o D-pad virtual na tela para mover e os botões de ataque na lateral direita.",
+          "No computador, use as setas (ou A e D) para andar, seta para baixo (ou S) para agachar e espaço, seta para cima ou W para pular. Z ou N dão soco, X ou M dão chute. Toque duas vezes na direção em que anda para correr, e duas vezes na direção oposta para dar um mortal para trás e esquivar. No celular, use o direcional na tela para mover e os botões de ataque na lateral direita.",
           "Combinar socos e chutes cria combos que causam mais dano e empurram os inimigos — muito mais eficiente do que ataques soltos.",
         ],
       },
       {
         summary: "Dicas e estratégias",
         body: [
-          "Use combos de soco e chute em vez de ataques soltos — os danos são maiores e você controla melhor a posição dos inimigos. Mantenha distância de inimigos que carregam armas: tente acertá-los no momento em que avançam em vez de encostar neles. Aprenda os padrões dos bosses antes de sair atacando — cada boss tem janelas de vulnerabilidade após certos ataques. Pegue a comida que aparecer pelo cenário para recuperar HP antes de ficar no zero. Não fique encostado nas bordas da tela, pois capangas surgem dos dois lados e você pode ficar cercado.",
+          "Use combos de soco e chute em vez de ataques soltos — os danos são maiores e você controla melhor a posição dos inimigos. Mantenha distância de inimigos que carregam armas: tente acertá-los no momento em que avançam em vez de encostar neles. Aprenda os padrões dos bosses antes de sair atacando — cada boss tem janelas de vulnerabilidade após certos ataques. Com pouca vida, recue e use a esquiva para ganhar tempo enquanto a barra se recupera. Não fique encostado nas bordas da tela, pois capangas surgem dos dois lados e você pode ficar cercado.",
         ],
       },
       {
@@ -117,26 +117,26 @@ const content = {
   en: {
     title: "About Kung Fu Castle",
     intro:
-      "Kung Fu Castle is a side-scroll beat-em-up where you climb a dangerous castle floor by floor, powered by punches and kicks. Beat down minions, face brutal bosses, and make your way up the castle with style. The game is actively in development — it already features early levels and two challenging bosses: the Master of Henchmen and the Lord of the Castle. Play online and free, straight in your browser.",
+      "Kung Fu Castle is a side-scroll beat-em-up where you climb a dangerous castle floor by floor, powered by punches and kicks. Beat down minions, face brutal bosses, and make your way up the castle with style. The game is actively in development — it already has five stages, each closed by a boss — from the Master of Henchmen on the first floor to the Lord of the Castle on the last. Play online and free, straight in your browser.",
     details: [
       {
         summary: "How to play",
         body: [
-          "You move laterally through the castle taking on waves of minions that come from both sides. Use punches, kicks, and special attacks to defeat them before advancing. Keep an eye on your health bar — losing all your HP means restarting the level. Food items scattered around the stage restore your energy.",
+          "You move laterally through the castle taking on waves of minions that come from both sides. Use punches and kicks to defeat them before advancing. Keep an eye on your health bar: it slowly regenerates over time, but dropping to zero HP costs one of your three lives.",
           "At the end of each floor, a powerful boss blocks your way. Bosses have unique attack patterns and require more than brute force — watching and learning their moves is key to beating them. After defeating the boss, you advance to the next floor of the castle.",
         ],
       },
       {
         summary: "Controls",
         body: [
-          "On desktop, use the arrow keys to move your character (left, right, crouch) and Z for punch and X for kick. Special attacks are triggered by specific combinations. On mobile, use the on-screen virtual D-pad to move and the attack buttons on the right side.",
+          "On desktop, use the arrows (or A and D) to walk, down arrow (or S) to crouch and space, up arrow or W to jump. Z or N punch, X or M kick. Double-tap the direction you are walking to run, and double-tap the opposite way to backflip and dodge. On mobile, use the on-screen pad to move and the attack buttons on the right side.",
           "Combining punches and kicks creates combos that deal more damage and control enemy positioning — far more efficient than isolated attacks.",
         ],
       },
       {
         summary: "Tips and strategies",
         body: [
-          "Use punch-and-kick combos instead of isolated attacks — the damage is higher and you control enemy position better. Keep distance from weapon-carrying enemies: try to hit them as they move toward you rather than getting in close. Learn boss patterns before going all-out — every boss has vulnerability windows after certain attacks. Pick up food items that appear in the stage to restore HP before hitting zero. Don't hug the screen edges, as minions spawn from both sides and you can quickly get surrounded.",
+          "Use punch-and-kick combos instead of isolated attacks — the damage is higher and you control enemy position better. Keep distance from weapon-carrying enemies: try to hit them as they move toward you rather than getting in close. Learn boss patterns before going all-out — every boss has vulnerability windows after certain attacks. When your health is low, back off and use the dodge to buy time while the bar refills. Don't hug the screen edges, as minions spawn from both sides and you can quickly get surrounded.",
         ],
       },
       {

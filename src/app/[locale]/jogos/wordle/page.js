@@ -69,13 +69,13 @@ const content = {
   pt: {
     title: "Sobre o Wordle BR",
     intro:
-      "O Wordle BR é a versão brasileira do clássico jogo diário de adivinhar palavras. Sua missão é descobrir uma palavra secreta de 5 letras em até 6 tentativas. A cada palpite, o jogo mostra cores indicando quais letras estão na posição certa, quais existem na palavra mas em outro lugar, e quais não fazem parte da resposta.",
+      "O Wordle BR é a versão brasileira do clássico jogo de adivinhar palavras. Sua missão é descobrir uma palavra secreta de 5 letras em até 6 tentativas. A cada palpite, o jogo mostra cores indicando quais letras estão na posição certa, quais existem na palavra mas em outro lugar, e quais não fazem parte da resposta.",
     details: [
       {
         summary: "Como jogar",
         body: [
           "Digite uma palavra de cinco letras válida em português e confirme. As letras pintam de verde quando estão na posição correta, amarelo quando existem na palavra mas em outro lugar, e cinza quando não fazem parte da resposta.",
-          "Use cada feedback para refinar o próximo palpite. Você tem seis tentativas até descobrir a palavra do dia. O jogo aceita acentos e cedilha quando aplicáveis. Cada dia traz uma palavra nova — vale tentar antes do café e antes de dormir.",
+          "Use cada feedback para refinar o próximo palpite. Você tem seis tentativas para descobrir a palavra secreta. As palavras são escritas sem acento nem cedilha, então digite só as letras. Cada partida sorteia uma palavra nova: dá para jogar quantas vezes quiser, sem esperar o dia seguinte.",
         ],
       },
       {
@@ -88,7 +88,7 @@ const content = {
       {
         summary: "Dicas e estratégias",
         body: [
-          "Comece com palavras ricas em vogais como ROUBO, IDEAL ou AÚREO — assim você descarta ou confirma rapidamente as letras mais comuns. Evite repetir letras nas primeiras tentativas para maximizar a informação extraída.",
+          "Comece com palavras ricas em vogais e sem letras repetidas, como AUDIO, IDEAL ou MEIGA — assim você descarta ou confirma rapidamente as letras mais comuns. Evite repetir letras nas primeiras tentativas para maximizar a informação extraída.",
           "Quando souber duas ou três letras, pense em palavras frequentes do português: AGORA, MUNDO, PORTA, NOITE são bons candidatos. Use a segunda tentativa para testar consoantes diferentes da primeira. Lembre-se: posição importa — uma letra amarela na segunda casa NÃO está na segunda casa da resposta.",
         ],
       },
@@ -104,13 +104,13 @@ const content = {
   en: {
     title: "About Wordle BR",
     intro:
-      "Wordle is the daily word-guessing puzzle that took the world by storm. Your mission: find a hidden 5-letter word in 6 tries. Each guess reveals which letters are in the right position, which exist in the word but elsewhere, and which are not part of the answer. This Brazilian Portuguese version follows the same rules with a curated Portuguese dictionary.",
+      "Wordle is the word-guessing puzzle that took the world by storm. Your mission: find a hidden 5-letter word in 6 tries. Each guess reveals which letters are in the right position, which exist in the word but elsewhere, and which are not part of the answer. This Brazilian Portuguese version follows the same rules with a curated Portuguese dictionary.",
     details: [
       {
         summary: "How to play",
         body: [
           "Type a valid 5-letter Portuguese word and submit. Letters turn green when correctly placed, yellow when present but in the wrong position, and gray when not in the word at all.",
-          "Use each round of feedback to narrow down the answer. You have six attempts before the word reveals itself. The game accepts Portuguese accents and cedilla (ç) when needed. A new word is published every day at midnight Brazilian time.",
+          "Use each round of feedback to narrow down the answer. You have six attempts before the word reveals itself. Words are written without accents, so just type the letters. Every match draws a new word, so you can play as many rounds as you like without waiting for the next day.",
         ],
       },
       {
@@ -123,7 +123,7 @@ const content = {
       {
         summary: "Tips and strategies",
         body: [
-          "Start with vowel-rich words like ROUBO, IDEAL or AÚREO to quickly filter common letters. Avoid repeating letters in early tries to maximize the information you extract from each attempt.",
+          "Start with vowel-rich words with no repeated letters, like AUDIO, IDEAL or MEIGA to quickly filter common letters. Avoid repeating letters in early tries to maximize the information you extract from each attempt.",
           "Once you know two or three correct letters, think of high-frequency Portuguese words: AGORA, MUNDO, PORTA, NOITE are strong candidates. Use the second guess to test consonants completely different from your first. And remember position matters — a yellow tile in slot two is NOT in slot two of the answer.",
         ],
       },
