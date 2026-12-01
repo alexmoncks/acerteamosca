@@ -53,7 +53,7 @@ const GROUPS = {
         h: "Reflexo",
         p: "Partidas de segundos, em que vence quem reage mais rápido. Bons para uma pausa curta.",
         games: [
-          { slug: "acerteamosca", name: "Acerte a Mosca", d: "O jogo que deu nome ao site: moscas aparecem pela tela e você tem 30 segundos para acertar o máximo delas com o chinelo. Acertos seguidos montam um combo que multiplica os pontos." },
+          { slug: "acerteamosca", name: "Acerte a Mosca", d: "O jogo que deu nome ao site: uma mosca voa pela tela, cada vez mais rápido, e você tem 30 segundos para acertá-la com o chinelo o máximo de vezes. Acertos seguidos montam um combo que multiplica os pontos, e qualquer clique errado o zera." },
           { slug: "tiroaoalvo", name: "Tiro ao Alvo", d: "Dois canhões lançam pratos de argila, um de cada lado. Não há mira: você atira no lado certo quando o prato cruza a zona de tiro. Acertos em sequência aumentam o multiplicador." },
         ],
       },
@@ -63,9 +63,9 @@ const GROUPS = {
         games: [
           { slug: "3invader", name: "3INVADER", d: "Shoot 'em up vertical: você pilota o caça ARROW-7 contra a invasão 3I/ATLAS ao longo de 25 fases em 5 mundos, cada um fechado por um chefe. A dificuldade é escolhida no menu." },
           { slug: "brickbreaker", name: "Brick Breaker", d: "Quebra-blocos no estilo Arkanoid com 25 fases em 5 mundos e power-ups. O jogo guarda no navegador até onde você chegou e o seu recorde." },
-          { slug: "deepattack", name: "Deep Attack", d: "Nave com rolagem vertical inspirada no River Raid: desvie de obstáculos, derrube aliens e sobreviva o máximo possível enquanto a velocidade aumenta." },
-          { slug: "bubbleshooter", name: "Bubble Shooter", d: "Mire o canhão e junte três ou mais bolhas da mesma cor para estourá-las. As paredes servem de tabela para alcançar grupos escondidos." },
-          { slug: "jacare", name: "Jogo do Jacaré", d: "Travessia no estilo Frogger: o jacaré cruza três faixas de rua e depois o rio, pulando em troncos e tartarugas, até chegar às casinhas do topo. Três vidas por partida." },
+          { slug: "deepattack", name: "Deep Attack", d: "Nave com rolagem vertical inspirada no River Raid: desvie das paredes e dos asteroides, derrube aliens e pegue as cápsulas de energia para ir o mais longe possível enquanto a velocidade aumenta." },
+          { slug: "bubbleshooter", name: "Bubble Shooter", d: "Gire o canhão e junte três ou mais bolhas da mesma cor para estourá-las. As paredes servem de tabela para alcançar grupos escondidos, e a cada 5 tiros as bolhas descem uma fileira." },
+          { slug: "jacare", name: "Jogo do Jacaré", d: "Travessia no estilo Frogger: o jacaré cruza cinco faixas de rua e depois o rio, pulando em troncos e tartarugas, até chegar às cinco casinhas do topo. Começa com três vidas e ganha uma extra a cada 1.000 pontos, até cinco." },
           { slug: "kungfucastle", name: "Kung Fu Castle", d: "Beat 'em up de rolagem lateral em desenvolvimento: suba cinco andares de um castelo na base do soco e do chute, derrotando capangas e um chefe em cada fase. Ainda recebe ajustes, e não pede cadastro para jogar.", dev: true },
         ],
       },
@@ -74,7 +74,7 @@ const GROUPS = {
         p: "Jogos para dois. Você pode treinar contra o computador e depois criar uma sala e chamar alguém pelo código.",
         games: [
           { slug: "pong", name: "Pong", d: "O tênis de mesa eletrônico que lançou a indústria dos videogames. Jogue contra a CPU em três dificuldades, com outra pessoa no mesmo teclado do computador ou online." },
-          { slug: "ships", name: "Ships", d: "Duelo de naves numa arena cheia de paredes, em que os tiros ricocheteiam. Contra a CPU ou online; quem calcula melhor os rebotes vence." },
+          { slug: "ships", name: "Ships", d: "Duelo de naves numa arena cheia de paredes, em que os tiros ricocheteiam. Contra a CPU, a dois no mesmo teclado ou online; vence quem fizer 10 acertos primeiro." },
           { slug: "batalha-naval", name: "Batalha Naval", d: "Posicione sete navios e afunde a frota adversária. A CPU tem três níveis — do tiro ao acaso à caça sistemática — e o modo online coloca duas pessoas frente a frente." },
         ],
       },
@@ -110,7 +110,7 @@ const GROUPS = {
         h: "Reflex",
         p: "Matches that last seconds, won by whoever reacts fastest. Good for a short break.",
         games: [
-          { slug: "acerteamosca", name: "Nailed the Fly", d: "The game the site is named after: flies pop up on screen and you have 30 seconds to swat as many as you can with a flip-flop. Consecutive hits build a combo that multiplies your points." },
+          { slug: "acerteamosca", name: "Nailed the Fly", d: "The game the site is named after: a fly buzzes around the screen, faster and faster, and you have 30 seconds to swat it with a flip-flop as many times as you can. Consecutive hits build a combo that multiplies your points, and any missed click resets it." },
           { slug: "tiroaoalvo", name: "Target Shooting", d: "Two launchers fire clay discs, one on each side. There is no aiming: you shoot on the right side when the disc crosses the firing zone. Hits in a row raise the multiplier." },
         ],
       },
@@ -120,9 +120,9 @@ const GROUPS = {
         games: [
           { slug: "3invader", name: "3INVADER", d: "Vertical shoot 'em up: you fly the ARROW-7 fighter against the 3I/ATLAS invasion across 25 stages in 5 worlds, each closed by a boss. Difficulty is picked in the menu." },
           { slug: "brickbreaker", name: "Brick Breaker", d: "Arkanoid-style brick breaker with 25 stages in 5 worlds and power-ups. The game stores how far you got and your best score in the browser." },
-          { slug: "deepattack", name: "Deep Attack", d: "Vertical-scrolling ship game inspired by River Raid: dodge obstacles, shoot down aliens and survive as long as you can while the speed ramps up." },
-          { slug: "bubbleshooter", name: "Bubble Shooter", d: "Aim the cannon and match three or more bubbles of the same colour to pop them. The walls work as cushions to reach hidden groups." },
-          { slug: "jacare", name: "Alligator Game", d: "Frogger-style crossing: the alligator crosses three road lanes and then the river, hopping on logs and turtles, until it reaches the homes at the top. Three lives per run." },
+          { slug: "deepattack", name: "Deep Attack", d: "Vertical-scrolling ship game inspired by River Raid: dodge the walls and asteroids, shoot down aliens and grab energy capsules to get as far as you can while the speed ramps up." },
+          { slug: "bubbleshooter", name: "Bubble Shooter", d: "Rotate the cannon and match three or more bubbles of the same colour to pop them. The walls work as cushions to reach hidden groups, and every 5 shots the bubbles drop a row." },
+          { slug: "jacare", name: "Alligator Game", d: "Frogger-style crossing: the alligator crosses five road lanes and then the river, hopping on logs and turtles, until it reaches the five homes at the top. You start with three lives and earn an extra one every 1,000 points, up to five." },
           { slug: "kungfucastle", name: "Kung Fu Castle", d: "Side-scrolling beat 'em up in development: climb five floors of a castle with punches and kicks, defeating henchmen and a boss on each stage. It is still being tuned, and it does not ask you to register.", dev: true },
         ],
       },
@@ -131,7 +131,7 @@ const GROUPS = {
         p: "Games for two. Practise against the computer, then create a room and invite someone with the code.",
         games: [
           { slug: "pong", name: "Pong", d: "The electronic table tennis that launched the video game industry. Play against the CPU on three difficulties, with someone on the same computer keyboard, or online." },
-          { slug: "ships", name: "Ships", d: "Ship duel in an arena full of walls where shots ricochet. Against the CPU or online; whoever reads the bounces best wins." },
+          { slug: "ships", name: "Ships", d: "Ship duel in an arena full of walls where shots ricochet. Against the CPU, two on one keyboard or online; the first to 10 hits wins." },
           { slug: "batalha-naval", name: "Battleship", d: "Place seven ships and sink the enemy fleet. The CPU has three levels — from random shots to a systematic hunt — and online mode puts two people head to head." },
         ],
       },

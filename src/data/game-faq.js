@@ -5,6 +5,10 @@
 // jogo já tinham como jogar, controles, dicas e origem, mas nada respondia às
 // dúvidas práticas de quem chega pela busca. Cada resposta aqui foi conferida
 // no código do jogo (modos, controles, fases, o que fica salvo no navegador).
+// Confira sempre no .jsx do jogo, nunca no guia antigo da página: o CR de
+// 01/12/2026 achou respostas copiadas de guias que o código desmentia
+// (Acerte a Mosca, Pong, Ships, Jacaré, 2048, Bubble Shooter, Deep Attack e
+// 3INVADER). tests/conteudo-fatos.test.mjs trava esses fatos.
 // Nada de afirmação genérica repetida em todos os jogos: o que vale para o
 // site inteiro (cadastro, celular, instalar o app) mora em /faq.
 //
@@ -13,44 +17,44 @@
 export const GAME_FAQ = {
   acerteamosca: {
     pt: [
-      { q: "Quanto tempo dura uma partida de Acerte a Mosca?", a: "Uma rodada dura 30 segundos: o relógio corre desde a primeira mosca e o jogo acaba quando o tempo zera. É um jogo para partidas rápidas — dá para jogar uma rodada inteira na fila do mercado e outra logo em seguida para tentar bater o próprio recorde." },
-      { q: "O que é o combo e por que ele importa tanto?", a: "O combo é a sequência de moscas acertadas sem deixar nenhuma escapar. Enquanto a sequência dura, o multiplicador aumenta e cada acerto vale mais. Uma mosca que foge zera a sequência, por isso um acerto seguro vale mais do que arriscar uma mosca distante e quebrar a série." },
-      { q: "Por que fica mais difícil com o passar do tempo?", a: "Conforme a rodada avança, as moscas ficam menos tempo na tela antes de voar embora. O jogo começa permissivo para você entrar no ritmo e vai apertando a janela de reação — é isso que separa uma pontuação mediana de uma boa." },
-      { q: "Preciso acertar a mosca com precisão?", a: "Não. A área de acerto do chinelo é generosa: o que conta é a velocidade da reação, não a mira milimétrica. No celular, um toque rápido sobre a mosca basta; no computador, um clique." },
+      { q: "Quanto tempo dura uma partida de Acerte a Mosca?", a: "Uma rodada dura 30 segundos, contados desde o início da partida; quando o relógio zera, o jogo acaba e mostra a sua pontuação. É um jogo para partidas rápidas: dá para jogar uma rodada inteira na fila do mercado e outra logo em seguida para tentar bater o próprio recorde." },
+      { q: "O que é o combo e por que ele importa tanto?", a: "O combo é a sequência de acertos sem nenhum clique errado. Cada acerto vale 100 pontos multiplicados pelo combo, até o limite de 10×, e um pouco mais quando a mosca está voando lá no fundo da tela. Qualquer clique que não acerta a mosca zera o combo na hora, inclusive o que passa raspando e só a faz desviar. Por isso vale mais esperar o momento certo do que sair clicando." },
+      { q: "Por que fica mais difícil com o passar do tempo?", a: "Porque a mosca acelera. Há uma mosca só na tela, e a velocidade dela cresce conforme o relógio corre: no fim da rodada ela voa mais de quatro vezes mais rápido do que no começo. Ela nunca vai embora; depois de cada acerto, foge em disparada por um instante e volta a voar pela tela." },
+      { q: "Preciso acertar a mosca com precisão?", a: "Precisa de alguma. O acerto só conta quando o clique ou o toque cai sobre a mosca, e o alvo fica menor quando ela voa para o fundo da tela. Um clique perto, mas fora dela, faz a mosca desviar e conta como erro. No celular, basta tocar; no computador, clicar." },
     ],
     en: [
-      { q: "How long does a round of Nailed the Fly last?", a: "A round lasts 30 seconds: the clock starts with the first fly and the game ends when it hits zero. It is built for quick sessions — you can play a whole round while waiting in line and go again right away to beat your own record." },
-      { q: "What is the combo and why does it matter?", a: "The combo is the streak of flies you hit without letting any escape. While the streak lasts the multiplier grows and every hit is worth more. One fly that gets away resets it, so a safe hit is worth more than gambling on a far-away fly and breaking the chain." },
-      { q: "Why does it get harder over time?", a: "As the round goes on, flies stay on screen for less time before flying off. The game starts forgiving so you can find the rhythm, then keeps shrinking the reaction window — that is what separates an average score from a great one." },
-      { q: "Do I need pixel-perfect aim?", a: "No. The flip-flop's hit area is generous: what counts is reaction speed, not precise aim. On a phone a quick tap on the fly is enough; on a computer, a click." },
+      { q: "How long does a round of Nailed the Fly last?", a: "A round lasts 30 seconds, counted from the start of the match; when the clock hits zero the game ends and shows your score. It is built for quick sessions: you can play a whole round while waiting in line and go again right away to beat your own record." },
+      { q: "What is the combo and why does it matter?", a: "The combo is your streak of hits without a single missed click. Each hit is worth 100 points times the combo, up to 10×, plus a little more when the fly is deep in the background. Any click that misses the fly resets the combo at once, including a near miss that only makes it dodge. That is why waiting for the right moment beats clicking around." },
+      { q: "Why does it get harder over time?", a: "Because the fly speeds up. There is a single fly on screen, and it gets faster as the clock runs: by the end of the round it flies more than four times as fast as at the start. It never leaves; after each hit it darts away for a moment and then keeps buzzing around the screen." },
+      { q: "Do I need precise aim?", a: "Some. A hit only counts when your click or tap lands on the fly, and the target gets smaller when it flies into the background. A click that is close but off the fly makes it dodge and counts as a miss. On a phone just tap; on a computer, click." },
     ],
   },
   pong: {
     pt: [
-      { q: "Quais modos de jogo o Pong tem?", a: "Três: contra a CPU, com dificuldade fácil, média ou difícil; local, com dois jogadores no mesmo teclado (disponível no computador); e online, em que você cria uma sala ou entra na de outra pessoa com o código da sala e joga em tempo real." },
+      { q: "Quais modos de jogo o Pong tem?", a: "Três: contra a CPU, com dificuldade fácil, média ou difícil; local, com dois jogadores no mesmo teclado (disponível no computador); e online, em que você cria uma sala ou entra na de outra pessoa com o código da sala e joga em tempo real. Vence quem fizer 10 pontos primeiro." },
       { q: "Como jogar Pong online com um amigo?", a: "Escolha o modo online, crie uma sala e passe o código para o seu amigo. Ele entra na sala digitando o código, e a partida começa quando os dois estão conectados. Não é preciso instalar nada: os dois jogam pelo navegador, no computador ou no celular." },
-      { q: "Como mudar o ângulo da bola?", a: "O ponto da paddle em que a bola bate define a saída: no centro ela volta mais reta, nas pontas sai mais inclinada. Rebater com a ponta é a forma mais eficaz de tirar o adversário do lugar." },
-      { q: "Dá para jogar Pong no celular?", a: "Sim. No celular você arrasta o dedo na vertical e a paddle acompanha o toque. No computador, use as setas para cima e para baixo ou W e S." },
+      { q: "Como mudar o ângulo da bola?", a: "O ponto da raquete em que a bola bate define a saída: no centro ela volta mais reta, nas pontas sai mais inclinada para o lado. A cada rebatida a bola também fica um pouco mais rápida. Rebater com a ponta é a forma mais eficaz de tirar o adversário do lugar." },
+      { q: "Quais são os controles do Pong?", a: "As raquetes ficam embaixo e em cima da tela e andam para os lados. No computador, contra a CPU, use A e D para mover e S para sacar; no modo local, o segundo jogador usa ← e → e saca com ↑. Online, cada um joga no próprio aparelho com ← e → e saca com ↑. No celular aparecem três botões na tela: ◀ e ▶ para mover e ▲ para sacar." },
     ],
     en: [
-      { q: "Which game modes does Pong have?", a: "Three: against the CPU, with easy, medium or hard difficulty; local, with two players on the same keyboard (available on desktop); and online, where you create a room or join someone else's with the room code and play in real time." },
+      { q: "Which game modes does Pong have?", a: "Three: against the CPU, with easy, medium or hard difficulty; local, with two players on the same keyboard (available on desktop); and online, where you create a room or join someone else's with the room code and play in real time. The first to 10 points wins." },
       { q: "How do I play Pong online with a friend?", a: "Pick online mode, create a room and send the code to your friend. They join by typing the code, and the match starts once both are connected. Nothing to install: both of you play in the browser, on desktop or mobile." },
-      { q: "How do I change the ball's angle?", a: "Where the ball hits your paddle decides how it leaves: the centre sends it back straighter, the edges send it out at a sharper angle. Hitting with the edge is the most effective way to pull your opponent out of position." },
-      { q: "Can I play Pong on my phone?", a: "Yes. On a phone you drag your finger vertically and the paddle follows your touch. On a computer, use the up and down arrows or W and S." },
+      { q: "How do I change the ball's angle?", a: "Where the ball hits your paddle decides how it leaves: the centre sends it back straighter, the ends send it off at a sharper sideways angle. The ball also gets a little faster with every hit. Hitting with the end of the paddle is the most effective way to pull your opponent out of position." },
+      { q: "What are the controls in Pong?", a: "The paddles sit at the bottom and top of the screen and move sideways. On a computer, against the CPU, use A and D to move and S to serve; in local mode the second player uses ← and → and serves with ↑. Online, each player uses ← and → on their own device and serves with ↑. On a phone three on-screen buttons appear: ◀ and ▶ to move and ▲ to serve." },
     ],
   },
   ships: {
     pt: [
-      { q: "Qual é o objetivo do Ships?", a: "Acertar a nave adversária antes de ser acertado, dentro de uma arena cheia de paredes. Os tiros não somem quando batem numa parede: eles ricocheteiam, e é aí que mora a estratégia." },
-      { q: "Meu próprio tiro pode me acertar?", a: "Pode. Um tiro que ricocheteia continua perigoso para qualquer nave no caminho, inclusive a sua. Em corredores estreitos, pense duas vezes antes de atirar contra a parede mais próxima." },
-      { q: "Posso jogar Ships sozinho?", a: "Sim. Além do multiplayer online, há o modo contra a CPU, com dificuldade fácil, média ou difícil. É um bom jeito de treinar os ricochetes antes de enfrentar outra pessoa." },
-      { q: "Quais são os controles do Ships?", a: "No computador, as setas giram e movem a nave e a barra de espaço atira. No celular aparecem um controle virtual para o movimento e um botão de tiro." },
+      { q: "Qual é o objetivo do Ships?", a: "Acertar a nave adversária antes de ser acertado, dentro de uma arena cheia de paredes. Cada acerto vale um ponto, e vence quem chegar a 10. Os tiros não somem na primeira parede: eles ricocheteiam, e é aí que mora a estratégia." },
+      { q: "Meu próprio tiro pode me acertar?", a: "Não. O tiro só acerta a nave adversária, mesmo depois de ricochetear. Em compensação, cada nave tem um tiro por vez na tela: ele ricocheteia até duas vezes e some na batida seguinte ou depois de percorrer certa distância, e só então dá para atirar de novo. Errar custa tempo." },
+      { q: "Posso jogar Ships sozinho?", a: "Sim. Há o modo contra a CPU, com dificuldade fácil, média ou difícil, além do modo local para duas pessoas no mesmo teclado (no computador) e do online. A CPU é um bom jeito de treinar os ricochetes antes de enfrentar outra pessoa." },
+      { q: "Quais são os controles do Ships?", a: "A nave anda como um tanque. No computador, contra a CPU, A e D giram a nave, W acelera para a frente, S dá ré, e Espaço ou F atira. No modo local, o segundo jogador usa as setas e atira com Enter ou /. Online, cada um no seu aparelho pode usar WASD ou as setas. No celular aparecem um direcional analógico e o botão FIRE." },
     ],
     en: [
-      { q: "What is the goal in Ships?", a: "Hit the enemy ship before it hits you, inside an arena full of walls. Shots do not vanish when they hit a wall: they ricochet, and that is where the strategy lives." },
-      { q: "Can my own shot hit me?", a: "Yes. A ricocheting shot stays dangerous to any ship in its path, yours included. In narrow corridors, think twice before firing at the nearest wall." },
-      { q: "Can I play Ships alone?", a: "Yes. Besides online multiplayer there is a mode against the CPU, with easy, medium or hard difficulty. It is a good way to practise ricochets before facing another person." },
-      { q: "What are the controls in Ships?", a: "On a computer, the arrow keys rotate and move the ship and the space bar fires. On a phone you get a virtual stick for movement and a fire button." },
+      { q: "What is the goal in Ships?", a: "Hit the enemy ship before it hits you, inside an arena full of walls. Each hit is worth one point, and the first to 10 wins. Shots do not vanish at the first wall: they ricochet, and that is where the strategy lives." },
+      { q: "Can my own shot hit me?", a: "No. Your shot only hits the enemy ship, even after it ricochets. On the other hand, each ship has one shot on screen at a time: it bounces up to twice and disappears on the next bounce or after travelling a set distance, and only then can you fire again. Missing costs you time." },
+      { q: "Can I play Ships alone?", a: "Yes. There is a mode against the CPU, with easy, medium or hard difficulty, as well as a local mode for two people on one keyboard (on desktop) and online play. The CPU is a good way to practise ricochets before facing another person." },
+      { q: "What are the controls in Ships?", a: "The ship drives like a tank. On a computer, against the CPU, A and D rotate the ship, W moves forward, S reverses, and Space or F fires. In local mode the second player uses the arrow keys and fires with Enter or /. Online, each player can use WASD or the arrows on their own device. On a phone you get an analogue stick and a FIRE button." },
     ],
   },
   wordle: {
@@ -83,57 +87,57 @@ export const GAME_FAQ = {
   },
   "2048": {
     pt: [
-      { q: "O jogo acaba quando eu chego no 2048?", a: "Chegar ao bloco 2048 é o objetivo clássico, mas a partida termina de verdade quando o tabuleiro 4×4 fica cheio e não existe mais nenhum movimento que junte dois blocos iguais." },
+      { q: "O jogo acaba quando eu chego no 2048?", a: "Sim. No modo solo, formar o bloco 2048 encerra a partida com vitória, e você pode começar outra. Antes disso, ela termina em derrota se o tabuleiro 4×4 ficar cheio sem nenhum movimento que junte dois blocos iguais." },
       { q: "Qual é a estratégia mais segura no 2048?", a: "Escolha um canto e mantenha o maior bloco sempre nele, montando uma fileira decrescente a partir dali (por exemplo 512, 256, 128…). Evite a direção que tira o bloco grande do canto: se ele está embaixo, deslizar para cima é o movimento que mais desorganiza o tabuleiro." },
-      { q: "Como funciona a corrida multiplayer?", a: "Dois jogadores entram na mesma sala, com o código que um deles cria, e jogam cada um no seu tabuleiro ao mesmo tempo. Ganha quem chegar primeiro ao 2048 — ali vale mais a velocidade do que a jogada perfeita." },
+      { q: "Como funciona a corrida multiplayer?", a: "Dois jogadores entram na mesma sala, com o código que um deles cria, e jogam cada um no seu tabuleiro ao mesmo tempo. Ganha quem formar o 2048 primeiro; se um dos dois ficar sem movimentos antes disso, o outro vence. Ali vale mais a velocidade do que a jogada perfeita." },
       { q: "Meu recorde no 2048 fica salvo?", a: "Sim: a melhor pontuação fica guardada no seu navegador. Se você limpar os dados do site ou trocar de aparelho, o recorde salvo localmente não vai junto." },
     ],
     en: [
-      { q: "Does the game end when I reach 2048?", a: "Reaching the 2048 tile is the classic goal, but the match really ends when the 4×4 board is full and no move can merge two equal tiles." },
+      { q: "Does the game end when I reach 2048?", a: "Yes. In solo mode, making the 2048 tile ends the match with a win, and you can start another. Before that, it ends in a loss if the 4×4 board fills up with no move left that merges two equal tiles." },
       { q: "What is the safest strategy in 2048?", a: "Pick a corner and always keep your biggest tile there, building a descending row from it (for example 512, 256, 128…). Avoid the direction that pulls the big tile out of the corner: if it sits at the bottom, swiping up is the move that wrecks the board the most." },
-      { q: "How does the multiplayer race work?", a: "Two players join the same room, using the code one of them creates, and each plays on their own board at the same time. Whoever reaches 2048 first wins — speed matters more than the perfect move." },
+      { q: "How does the multiplayer race work?", a: "Two players join the same room, using the code one of them creates, and each plays on their own board at the same time. Whoever makes 2048 first wins; if one of them runs out of moves before that, the other wins. Speed matters more than the perfect move." },
       { q: "Is my best score saved?", a: "Yes: your best score is stored in your browser. If you clear the site's data or switch devices, the locally saved record does not come along." },
     ],
   },
   bubbleshooter: {
     pt: [
       { q: "Quantas bolhas precisam se juntar para estourar?", a: "Três ou mais da mesma cor. Quando elas estouram, todas as bolhas que ficaram penduradas sem apoio também caem — é assim que nascem os combos grandes." },
-      { q: "Como acertar um grupo escondido atrás de outras bolhas?", a: "Use as paredes laterais. A bolha ricocheteia como numa mesa de sinuca, e a linha pontilhada mostra a trajetória prevista antes de você atirar." },
-      { q: "Quando o Bubble Shooter acaba?", a: "Quando você limpa a tela ou quando as bolhas, que descem aos poucos, chegam à linha do canhão. Por isso vale derrubar cedo os grupos que sustentam muitas outras bolhas." },
-      { q: "Como jogar no celular?", a: "Toque no ponto da tela para onde quer mandar a bolha: o canhão mira e atira naquela direção. No computador, aponte com o mouse e clique." },
+      { q: "Como acertar um grupo escondido atrás de outras bolhas?", a: "Use as paredes laterais. A bolha ricocheteia como numa mesa de sinuca, e a linha pontilhada mostra a trajetória prevista, já com a batida na parede, antes de você atirar." },
+      { q: "Quando o Bubble Shooter acaba?", a: "Quando as bolhas chegam à linha do canhão. A cada 5 tiros entra uma fileira nova por cima e empurra todas para baixo. Limpar a tela não encerra a partida: vale 500 pontos de bônus e um novo conjunto de bolhas aparece. Por isso vale derrubar cedo os grupos que sustentam muitas outras bolhas." },
+      { q: "Quais são os controles do Bubble Shooter?", a: "O canhão gira e atira; não há mira com o mouse. No computador, ← e → giram o canhão e Espaço ou ↑ atira. No celular aparecem botões na tela para girar o canhão para cada lado e um botão para atirar." },
     ],
     en: [
       { q: "How many bubbles must connect to pop?", a: "Three or more of the same colour. When they pop, every bubble left hanging without support falls too — that is how big combos happen." },
-      { q: "How do I reach a group hidden behind other bubbles?", a: "Use the side walls. The bubble ricochets like a pool ball, and the dotted line shows the predicted path before you shoot." },
-      { q: "When does Bubble Shooter end?", a: "When you clear the screen, or when the bubbles, which slowly move down, reach the cannon line. That is why it pays to drop early the groups that hold up many other bubbles." },
-      { q: "How do I play on a phone?", a: "Tap the spot on the screen where you want the bubble to go: the cannon aims and fires in that direction. On a computer, aim with the mouse and click." },
+      { q: "How do I reach a group hidden behind other bubbles?", a: "Use the side walls. The bubble ricochets like a pool ball, and the dotted line shows the predicted path, wall bounce included, before you shoot." },
+      { q: "When does Bubble Shooter end?", a: "When the bubbles reach the cannon line. Every 5 shots a new row comes in at the top and pushes everything down. Clearing the screen does not end the match: it is worth a 500-point bonus and a fresh set of bubbles appears. That is why it pays to drop early the groups that hold up many other bubbles." },
+      { q: "What are the controls in Bubble Shooter?", a: "The cannon rotates and fires; there is no mouse aiming. On a computer, ← and → rotate the cannon and Space or ↑ fires. On a phone, on-screen buttons rotate the cannon each way and a button fires." },
     ],
   },
   deepattack: {
     pt: [
-      { q: "Que tipo de jogo é o Deep Attack?", a: "Um jogo de nave com rolagem vertical: o corredor espacial desce em sua direção e você controla o movimento lateral e os tiros. A inspiração é o River Raid, levado para o espaço." },
-      { q: "Existe um fim de jogo?", a: "O objetivo é sobreviver o máximo possível e bater o próprio recorde. A velocidade e a complexidade das formações aumentam com o tempo, então cada partida termina quando a nave é destruída." },
-      { q: "Como mirar em inimigos que se movem?", a: "Atire um pouco à frente do alvo, onde ele vai estar no próximo instante, e não onde ele está agora. As formações costumam se repetir por zona, então aprender o padrão ajuda mais do que reflexo puro." },
-      { q: "Quais são os controles do Deep Attack?", a: "No computador, setas esquerda e direita para mover e barra de espaço para atirar. No celular, um controle virtual para o movimento e um botão de tiro. O melhor recorde fica salvo no navegador." },
+      { q: "Que tipo de jogo é o Deep Attack?", a: "Um jogo de nave com rolagem vertical: o corredor espacial desce em sua direção e você controla o movimento lateral e os tiros. A inspiração é o River Raid, levado para o espaço — inclusive a energia que acaba se você não reabastecer." },
+      { q: "Existe um fim de jogo?", a: "Não há fase final: o objetivo é ir o mais longe possível e bater o próprio recorde. A partida acaba na primeira batida, numa parede do corredor ou num inimigo, ou quando a energia, que cai sem parar, chega a zero. As cápsulas que descem pelo corredor recarregam a energia. Com a distância, o corredor rola mais rápido e os inimigos aparecem com mais frequência." },
+      { q: "Como lidar com cada inimigo?", a: "Os tiros saem retos para cima, então posicione a nave embaixo do alvo. Os inimigos vermelhos caem com um tiro (10 pontos), os laranja fazem zigue-zague (20), os roxos, maiores, aguentam três tiros (50), e os asteroides cinza não quebram: só dá para desviar. Os inimigos surgem em posições sorteadas, então não adianta decorar um padrão." },
+      { q: "Quais são os controles do Deep Attack?", a: "No computador, setas esquerda e direita para mover e barra de espaço para atirar. No celular aparecem os botões ◀ e ▶, o botão FIRE e uma chave de tiro automático (AUTO-FIRE). O melhor recorde fica salvo no navegador." },
     ],
     en: [
-      { q: "What kind of game is Deep Attack?", a: "A vertical-scrolling ship game: the space corridor rolls towards you and you control sideways movement and shooting. The inspiration is River Raid, taken into space." },
-      { q: "Does the game have an ending?", a: "The goal is to survive as long as possible and beat your own record. Speed and enemy formations ramp up over time, so each run ends when your ship is destroyed." },
-      { q: "How do I hit moving enemies?", a: "Shoot slightly ahead of the target, where it will be a moment from now, not where it is. Formations tend to repeat per zone, so learning the pattern helps more than raw reflexes." },
-      { q: "What are the controls in Deep Attack?", a: "On a computer, left and right arrows to move and the space bar to fire. On a phone, a virtual stick for movement and a fire button. Your best score is saved in the browser." },
+      { q: "What kind of game is Deep Attack?", a: "A vertical-scrolling ship game: the space corridor rolls towards you and you control sideways movement and shooting. The inspiration is River Raid, taken into space — including the energy that runs out if you do not refuel." },
+      { q: "Does the game have an ending?", a: "There is no final stage: the goal is to get as far as you can and beat your own record. The run ends on the first crash, into a corridor wall or an enemy, or when your energy, which drains constantly, hits zero. The capsules that drift down the corridor refill it. The further you go, the faster the corridor scrolls and the more often enemies appear." },
+      { q: "How do I deal with each enemy?", a: "Shots fly straight up, so line your ship up under the target. Red enemies go down in one shot (10 points), orange ones zigzag (20), the bigger purple ones take three shots (50), and grey asteroids cannot be destroyed: just dodge them. Enemies spawn at random positions, so memorising a pattern does not help." },
+      { q: "What are the controls in Deep Attack?", a: "On a computer, left and right arrows to move and the space bar to fire. On a phone you get ◀ and ▶ buttons, a FIRE button and an AUTO-FIRE toggle. Your best score is saved in the browser." },
     ],
   },
   jacare: {
     pt: [
-      { q: "Como funciona o Jogo do Jacaré?", a: "É um jogo de travessia no estilo Frogger: você leva o jacaré por três faixas de rua, desviando dos carros, e depois pelo rio, pulando em troncos e tartarugas, até uma das casinhas no topo. Quando todas as casinhas estão ocupadas, a fase avança e tudo fica mais rápido." },
-      { q: "Quantas vidas eu tenho?", a: "Três. Ser atropelado ou cair na água fora de um tronco ou tartaruga custa uma vida; quando as três acabam, a partida termina." },
-      { q: "Qual é o segredo para atravessar o rio?", a: "Observe o ritmo de cada faixa antes de pular. No rio, espere o próximo tronco chegar perto em vez de pular no escuro e desconfie das tartarugas: algumas afundam de tempos em tempos." },
+      { q: "Como funciona o Jogo do Jacaré?", a: "É um jogo de travessia no estilo Frogger: você leva o jacaré por cinco faixas de rua — carro, caminhão, moto, outro carro e ônibus — e depois pelo rio, pulando em troncos e tartarugas, até uma das cinco casinhas no topo. Quando as cinco estão ocupadas, a fase avança e tudo fica mais rápido." },
+      { q: "Quantas vidas eu tenho?", a: "Você começa com três. Ser atropelado, cair na água, entrar numa casinha já ocupada ou deixar acabar o tempo de cada vida (30 segundos; 25 a partir da fase 4) custa uma. A cada 1.000 pontos você ganha uma vida extra, até o máximo de cinco, e a partida acaba quando as vidas chegam a zero." },
+      { q: "Qual é o segredo para atravessar o rio?", a: "Observe o ritmo de cada faixa antes de pular. No rio, espere o próximo tronco chegar perto em vez de pular no escuro e desconfie das tartarugas: uma das fileiras afunda de tempos em tempos, e elas piscam antes. A partir da fase 2, a ponta de alguns troncos leva um jacaré inimigo — encostar nele custa uma vida." },
       { q: "Por que o jogo se chama Jogo do Jacaré e não Frogger?", a: "Porque é uma versão própria, com um jacaré como protagonista, inspirada na mecânica de travessia que o Frogger popularizou nos fliperamas em 1981." },
     ],
     en: [
-      { q: "How does the Alligator Game work?", a: "It is a Frogger-style crossing game: you guide the alligator across three road lanes, dodging cars, and then across the river, hopping onto logs and turtles, until you reach one of the little homes at the top. Once every home is filled, the stage advances and everything speeds up." },
-      { q: "How many lives do I have?", a: "Three. Getting hit by a car or falling into the water off a log or turtle costs one life; when all three are gone, the run ends." },
-      { q: "What is the trick to crossing the river?", a: "Watch each lane's rhythm before you jump. On the river, wait for the next log to come close instead of jumping blind, and be wary of turtles: some of them dive from time to time." },
+      { q: "How does the Alligator Game work?", a: "It is a Frogger-style crossing game: you guide the alligator across five road lanes — car, truck, motorbike, another car and bus — and then across the river, hopping onto logs and turtles, until you reach one of the five little homes at the top. Once all five are filled, the stage advances and everything speeds up." },
+      { q: "How many lives do I have?", a: "You start with three. Getting hit, falling into the water, jumping into a home that is already taken or running out of the time each life gets (30 seconds; 25 from stage 4) costs one. Every 1,000 points earns an extra life, up to a maximum of five, and the run ends when you have none left." },
+      { q: "What is the trick to crossing the river?", a: "Watch each lane's rhythm before you jump. On the river, wait for the next log to come close instead of jumping blind, and be wary of turtles: one of the rows dives from time to time, and they blink first. From stage 2, the end of some logs carries an enemy alligator — touching it costs a life." },
       { q: "Why is it called the Alligator Game and not Frogger?", a: "Because it is its own take, starring an alligator, inspired by the crossing mechanic Frogger made famous in arcades in 1981." },
     ],
   },
@@ -168,29 +172,29 @@ export const GAME_FAQ = {
   brickbreaker: {
     pt: [
       { q: "Quantas fases tem o Brick Breaker?", a: "25 fases divididas em 5 mundos. Ao concluir um mundo, o próximo é liberado, e o jogo lembra no seu navegador até onde você chegou." },
-      { q: "Para que servem os power-ups?", a: "Alguns blocos soltam power-ups ao serem quebrados. Pegue-os com a raquete para ganhar vantagens temporárias — mas nunca deixe a bola cair só para alcançar um deles." },
+      { q: "Para que servem os power-ups?", a: "Os blocos especiais soltam cápsulas ao serem quebrados, cada uma com o nome escrito: TRIPLE, STICKY, CANNON, BIG, FIRE, SHIELD e LIFE. Algumas duram alguns segundos, outras valem até você perder uma vida, e a LIFE dá uma vida extra, até o máximo de cinco. Pegue-as com a raquete — mas nunca deixe a bola cair só para alcançar uma delas." },
       { q: "Como controlar a direção da bola?", a: "O ponto da raquete em que a bola bate decide o ângulo: no centro ela sobe mais reta, nas pontas sai inclinada. Use as pontas para mandar a bola para os cantos e por trás das fileiras de blocos." },
       { q: "Meu progresso fica salvo?", a: "Fica no navegador: o maior mundo liberado, a fase mais alta e o recorde de pontos são guardados no aparelho. Em outro navegador ou depois de limpar os dados do site, o progresso começa do zero." },
     ],
     en: [
       { q: "How many stages does Brick Breaker have?", a: "25 stages split into 5 worlds. Finishing a world unlocks the next one, and the game remembers in your browser how far you got." },
-      { q: "What are power-ups for?", a: "Some bricks drop power-ups when they break. Catch them with the paddle for temporary advantages — but never let the ball drop just to reach one." },
+      { q: "What are power-ups for?", a: "Special bricks drop capsules when they break, each with its name written on it: TRIPLE, STICKY, CANNON, BIG, FIRE, SHIELD and LIFE. Some last a few seconds, others last until you lose a life, and LIFE gives you an extra life, up to a maximum of five. Catch them with the paddle — but never let the ball drop just to reach one." },
       { q: "How do I control the ball's direction?", a: "Where the ball hits the paddle decides the angle: the centre sends it up straighter, the edges send it out at a slant. Use the edges to send the ball into the corners and behind rows of bricks." },
       { q: "Is my progress saved?", a: "In your browser: the furthest world unlocked, the highest stage and your best score are stored on the device. In another browser, or after clearing the site's data, progress starts over." },
     ],
   },
   "3invader": {
     pt: [
-      { q: "Quantas fases e chefes o 3INVADER tem?", a: "25 fases em 5 mundos, com um chefe no fim de cada mundo — cinco chefes no total. Vencer o chefe de um mundo libera o seguinte." },
-      { q: "Dá para escolher a dificuldade?", a: "Sim, a dificuldade é escolhida no menu e o jogo lembra a sua escolha, assim como o volume da música e dos efeitos, no navegador." },
-      { q: "Como sobreviver aos chefes?", a: "Passe os primeiros segundos só desviando, para ler o padrão de ataque. Cada chefe tem momentos em que fica vulnerável; concentre o fogo neles e guarde os power-ups mais fortes para essas lutas." },
-      { q: "Quais são os controles do 3INVADER?", a: "No computador, setas esquerda e direita (ou A e D) para mover a nave e barra de espaço para atirar. No celular, os botões na tela fazem o movimento e o tiro." },
+      { q: "Quantas fases e chefes o 3INVADER tem?", a: "25 fases em 5 mundos. A quinta fase de cada mundo é a do chefe — cinco chefes no total —, e depois dele a partida segue para o mundo seguinte." },
+      { q: "Dá para escolher a dificuldade?", a: "Sim, entre quatro: Novato, Médio, Experiente e “Tá Maluco?”. Ela muda a resistência dos inimigos e dos chefes, a frequência dos tiros inimigos e a chance de cair power-up. O jogo lembra a sua escolha, assim como o volume da música e dos efeitos, no navegador." },
+      { q: "Como sobreviver aos chefes?", a: "Você começa com 3 vidas, 5 bombas e 3 continues; ao continuar, volta na fase em que parou e mantém os pontos. Guarde bombas para os chefes: cada uma apaga todos os tiros inimigos da tela, causa dano em todos os inimigos e deixa a nave invulnerável por um instante." },
+      { q: "Quais são os controles do 3INVADER?", a: "No computador, setas ou WASD movem a nave nas quatro direções, Espaço ou N atira e M solta uma bomba. No celular, arraste o dedo na tela para mover a nave — enquanto o dedo está na tela, ela atira sozinha — e use o botão de bomba." },
     ],
     en: [
-      { q: "How many stages and bosses does 3INVADER have?", a: "25 stages across 5 worlds, with a boss at the end of each world — five bosses in total. Beating a world's boss unlocks the next one." },
-      { q: "Can I choose the difficulty?", a: "Yes, difficulty is picked in the menu and the game remembers your choice, along with music and sound effect volume, in your browser." },
-      { q: "How do I survive the bosses?", a: "Spend the first seconds just dodging to read the attack pattern. Every boss has moments when it is vulnerable; focus your fire there and save your strongest power-ups for those fights." },
-      { q: "What are the controls in 3INVADER?", a: "On a computer, left and right arrows (or A and D) move the ship and the space bar fires. On a phone, on-screen buttons handle movement and shooting." },
+      { q: "How many stages and bosses does 3INVADER have?", a: "25 stages across 5 worlds. The fifth stage of each world is the boss stage — five bosses in total — and after it the run moves on to the next world." },
+      { q: "Can I choose the difficulty?", a: "Yes, from four: Rookie, Normal, Veteran and “Are You Crazy?”. It changes how tough enemies and bosses are, how often enemies shoot and how often power-ups drop. The game remembers your choice, along with music and sound effect volume, in your browser." },
+      { q: "How do I survive the bosses?", a: "You start with 3 lives, 5 bombs and 3 continues; continuing puts you back on the stage where you fell and keeps your score. Save bombs for the bosses: each one wipes every enemy shot off the screen, damages every enemy and makes your ship invulnerable for a moment." },
+      { q: "What are the controls in 3INVADER?", a: "On a computer, the arrow keys or WASD move the ship in four directions, Space or N fires and M drops a bomb. On a phone, drag your finger on the screen to move the ship — while your finger is down it fires on its own — and use the bomb button." },
     ],
   },
   kungfucastle: {
