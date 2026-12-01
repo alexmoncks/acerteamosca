@@ -15,7 +15,7 @@ Acerte a Mosca (English: Nailed the Fly) is a free-to-play browser gaming platfo
 - [Acerte a Mosca](https://acerteamosca.com.br/jogos/acerteamosca): Reflex arcade game — swat the mosquito with a slipper
 - [Pong](https://acerteamosca.com.br/jogos/pong): Classic Pong with CPU, local, and online multiplayer
 - [Ships](https://acerteamosca.com.br/jogos/ships): Space navigation maze with ricocheting shots and online multiplayer
-- [Wordle](https://acerteamosca.com.br/jogos/wordle): Word guessing game (5 letters, 6 attempts) in Portuguese and English
+- [Wordle](https://acerteamosca.com.br/jogos/wordle): Word guessing game (5 letters, 6 attempts) in Portuguese and English; every match draws a new word
 - [Memory](https://acerteamosca.com.br/jogos/memory): Matching pairs card game with online multiplayer
 - [2048](https://acerteamosca.com.br/jogos/2048): Sliding number puzzle with solo and online multiplayer modes
 - [Bubble Shooter](https://acerteamosca.com.br/jogos/bubbleshooter): Bubble popping arcade game
@@ -25,10 +25,23 @@ Acerte a Mosca (English: Nailed the Fly) is a free-to-play browser gaming platfo
 - [Batalha Naval](https://acerteamosca.com.br/jogos/batalha-naval): Battleship strategy game with CPU or online multiplayer
 - [Brick Breaker](https://acerteamosca.com.br/jogos/brickbreaker): Arkanoid-style brick breaking — 25 stages across 5 worlds
 - [3INVADER](https://acerteamosca.com.br/jogos/3invader): Space shooter — 25 stages, 5 worlds, 5 epic bosses
+- [Kung Fu Castle](https://acerteamosca.com.br/jogos/kungfucastle): Side-scrolling beat 'em up, 5 stages with a boss each — in development (not indexed yet), no registration needed
+
+## Pages
+
+- [All games](https://acerteamosca.com.br/jogos): Catalogue grouped by style, with a summary of every game
+- [FAQ](https://acerteamosca.com.br/faq): Registration and data, playing on mobile, installing the app, online rooms, saved records
+- [About](https://acerteamosca.com.br/sobre)
+- [Contact](https://acerteamosca.com.br/contato)
+- [Privacy Policy](https://acerteamosca.com.br/politica-de-privacidade)
+- [Terms of Use](https://acerteamosca.com.br/termos-de-uso)
+
+Every game page carries a full guide in the server HTML: how to play, controls, strategy tips, origin of the genre and an FAQ.
 
 ## Features
 
-- No download or registration required
+- No download required
+- The 13 published games ask for a quick free player registration (name and email; WhatsApp optional) before the first match, to keep scores and rankings
 - Works on mobile and desktop browsers
 - Online multiplayer for Pong, Ships, Memory, 2048, and Batalha Naval
 - PWA support — installable as an app
