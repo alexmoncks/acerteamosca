@@ -8,6 +8,7 @@ import useJogador from "@/hooks/useJogador";
 import useGameFit from "@/hooks/useGameFit";
 import GameFit from "@/components/GameFit";
 import useLockScroll from "@/hooks/useLockScroll";
+import { clampPlayerX, shipHitsWall } from "./deep-attack-physics.js";
 
 // ── Constants ──────────────────────────────────────────────────────────
 const CANVAS_W = 400;
@@ -577,8 +578,11 @@ export default function DeepAttack() {
     // Player is at bottom of screen, corridor scrolls down, so player's corridor position is at the "beginning" of visible segments
     const playerSegIdx = Math.floor(g.corridorOffset / SEGMENT_HEIGHT) + Math.floor((CANVAS_H - g.playerY) / SEGMENT_HEIGHT);
     const clampSeg = g.corridor[Math.min(Math.max(playerSegIdx, 0), g.corridor.length - 1)];
+    let hitWall = false;
     if (clampSeg) {
-      g.playerX = Math.max(clampSeg.leftWall + 2, Math.min(clampSeg.rightWall - PLAYER_W - 2, g.playerX));
+      const unclampedX = g.playerX;
+      hitWall = shipHitsWall(unclampedX, clampSeg.leftWall, clampSeg.rightWall);
+      g.playerX = clampPlayerX(unclampedX, clampSeg.leftWall, clampSeg.rightWall);
     } else {
       g.playerX = Math.max(2, Math.min(CANVAS_W - PLAYER_W - 2, g.playerX));
     }
@@ -750,16 +754,15 @@ export default function DeepAttack() {
     }
 
     // ---- Collision: player vs walls ----
-    if (clampSeg) {
-      const shipLeft = g.playerX + 3;
-      const shipRight = g.playerX + PLAYER_W - 3;
-      if (shipLeft < clampSeg.leftWall || shipRight > clampSeg.rightWall) {
-        spawnExplosion(g.playerX + PLAYER_W / 2, g.playerY + PLAYER_H / 2, "#ff2d95", 20);
-        g.gameOver = true;
-        audioRef.current?.gameOver();
-        endGame(g);
-        return;
-      }
+    // hitWall veio da posição livre (antes do clamp). A nave já está presa
+    // no corredor e não atravessa o muro. O efeito deste bloco é o que ele
+    // já definia: fim da partida (este jogo não tem vidas: o toque encerra a partida).
+    if (hitWall) {
+      spawnExplosion(g.playerX + PLAYER_W / 2, g.playerY + PLAYER_H / 2, "#ff2d95", 20);
+      g.gameOver = true;
+      audioRef.current?.gameOver();
+      endGame(g);
+      return;
     }
 
     // ---- Drain energy ----
