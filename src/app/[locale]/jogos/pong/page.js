@@ -1,5 +1,5 @@
 import { setRequestLocale } from "next-intl/server";
-import { pageAlternates } from "@/lib/seo";
+import { pageAlternates, siteName } from "@/lib/seo";
 import GameInfo from "@/components/GameInfo";
 import AdBanner from "@/components/AdBanner";
 import GameClient from "./GameClient";
@@ -20,6 +20,9 @@ export async function generateMetadata({ params }) {
       : ["pong online", "pong free", "pong multiplayer", "arcade game", "retro game browser", "classic pong"],
     alternates: pageAlternates(locale, "/jogos/pong"),
     openGraph: {
+      type: "website",
+      siteName: siteName(locale),
+      locale: isPt ? "pt_BR" : "en_US",
       title: isPt ? "Pong Online - Jogue Grátis Multiplayer" : "Pong Online - Play Free Multiplayer",
       description: isPt
         ? "Clássico arcade de tênis! Solo contra CPU ou multiplayer online. Grátis no navegador."

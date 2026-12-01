@@ -1,5 +1,5 @@
 import { setRequestLocale } from "next-intl/server";
-import { pageAlternates } from "@/lib/seo";
+import { pageAlternates, siteName } from "@/lib/seo";
 import GameInfo from "@/components/GameInfo";
 import AdBanner from "@/components/AdBanner";
 import GameClient from "./GameClient";
@@ -20,6 +20,9 @@ export async function generateMetadata({ params }) {
       : ["battleship online", "batalha naval", "free battleship game", "strategy board game online", "browser battleship"],
     alternates: pageAlternates(locale, "/jogos/batalha-naval"),
     openGraph: {
+      type: "website",
+      siteName: siteName(locale),
+      locale: isPt ? "pt_BR" : "en_US",
       title: isPt ? "Batalha Naval — Jogue Online Grátis" : "Battleship — Play Free Online",
       description: isPt
         ? "Posicione sua frota e afunde os navios inimigos! Jogo online grátis."

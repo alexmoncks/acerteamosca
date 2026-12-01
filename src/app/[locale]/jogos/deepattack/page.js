@@ -1,5 +1,5 @@
 import { setRequestLocale } from "next-intl/server";
-import { pageAlternates } from "@/lib/seo";
+import { pageAlternates, siteName } from "@/lib/seo";
 import GameInfo from "@/components/GameInfo";
 import AdBanner from "@/components/AdBanner";
 import GameClient from "./GameClient";
@@ -20,6 +20,9 @@ export async function generateMetadata({ params }) {
       : ["deep attack", "space shooter", "river raid style", "vertical scrolling shooter", "free browser game online"],
     alternates: pageAlternates(locale, "/jogos/deepattack"),
     openGraph: {
+      type: "website",
+      siteName: siteName(locale),
+      locale: isPt ? "pt_BR" : "en_US",
       title: isPt ? "Deep Attack — Nave Espacial Online Grátis" : "Deep Attack — Free Online Space Shooter",
       description: isPt
         ? "Destrua aliens e sobreviva no corredor espacial! Estilo River Raid, grátis no navegador."

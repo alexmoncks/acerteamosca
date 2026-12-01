@@ -1,5 +1,5 @@
 import { setRequestLocale } from "next-intl/server";
-import { pageAlternates } from "@/lib/seo";
+import { pageAlternates, siteName } from "@/lib/seo";
 import GameInfo from "@/components/GameInfo";
 import AdBanner from "@/components/AdBanner";
 import GameClient from "./GameClient";
@@ -20,6 +20,9 @@ export async function generateMetadata({ params }) {
       : ["ships game", "ship battle online", "ricochet shooter", "top-down multiplayer", "free browser game"],
     alternates: pageAlternates(locale, "/jogos/ships"),
     openGraph: {
+      type: "website",
+      siteName: siteName(locale),
+      locale: isPt ? "pt_BR" : "en_US",
       title: isPt ? "Ships — Batalha de Naves Online Grátis" : "Ships — Free Online Ship Battle",
       description: isPt
         ? "Ricocheteie tiros nas paredes e destrua a nave inimiga! Jogo online grátis."

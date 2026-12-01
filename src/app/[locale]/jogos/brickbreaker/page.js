@@ -1,5 +1,5 @@
 import { setRequestLocale } from "next-intl/server";
-import { pageAlternates } from "@/lib/seo";
+import { pageAlternates, siteName } from "@/lib/seo";
 import GameInfo from "@/components/GameInfo";
 import AdBanner from "@/components/AdBanner";
 import GameClient from "./GameClient";
@@ -20,6 +20,9 @@ export async function generateMetadata({ params }) {
       : ["brick breaker", "arkanoid", "breakout", "block game", "free arcade game", "browser game"],
     alternates: pageAlternates(locale, "/jogos/brickbreaker"),
     openGraph: {
+      type: "website",
+      siteName: siteName(locale),
+      locale: isPt ? "pt_BR" : "en_US",
       title: isPt ? "Brick Breaker - Jogo Arkanoid Online Grátis" : "Brick Breaker - Free Arkanoid Game Online",
       description: isPt
         ? "25 fases, 5 mundos, power-ups e inimigos! Arcade de destruir blocos grátis no navegador."

@@ -1,5 +1,5 @@
 import { setRequestLocale } from "next-intl/server";
-import { pageAlternates } from "@/lib/seo";
+import { pageAlternates, siteName } from "@/lib/seo";
 import GameInfo from "@/components/GameInfo";
 import AdBanner from "@/components/AdBanner";
 import GameClient from "./GameClient";
@@ -20,6 +20,9 @@ export async function generateMetadata({ params }) {
       : ["wordle portuguese", "wordle brazilian", "wordle online", "word game", "guess the word"],
     alternates: pageAlternates(locale, "/jogos/wordle"),
     openGraph: {
+      type: "website",
+      siteName: siteName(locale),
+      locale: isPt ? "pt_BR" : "en_US",
       title: isPt ? "Wordle em Português - Jogue Grátis" : "Wordle in Portuguese - Play Free",
       description: isPt
         ? "Adivinhe a palavra de 5 letras em 6 tentativas! Jogo online grátis."

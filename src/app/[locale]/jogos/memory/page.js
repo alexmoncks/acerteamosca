@@ -1,5 +1,5 @@
 import { setRequestLocale } from "next-intl/server";
-import { pageAlternates } from "@/lib/seo";
+import { pageAlternates, siteName } from "@/lib/seo";
 import GameInfo from "@/components/GameInfo";
 import AdBanner from "@/components/AdBanner";
 import GameClient from "./GameClient";
@@ -20,6 +20,9 @@ export async function generateMetadata({ params }) {
       : ["memory game online", "memory game free", "card matching game", "memory game browser", "concentration game", "memory multiplayer"],
     alternates: pageAlternates(locale, "/jogos/memory"),
     openGraph: {
+      type: "website",
+      siteName: siteName(locale),
+      locale: isPt ? "pt_BR" : "en_US",
       title: isPt ? "Jogo da Memória Online - Jogue Grátis" : "Memory Game Online - Play Free",
       description: isPt
         ? "Combine os pares de cartas! 3 dificuldades, modo cronometrado e multiplayer online. Grátis no navegador."

@@ -1,5 +1,5 @@
 import { setRequestLocale } from "next-intl/server";
-import { pageAlternates } from "@/lib/seo";
+import { pageAlternates, siteName } from "@/lib/seo";
 import GameInfo from "@/components/GameInfo";
 import AdBanner from "@/components/AdBanner";
 import GameClient from "./GameClient";
@@ -20,6 +20,9 @@ export async function generateMetadata({ params }) {
       : ["2048 online", "2048 free", "2048 game", "2048 multiplayer", "puzzle game", "number puzzle", "2048 browser"],
     alternates: pageAlternates(locale, "/jogos/2048"),
     openGraph: {
+      type: "website",
+      siteName: siteName(locale),
+      locale: isPt ? "pt_BR" : "en_US",
       title: isPt ? "2048 Online - Jogue Grátis Multiplayer" : "2048 Online - Play Free Multiplayer",
       description: isPt
         ? "Deslize os blocos e chegue ao 2048! Solo ou corrida multiplayer online. Grátis no navegador."

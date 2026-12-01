@@ -1,5 +1,5 @@
 import { setRequestLocale } from "next-intl/server";
-import { pageAlternates } from "@/lib/seo";
+import { pageAlternates, siteName } from "@/lib/seo";
 import GameInfo from "@/components/GameInfo";
 import AdBanner from "@/components/AdBanner";
 import GameClient from "./GameClient";
@@ -20,6 +20,9 @@ export async function generateMetadata({ params }) {
       : ["bubble shooter online", "bubble shooter free", "bubble game", "pop bubbles", "bubble shooter browser", "puzzle bubble"],
     alternates: pageAlternates(locale, "/jogos/bubbleshooter"),
     openGraph: {
+      type: "website",
+      siteName: siteName(locale),
+      locale: isPt ? "pt_BR" : "en_US",
       title: isPt ? "Bubble Shooter Online - Jogue Grátis" : "Bubble Shooter Online - Play Free",
       description: isPt
         ? "Mire e estoure bolhas coloridas! Clássico jogo de bolhas online grátis no navegador."

@@ -1,5 +1,5 @@
 import { setRequestLocale } from "next-intl/server";
-import { pageAlternates } from "@/lib/seo";
+import { pageAlternates, siteName } from "@/lib/seo";
 import GameInfo from "@/components/GameInfo";
 import AdBanner from "@/components/AdBanner";
 import GameClient from "./GameClient";
@@ -20,6 +20,9 @@ export async function generateMetadata({ params }) {
       : ["target shooter online", "skeet shooting game", "clay pigeon game", "shooting game free", "reflex game browser", "target shooting online"],
     alternates: pageAlternates(locale, "/jogos/tiroaoalvo"),
     openGraph: {
+      type: "website",
+      siteName: siteName(locale),
+      locale: isPt ? "pt_BR" : "en_US",
       title: isPt ? "Tiro ao Alvo Online - Jogue Grátis" : "Target Shooter Online - Play Free",
       description: isPt
         ? "Acerte os pratos de argila com timing perfeito! Dois botões, reflexo puro. Grátis no navegador."

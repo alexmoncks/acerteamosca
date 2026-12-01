@@ -1,5 +1,5 @@
 import { setRequestLocale } from "next-intl/server";
-import { pageAlternates } from "@/lib/seo";
+import { pageAlternates, siteName } from "@/lib/seo";
 import GameInfo from "@/components/GameInfo";
 import AdBanner from "@/components/AdBanner";
 import GameClient from "./GameClient";
@@ -20,6 +20,9 @@ export async function generateMetadata({ params }) {
       : ["nailed the fly", "swat the fly", "reflex game", "whack a mole", "free online game", "browser arcade"],
     alternates: pageAlternates(locale, "/jogos/acerteamosca"),
     openGraph: {
+      type: "website",
+      siteName: siteName(locale),
+      locale: isPt ? "pt_BR" : "en_US",
       title: isPt ? "Acerte a Mosca - Jogue Grátis Online" : "Nailed The Fly - Play Free Online",
       description: isPt
         ? "Acerte a mosca com o chinelo antes que ela suma! Jogo de reflexo grátis no navegador."

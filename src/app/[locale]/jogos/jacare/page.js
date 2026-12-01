@@ -1,5 +1,5 @@
 import { setRequestLocale } from "next-intl/server";
-import { pageAlternates } from "@/lib/seo";
+import { pageAlternates, siteName } from "@/lib/seo";
 import GameInfo from "@/components/GameInfo";
 import AdBanner from "@/components/AdBanner";
 import GameClient from "./GameClient";
@@ -20,6 +20,9 @@ export async function generateMetadata({ params }) {
       : ["jacare game", "frogger online", "frogger free", "frogger browser", "crossy road style", "dodge cars game", "retro arcade online"],
     alternates: pageAlternates(locale, "/jogos/jacare"),
     openGraph: {
+      type: "website",
+      siteName: siteName(locale),
+      locale: isPt ? "pt_BR" : "en_US",
       title: isPt ? "Jogo do Jacaré - Frogger Online Grátis" : "Jacare - Frogger-Style Game Free Online",
       description: isPt
         ? "Atravesse a rua e o rio com o jacaré! Desvie de carros, pule em troncos. Grátis no navegador."

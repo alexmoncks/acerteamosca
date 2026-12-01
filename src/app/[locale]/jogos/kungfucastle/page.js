@@ -1,5 +1,5 @@
 import { setRequestLocale } from "next-intl/server";
-import { localeUrl } from "@/lib/seo";
+import { localeUrl, siteName } from "@/lib/seo";
 import GameInfo from "@/components/GameInfo";
 import GameClient from "./GameClient";
 import JsonLd from "@/components/JsonLd";
@@ -34,6 +34,9 @@ export async function generateMetadata({ params }) {
     // volte para pageAlternates(locale, "/jogos/kungfucastle").
     alternates: { canonical: localeUrl(locale, "/jogos/kungfucastle") },
     openGraph: {
+      type: "website",
+      siteName: siteName(locale),
+      locale: isPt ? "pt_BR" : "en_US",
       title: isPt ? "Kung Fu Castle - Beat-em-up Online Grátis" : "Kung Fu Castle - Free Beat-em-up Online",
       description: isPt
         ? "Suba o castelo andar por andar enfrentando capangas e bosses! Grátis no navegador."
