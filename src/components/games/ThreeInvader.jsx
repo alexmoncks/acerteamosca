@@ -8,6 +8,7 @@ import useGameFit from "@/hooks/useGameFit";
 import GameFit from "@/components/GameFit";
 import { deltaClienteParaLogico } from "@/lib/game-fit";
 import useLockScroll from "@/hooks/useLockScroll";
+import { canContinue, nextContinueCount } from "./three-invader-continues.js";
 
 // ── i18n ref (set inside component, used by canvas drawing functions) ──
 let _t = (k) => k;
@@ -3732,6 +3733,7 @@ export default function ThreeInvader() {
       setContinueCount(10);
       setScreen("gameover");
     } else {
+      setContinueCount(0);
       setScreen("gameover");
     }
   }
@@ -4357,10 +4359,11 @@ export default function ThreeInvader() {
   };
 
   const handleContinue = () => {
-    if (!finalStats || finalStats.continues <= 0) return;
     const g = gameRef.current;
+    const left = g?.continues ?? finalStats?.continues ?? 0;
+    if (!canContinue(left)) return;
     initAudio();
-    initGame(g?.phase || 1, 3, g?.score || 0, 5, (g?.continues || 3) - 1);
+    initGame(g?.phase || 1, 3, g?.score || 0, 5, nextContinueCount(left));
     setScreen("playing");
   };
 
