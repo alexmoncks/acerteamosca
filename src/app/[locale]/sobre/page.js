@@ -51,7 +51,7 @@ const contentPT = {
       h: "Tecnologia",
       p: [
         "Os jogos são desenvolvidos com HTML5, JavaScript moderno, React, Next.js e Pixi.js. Todo o código roda no navegador, sem necessidade de download. Para multiplayer, usamos servidores WebSocket leves hospedados no Brasil.",
-        "O site é progressivo (PWA): você pode instalar o Acerte a Mosca como um app no celular ou desktop e jogar até offline em alguns títulos.",
+        "O site é progressivo (PWA): você pode instalar o Acerte a Mosca como um app na tela inicial do celular ou do computador. Os jogos são feitos para jogar com internet — o cadastro, os recordes e as salas online dependem da conexão.",
       ],
     },
     {
@@ -91,7 +91,7 @@ const contentEN = {
       h: "Technology",
       p: [
         "Games are built with HTML5, modern JavaScript, React, Next.js and Pixi.js. Everything runs in the browser, no download required. For multiplayer, we use lightweight WebSocket servers hosted in Brazil.",
-        "The site is a PWA: you can install Nailed The Fly as an app on mobile or desktop and even play some titles offline.",
+        "The site is a PWA: you can install Nailed The Fly as an app on the home screen of your phone or computer. The games are meant to be played online — registration, records and online rooms all need a connection.",
       ],
     },
     {
