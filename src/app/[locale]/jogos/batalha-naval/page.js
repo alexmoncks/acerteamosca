@@ -74,7 +74,7 @@ const content = {
       {
         summary: "Como jogar",
         body: [
-          "Cada jogador tem dois grids de 10x10: um onde você posiciona sua frota (porta-aviões, contratorpedeiros, submarinos e outros navios de tamanhos diferentes) e outro onde você registra seus palpites contra o inimigo. Na fase de posicionamento, arraste ou clique para colocar cada navio — você pode escolher orientação horizontal ou vertical.",
+          "Cada jogador tem dois grids de 10×10: um onde você posiciona sua frota — um porta-aviões (5 casas), um navio de guerra (4), dois cruzadores (3) e três submarinos (2) — e outro onde registra os palpites contra o inimigo. Na fase de posicionamento, selecione o navio e clique no grid para colocá-lo; um botão gira a orientação entre horizontal e vertical.",
           "Na fase de batalha, os turnos se alternam: você escolhe uma coordenada no grid inimigo (por exemplo, C5) e o sistema revela 'água' se errou ou 'acerto' e 'afundou' se acertou um navio. O primeiro jogador a afundar toda a frota adversária vence. Contra a CPU, há três níveis: fácil (tiros aleatórios), médio (explora adjacências) e difícil (usa lógica de probabilidade).",
         ],
       },
@@ -109,7 +109,7 @@ const content = {
       {
         summary: "How to play",
         body: [
-          "Each player has two 10x10 grids: one where you place your fleet (aircraft carrier, destroyers, submarines and other ships of different lengths) and one where you track your guesses against the enemy. During the placement phase, drag or click to position each ship — you can choose horizontal or vertical orientation.",
+          "Each player has two 10×10 grids: one where you place your fleet — one carrier (5 squares), one battleship (4), two cruisers (3) and three submarines (2) — and one where you track your guesses against the enemy. During the placement phase, select the ship and click the grid to place it; a button flips the orientation between horizontal and vertical.",
           "In the battle phase, turns alternate: you pick a coordinate on the enemy grid (for example, C5) and the system reveals 'miss' if you're wrong, or 'hit' and 'sunk' when you strike a ship. The first player to sink the entire enemy fleet wins. Against the CPU, three difficulty levels are available: easy (random shots), medium (explores adjacent cells after a hit), and hard (uses probability logic).",
         ],
       },

@@ -96,13 +96,13 @@ const content = {
         summary: "Controles",
         body: [
           "No computador, use as setas (ou A e D) para andar, seta para baixo (ou S) para agachar e espaço, seta para cima ou W para pular. Z ou N dão soco, X ou M dão chute. Toque duas vezes na direção em que anda para correr, e duas vezes na direção oposta para dar um mortal para trás e esquivar. No celular, use o direcional na tela para mover e os botões de ataque na lateral direita.",
-          "Combinar socos e chutes cria combos que causam mais dano e empurram os inimigos — muito mais eficiente do que ataques soltos.",
+          "O chute causa mais dano e tem mais alcance que o soco, e cada golpe empurra o inimigo para trás.",
         ],
       },
       {
         summary: "Dicas e estratégias",
         body: [
-          "Use combos de soco e chute em vez de ataques soltos — os danos são maiores e você controla melhor a posição dos inimigos. Mantenha distância de inimigos que carregam armas: tente acertá-los no momento em que avançam em vez de encostar neles. Aprenda os padrões dos bosses antes de sair atacando — cada boss tem janelas de vulnerabilidade após certos ataques. Com pouca vida, recue e use a esquiva para ganhar tempo enquanto a barra se recupera. Não fique encostado nas bordas da tela, pois capangas surgem dos dois lados e você pode ficar cercado.",
+          "Prefira o chute quando precisar de mais alcance e dano, e o soco para um golpe mais curto. Cada acerto empurra o inimigo, o que ajuda a controlar o espaço. Mantenha distância de inimigos que carregam armas: tente acertá-los no momento em que avançam em vez de encostar neles. Aprenda os padrões dos bosses antes de sair atacando — cada boss tem janelas de vulnerabilidade após certos ataques. Com pouca vida, recue e use a esquiva para ganhar tempo enquanto a barra se recupera. Não fique encostado nas bordas da tela, pois capangas surgem dos dois lados e você pode ficar cercado.",
         ],
       },
       {
@@ -130,13 +130,13 @@ const content = {
         summary: "Controls",
         body: [
           "On desktop, use the arrows (or A and D) to walk, down arrow (or S) to crouch and space, up arrow or W to jump. Z or N punch, X or M kick. Double-tap the direction you are walking to run, and double-tap the opposite way to backflip and dodge. On mobile, use the on-screen pad to move and the attack buttons on the right side.",
-          "Combining punches and kicks creates combos that deal more damage and control enemy positioning — far more efficient than isolated attacks.",
+          "A kick deals more damage and has more reach than a punch, and each hit pushes the enemy back.",
         ],
       },
       {
         summary: "Tips and strategies",
         body: [
-          "Use punch-and-kick combos instead of isolated attacks — the damage is higher and you control enemy position better. Keep distance from weapon-carrying enemies: try to hit them as they move toward you rather than getting in close. Learn boss patterns before going all-out — every boss has vulnerability windows after certain attacks. When your health is low, back off and use the dodge to buy time while the bar refills. Don't hug the screen edges, as minions spawn from both sides and you can quickly get surrounded.",
+          "Prefer a kick when you need more reach and damage, and a punch for a shorter hit. Each successful hit pushes the enemy, which helps you control the space. Keep distance from weapon-carrying enemies: try to hit them as they move toward you rather than getting in close. Learn boss patterns before going all-out — every boss has vulnerability windows after certain attacks. When your health is low, back off and use the dodge to buy time while the bar refills. Don't hug the screen edges, as minions spawn from both sides and you can quickly get surrounded.",
         ],
       },
       {
