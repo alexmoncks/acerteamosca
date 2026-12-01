@@ -7,7 +7,9 @@
   },
   "navbar": {
     "brand": "ACERTE A MOSCA",
-    "games": "JOGOS"
+    "games": "JOGOS",
+    "kungfu": "KUNG FU CASTLE",
+    "kungfuShort": "KUNG FU"
   },
   "home": {
     "subtitle": "JOGOS ONLINE GRÁTIS",
@@ -687,7 +689,9 @@
     "privacy": "Política de Privacidade",
     "terms": "Termos de Uso",
     "privacyChoices": "Privacidade e cookies",
-    "tagline": "© 2026 Acerte a Mosca · v1.0 powered by chineladas"
+    "tagline": "© 2026 Acerte a Mosca · v1.0 powered by chineladas",
+    "games": "Jogos",
+    "faq": "Perguntas frequentes"
   },
   "common": {
     "playFree": "Jogue grátis em acerteamosca.com.br",

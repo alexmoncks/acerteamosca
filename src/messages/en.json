@@ -7,7 +7,9 @@
   },
   "navbar": {
     "brand": "NAILED THE FLY",
-    "games": "GAMES"
+    "games": "GAMES",
+    "kungfu": "KUNG FU CASTLE",
+    "kungfuShort": "KUNG FU"
   },
   "home": {
     "subtitle": "FREE ONLINE GAMES",
@@ -687,7 +689,9 @@
     "privacy": "Privacy Policy",
     "terms": "Terms of Use",
     "privacyChoices": "Privacy & cookies",
-    "tagline": "© 2026 Nailed The Fly · v1.0"
+    "tagline": "© 2026 Nailed The Fly · v1.0",
+    "games": "Games",
+    "faq": "FAQ"
   },
   "common": {
     "playFree": "Play free at acerteamosca.com.br",

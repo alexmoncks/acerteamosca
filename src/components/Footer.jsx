@@ -35,6 +35,12 @@ export default async function Footer() {
           marginBottom: 18,
         }}
       >
+        <Link href="/jogos" style={linkStyle}>
+          {t("games")}
+        </Link>
+        <Link href="/faq" style={linkStyle}>
+          {t("faq")}
+        </Link>
         <Link href="/sobre" style={linkStyle}>
           {t("about")}
         </Link>

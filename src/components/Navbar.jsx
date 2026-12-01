@@ -8,7 +8,7 @@ export default function Navbar() {
   const t = useTranslations("navbar");
   const locale = useLocale();
   const pathname = usePathname();
-  const isHome = pathname === "/";
+  const isKungFu = pathname === "/jogos/kungfucastle";
   const nextLocale = locale === "pt" ? "en" : "pt";
 
   // Cada idioma mora no próprio domínio, então trocar de idioma é trocar de
@@ -47,7 +47,7 @@ export default function Navbar() {
         textDecoration: "none",
       }}>
         <span style={{ fontSize: 22 }}>🩴</span>
-        <span style={{
+        <span className="nav-brand-text" style={{
           fontFamily: "'Press Start 2P', monospace",
           fontSize: 11,
           color: "#00f0ff",
@@ -58,26 +58,28 @@ export default function Navbar() {
         </span>
       </Link>
 
-      <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-        {!isHome && (
-          <Link href="/" style={{
-            display: "flex",
-            alignItems: "center",
-            gap: 6,
-            padding: "6px 14px",
-            background: "rgba(0,240,255,0.08)",
-            border: "1px solid rgba(0,240,255,0.2)",
-            borderRadius: 6,
-            color: "#00f0ff",
-            fontFamily: "'Press Start 2P', monospace",
-            fontSize: 8,
-            letterSpacing: 1,
-            textDecoration: "none",
-            transition: "all 0.2s",
-          }}>
-            ← {t("games")}
-          </Link>
-        )}
+      <div className="nav-links" style={{ display: "flex", alignItems: "center", gap: 8 }}>
+        {/* Menu do topo (auditoria AdSense de 01/12/2026): o catálogo e o
+            Kung Fu Castle ficam a um clique de qualquer página, no HTML do
+            servidor. Antes só havia "← JOGOS" fora da home, apontando para a
+            própria home. O rótulo longo do Kung Fu Castle dá lugar ao curto
+            em tela estreita (globals.css, .nav-label-*). */}
+        <Link
+          href="/jogos"
+          aria-current={pathname === "/jogos" ? "page" : undefined}
+          style={navLinkStyle(pathname === "/jogos", "#00f0ff")}
+        >
+          {t("games")}
+        </Link>
+        <Link
+          href="/jogos/kungfucastle"
+          aria-current={isKungFu ? "page" : undefined}
+          style={navLinkStyle(isKungFu, "#ffb000")}
+        >
+          <span aria-hidden="true">🥋</span>
+          <span className="nav-label-full">{t("kungfu")}</span>
+          <span className="nav-label-short">{t("kungfuShort")}</span>
+        </Link>
 
         <a
           href={switchHref}
@@ -106,4 +108,23 @@ export default function Navbar() {
       </div>
     </nav>
   );
+}
+
+function navLinkStyle(active, color) {
+  return {
+    display: "flex",
+    alignItems: "center",
+    gap: 6,
+    padding: "6px 10px",
+    background: active ? `${color}26` : `${color}14`,
+    border: `1px solid ${active ? color : `${color}40`}`,
+    borderRadius: 6,
+    color,
+    fontFamily: "'Press Start 2P', monospace",
+    fontSize: 8,
+    letterSpacing: 1,
+    textDecoration: "none",
+    whiteSpace: "nowrap",
+    transition: "all 0.2s",
+  };
 }

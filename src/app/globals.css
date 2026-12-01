@@ -145,3 +145,15 @@ ins.adsbygoogle[data-ad-status="unfilled"] {
 html[data-aam-ads="on"] .ad-slot[data-ad-vazio]:not([data-placement="home_top"]) {
   display: none;
 }
+
+/* Menu do topo (src/components/Navbar.jsx): em tela estreita o Kung Fu Castle
+   usa o rótulo curto e, abaixo de 480px, a marca fica só com o ícone, para os
+   três links caberem numa linha sem rolagem horizontal. */
+.nav-label-short { display: none; }
+@media (max-width: 640px) {
+  .nav-label-full { display: none; }
+  .nav-label-short { display: inline; }
+}
+@media (max-width: 480px) {
+  .nav-brand-text { display: none; }
+}
