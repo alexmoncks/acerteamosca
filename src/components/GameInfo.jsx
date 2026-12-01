@@ -16,11 +16,33 @@
 // Fica no topo do bloco editorial, logo abaixo do jogo, e não acima: o
 // 3INVADER e o Kung Fu Castle ocupam a altura exata da tela, e uma linha a
 // mais em cima empurraria os controles para fora no celular.
+//
+// No fim do bloco vêm as perguntas frequentes do jogo (src/data/game-faq.js),
+// também no HTML do servidor, com o FAQPage correspondente no JSON-LD: o
+// texto visível e o dado estruturado saem da mesma lista, então não divergem.
 import { getTranslations } from "next-intl/server";
+import { gameFaq } from "@/data/game-faq";
+import { jsonLdHtml } from "@/lib/json-ld";
+import { localeUrl } from "@/lib/seo";
 
 export default async function GameInfo({ slug, content, locale }) {
   const c = locale === "en" ? content.en : content.pt;
   const t = await getTranslations({ locale, namespace: "gameHeadings" });
+  const faq = gameFaq(slug, locale);
+  const isEn = locale === "en";
+  const faqLd = faq.length
+    ? {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        url: localeUrl(locale, `/jogos/${slug}`),
+        inLanguage: isEn ? "en" : "pt-BR",
+        mainEntity: faq.map((f) => ({
+          "@type": "Question",
+          name: f.q,
+          acceptedAnswer: { "@type": "Answer", text: f.a },
+        })),
+      }
+    : null;
 
   return (
     // O <h1> é da página, não da seção "Sobre o jogo": fica fora da <section>
@@ -45,9 +67,32 @@ export default async function GameInfo({ slug, content, locale }) {
           </section>
         ))}
       </section>
+      {faq.length > 0 && (
+        <section aria-labelledby="game-faq-title" style={faqSectionStyle}>
+          <h2 id="game-faq-title" style={h2Style}>
+            {isEn ? "Frequently asked questions" : "Perguntas frequentes"}
+          </h2>
+          {faq.map((f, i) => (
+            <div key={i} style={sectionStyle}>
+              <h3 style={h3Style}>{f.q}</h3>
+              <div style={bodyStyle}>
+                <p style={paraStyle}>{f.a}</p>
+              </div>
+            </div>
+          ))}
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: jsonLdHtml(faqLd) }}
+          />
+        </section>
+      )}
     </div>
   );
 }
+
+const faqSectionStyle = {
+  marginTop: 32,
+};
 
 const wrapperStyle = {
   maxWidth: 800,

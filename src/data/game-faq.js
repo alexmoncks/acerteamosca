@@ -1,0 +1,217 @@
+// Perguntas frequentes de cada jogo, mostradas no fim do texto editorial
+// (src/components/GameInfo.jsx) e publicadas como FAQPage no JSON-LD.
+//
+// Auditoria AdSense de 01/12/2026 ("conteúdo de baixo valor"): as páginas de
+// jogo já tinham como jogar, controles, dicas e origem, mas nada respondia às
+// dúvidas práticas de quem chega pela busca. Cada resposta aqui foi conferida
+// no código do jogo (modos, controles, fases, o que fica salvo no navegador).
+// Nada de afirmação genérica repetida em todos os jogos: o que vale para o
+// site inteiro (cadastro, celular, instalar o app) mora em /faq.
+//
+// Sem import nenhum de propósito: os testes carregam este arquivo direto.
+
+export const GAME_FAQ = {
+  acerteamosca: {
+    pt: [
+      { q: "Quanto tempo dura uma partida de Acerte a Mosca?", a: "Uma rodada dura 30 segundos: o relógio corre desde a primeira mosca e o jogo acaba quando o tempo zera. É um jogo para partidas rápidas — dá para jogar uma rodada inteira na fila do mercado e outra logo em seguida para tentar bater o próprio recorde." },
+      { q: "O que é o combo e por que ele importa tanto?", a: "O combo é a sequência de moscas acertadas sem deixar nenhuma escapar. Enquanto a sequência dura, o multiplicador aumenta e cada acerto vale mais. Uma mosca que foge zera a sequência, por isso um acerto seguro vale mais do que arriscar uma mosca distante e quebrar a série." },
+      { q: "Por que fica mais difícil com o passar do tempo?", a: "Conforme a rodada avança, as moscas ficam menos tempo na tela antes de voar embora. O jogo começa permissivo para você entrar no ritmo e vai apertando a janela de reação — é isso que separa uma pontuação mediana de uma boa." },
+      { q: "Preciso acertar a mosca com precisão?", a: "Não. A área de acerto do chinelo é generosa: o que conta é a velocidade da reação, não a mira milimétrica. No celular, um toque rápido sobre a mosca basta; no computador, um clique." },
+    ],
+    en: [
+      { q: "How long does a round of Nailed the Fly last?", a: "A round lasts 30 seconds: the clock starts with the first fly and the game ends when it hits zero. It is built for quick sessions — you can play a whole round while waiting in line and go again right away to beat your own record." },
+      { q: "What is the combo and why does it matter?", a: "The combo is the streak of flies you hit without letting any escape. While the streak lasts the multiplier grows and every hit is worth more. One fly that gets away resets it, so a safe hit is worth more than gambling on a far-away fly and breaking the chain." },
+      { q: "Why does it get harder over time?", a: "As the round goes on, flies stay on screen for less time before flying off. The game starts forgiving so you can find the rhythm, then keeps shrinking the reaction window — that is what separates an average score from a great one." },
+      { q: "Do I need pixel-perfect aim?", a: "No. The flip-flop's hit area is generous: what counts is reaction speed, not precise aim. On a phone a quick tap on the fly is enough; on a computer, a click." },
+    ],
+  },
+  pong: {
+    pt: [
+      { q: "Quais modos de jogo o Pong tem?", a: "Três: contra a CPU, com dificuldade fácil, média ou difícil; local, com dois jogadores no mesmo teclado (disponível no computador); e online, em que você cria uma sala ou entra na de outra pessoa com o código da sala e joga em tempo real." },
+      { q: "Como jogar Pong online com um amigo?", a: "Escolha o modo online, crie uma sala e passe o código para o seu amigo. Ele entra na sala digitando o código, e a partida começa quando os dois estão conectados. Não é preciso instalar nada: os dois jogam pelo navegador, no computador ou no celular." },
+      { q: "Como mudar o ângulo da bola?", a: "O ponto da paddle em que a bola bate define a saída: no centro ela volta mais reta, nas pontas sai mais inclinada. Rebater com a ponta é a forma mais eficaz de tirar o adversário do lugar." },
+      { q: "Dá para jogar Pong no celular?", a: "Sim. No celular você arrasta o dedo na vertical e a paddle acompanha o toque. No computador, use as setas para cima e para baixo ou W e S." },
+    ],
+    en: [
+      { q: "Which game modes does Pong have?", a: "Three: against the CPU, with easy, medium or hard difficulty; local, with two players on the same keyboard (available on desktop); and online, where you create a room or join someone else's with the room code and play in real time." },
+      { q: "How do I play Pong online with a friend?", a: "Pick online mode, create a room and send the code to your friend. They join by typing the code, and the match starts once both are connected. Nothing to install: both of you play in the browser, on desktop or mobile." },
+      { q: "How do I change the ball's angle?", a: "Where the ball hits your paddle decides how it leaves: the centre sends it back straighter, the edges send it out at a sharper angle. Hitting with the edge is the most effective way to pull your opponent out of position." },
+      { q: "Can I play Pong on my phone?", a: "Yes. On a phone you drag your finger vertically and the paddle follows your touch. On a computer, use the up and down arrows or W and S." },
+    ],
+  },
+  ships: {
+    pt: [
+      { q: "Qual é o objetivo do Ships?", a: "Acertar a nave adversária antes de ser acertado, dentro de uma arena cheia de paredes. Os tiros não somem quando batem numa parede: eles ricocheteiam, e é aí que mora a estratégia." },
+      { q: "Meu próprio tiro pode me acertar?", a: "Pode. Um tiro que ricocheteia continua perigoso para qualquer nave no caminho, inclusive a sua. Em corredores estreitos, pense duas vezes antes de atirar contra a parede mais próxima." },
+      { q: "Posso jogar Ships sozinho?", a: "Sim. Além do multiplayer online, há o modo contra a CPU, com dificuldade fácil, média ou difícil. É um bom jeito de treinar os ricochetes antes de enfrentar outra pessoa." },
+      { q: "Quais são os controles do Ships?", a: "No computador, as setas giram e movem a nave e a barra de espaço atira. No celular aparecem um controle virtual para o movimento e um botão de tiro." },
+    ],
+    en: [
+      { q: "What is the goal in Ships?", a: "Hit the enemy ship before it hits you, inside an arena full of walls. Shots do not vanish when they hit a wall: they ricochet, and that is where the strategy lives." },
+      { q: "Can my own shot hit me?", a: "Yes. A ricocheting shot stays dangerous to any ship in its path, yours included. In narrow corridors, think twice before firing at the nearest wall." },
+      { q: "Can I play Ships alone?", a: "Yes. Besides online multiplayer there is a mode against the CPU, with easy, medium or hard difficulty. It is a good way to practise ricochets before facing another person." },
+      { q: "What are the controls in Ships?", a: "On a computer, the arrow keys rotate and move the ship and the space bar fires. On a phone you get a virtual stick for movement and a fire button." },
+    ],
+  },
+  wordle: {
+    pt: [
+      { q: "O Wordle BR tem uma palavra por dia?", a: "Não. Aqui cada partida sorteia uma palavra nova da lista, então você pode jogar quantas vezes quiser no mesmo dia, sem esperar o dia seguinte." },
+      { q: "O que significam as cores das letras?", a: "Verde: a letra está na palavra e na posição certa. Amarelo: a letra está na palavra, mas em outra posição. Cinza: a letra não faz parte da palavra. O teclado também guarda essas cores, para você não repetir letras já descartadas." },
+      { q: "Qual é uma boa primeira palavra?", a: "Uma palavra com vogais diferentes e sem letras repetidas, porque ela testa o maior número de letras comuns de uma vez. Na segunda tentativa, use consoantes que ainda não apareceram em vez de repetir as da primeira." },
+      { q: "Quantas tentativas eu tenho?", a: "Seis tentativas para descobrir uma palavra de cinco letras. Cada palpite precisa ser uma palavra de cinco letras; o feedback de cores aparece assim que você confirma." },
+    ],
+    en: [
+      { q: "Is there one word per day?", a: "No. Here every match draws a new word from the list, so you can play as many times as you like on the same day instead of waiting for tomorrow." },
+      { q: "What do the letter colours mean?", a: "Green: the letter is in the word, in the right spot. Yellow: the letter is in the word, but somewhere else. Grey: the letter is not in the word. The keyboard keeps those colours too, so you do not reuse letters you already ruled out." },
+      { q: "What is a good first word?", a: "A word with different vowels and no repeated letters, because it tests the largest number of common letters at once. On the second guess, use consonants that have not shown up yet instead of repeating the first ones." },
+      { q: "How many guesses do I get?", a: "Six guesses to find a five-letter word. Each guess must be a five-letter word; the colour feedback appears as soon as you confirm." },
+    ],
+  },
+  memory: {
+    pt: [
+      { q: "Quais modos o Jogo da Memória tem?", a: "O modo clássico, em que você encontra todos os pares com o menor número de tentativas; o modo desafio, com 60 segundos para achar o máximo de pares; e o multiplayer online, em que dois jogadores se revezam e vence quem fizer mais pares." },
+      { q: "Existe nível de dificuldade?", a: "Sim: fácil, médio e difícil. O que muda é o tamanho do tabuleiro: 6 pares no fácil, 8 no médio e 12 no difícil. Mais cartas significam mais posições para guardar de cabeça." },
+      { q: "Qual a melhor técnica para memorizar as cartas?", a: "Pense em posições, não em imagens soltas: associe cada figura a um lugar do tabuleiro (\"a estrela está no canto de cima\"). Explore primeiro bordas e cantos, que são mais fáceis de lembrar, e nunca vire uma carta ao acaso quando já conhece um par." },
+      { q: "Como funciona o multiplayer online?", a: "Um jogador cria a sala e passa o código; o outro entra com esse código. Os dois veem o mesmo tabuleiro e jogam em turnos; o placar de pares de cada um aparece no topo e vence quem fizer mais pares." },
+    ],
+    en: [
+      { q: "Which modes does the Memory Game have?", a: "Classic mode, where you find every pair in as few tries as possible; challenge mode, with 60 seconds to find as many pairs as you can; and online multiplayer, where two players take turns and whoever makes more pairs wins." },
+      { q: "Are there difficulty levels?", a: "Yes: easy, medium and hard. What changes is the board size: 6 pairs on easy, 8 on medium and 12 on hard. More cards mean more positions to keep in your head." },
+      { q: "What is the best way to memorise the cards?", a: "Think in positions, not isolated pictures: tie each picture to a spot on the board (\"the star is in the top corner\"). Explore the edges and corners first, which are easier to recall, and never flip a random card when you already know a pair." },
+      { q: "How does online multiplayer work?", a: "One player creates a room and shares the code; the other joins with that code. Both see the same board and play in turns; each player's pair count shows at the top and whoever makes more pairs wins." },
+    ],
+  },
+  "2048": {
+    pt: [
+      { q: "O jogo acaba quando eu chego no 2048?", a: "Chegar ao bloco 2048 é o objetivo clássico, mas a partida termina de verdade quando o tabuleiro 4×4 fica cheio e não existe mais nenhum movimento que junte dois blocos iguais." },
+      { q: "Qual é a estratégia mais segura no 2048?", a: "Escolha um canto e mantenha o maior bloco sempre nele, montando uma fileira decrescente a partir dali (por exemplo 512, 256, 128…). Evite a direção que tira o bloco grande do canto: se ele está embaixo, deslizar para cima é o movimento que mais desorganiza o tabuleiro." },
+      { q: "Como funciona a corrida multiplayer?", a: "Dois jogadores entram na mesma sala, com o código que um deles cria, e jogam cada um no seu tabuleiro ao mesmo tempo. Ganha quem chegar primeiro ao 2048 — ali vale mais a velocidade do que a jogada perfeita." },
+      { q: "Meu recorde no 2048 fica salvo?", a: "Sim: a melhor pontuação fica guardada no seu navegador. Se você limpar os dados do site ou trocar de aparelho, o recorde salvo localmente não vai junto." },
+    ],
+    en: [
+      { q: "Does the game end when I reach 2048?", a: "Reaching the 2048 tile is the classic goal, but the match really ends when the 4×4 board is full and no move can merge two equal tiles." },
+      { q: "What is the safest strategy in 2048?", a: "Pick a corner and always keep your biggest tile there, building a descending row from it (for example 512, 256, 128…). Avoid the direction that pulls the big tile out of the corner: if it sits at the bottom, swiping up is the move that wrecks the board the most." },
+      { q: "How does the multiplayer race work?", a: "Two players join the same room, using the code one of them creates, and each plays on their own board at the same time. Whoever reaches 2048 first wins — speed matters more than the perfect move." },
+      { q: "Is my best score saved?", a: "Yes: your best score is stored in your browser. If you clear the site's data or switch devices, the locally saved record does not come along." },
+    ],
+  },
+  bubbleshooter: {
+    pt: [
+      { q: "Quantas bolhas precisam se juntar para estourar?", a: "Três ou mais da mesma cor. Quando elas estouram, todas as bolhas que ficaram penduradas sem apoio também caem — é assim que nascem os combos grandes." },
+      { q: "Como acertar um grupo escondido atrás de outras bolhas?", a: "Use as paredes laterais. A bolha ricocheteia como numa mesa de sinuca, e a linha pontilhada mostra a trajetória prevista antes de você atirar." },
+      { q: "Quando o Bubble Shooter acaba?", a: "Quando você limpa a tela ou quando as bolhas, que descem aos poucos, chegam à linha do canhão. Por isso vale derrubar cedo os grupos que sustentam muitas outras bolhas." },
+      { q: "Como jogar no celular?", a: "Toque no ponto da tela para onde quer mandar a bolha: o canhão mira e atira naquela direção. No computador, aponte com o mouse e clique." },
+    ],
+    en: [
+      { q: "How many bubbles must connect to pop?", a: "Three or more of the same colour. When they pop, every bubble left hanging without support falls too — that is how big combos happen." },
+      { q: "How do I reach a group hidden behind other bubbles?", a: "Use the side walls. The bubble ricochets like a pool ball, and the dotted line shows the predicted path before you shoot." },
+      { q: "When does Bubble Shooter end?", a: "When you clear the screen, or when the bubbles, which slowly move down, reach the cannon line. That is why it pays to drop early the groups that hold up many other bubbles." },
+      { q: "How do I play on a phone?", a: "Tap the spot on the screen where you want the bubble to go: the cannon aims and fires in that direction. On a computer, aim with the mouse and click." },
+    ],
+  },
+  deepattack: {
+    pt: [
+      { q: "Que tipo de jogo é o Deep Attack?", a: "Um jogo de nave com rolagem vertical: o corredor espacial desce em sua direção e você controla o movimento lateral e os tiros. A inspiração é o River Raid, levado para o espaço." },
+      { q: "Existe um fim de jogo?", a: "O objetivo é sobreviver o máximo possível e bater o próprio recorde. A velocidade e a complexidade das formações aumentam com o tempo, então cada partida termina quando a nave é destruída." },
+      { q: "Como mirar em inimigos que se movem?", a: "Atire um pouco à frente do alvo, onde ele vai estar no próximo instante, e não onde ele está agora. As formações costumam se repetir por zona, então aprender o padrão ajuda mais do que reflexo puro." },
+      { q: "Quais são os controles do Deep Attack?", a: "No computador, setas esquerda e direita para mover e barra de espaço para atirar. No celular, um controle virtual para o movimento e um botão de tiro. O melhor recorde fica salvo no navegador." },
+    ],
+    en: [
+      { q: "What kind of game is Deep Attack?", a: "A vertical-scrolling ship game: the space corridor rolls towards you and you control sideways movement and shooting. The inspiration is River Raid, taken into space." },
+      { q: "Does the game have an ending?", a: "The goal is to survive as long as possible and beat your own record. Speed and enemy formations ramp up over time, so each run ends when your ship is destroyed." },
+      { q: "How do I hit moving enemies?", a: "Shoot slightly ahead of the target, where it will be a moment from now, not where it is. Formations tend to repeat per zone, so learning the pattern helps more than raw reflexes." },
+      { q: "What are the controls in Deep Attack?", a: "On a computer, left and right arrows to move and the space bar to fire. On a phone, a virtual stick for movement and a fire button. Your best score is saved in the browser." },
+    ],
+  },
+  jacare: {
+    pt: [
+      { q: "Como funciona o Jogo do Jacaré?", a: "É um jogo de travessia no estilo Frogger: você leva o jacaré por três faixas de rua, desviando dos carros, e depois pelo rio, pulando em troncos e tartarugas, até uma das casinhas no topo. Quando todas as casinhas estão ocupadas, a fase avança e tudo fica mais rápido." },
+      { q: "Quantas vidas eu tenho?", a: "Três. Ser atropelado ou cair na água fora de um tronco ou tartaruga custa uma vida; quando as três acabam, a partida termina." },
+      { q: "Qual é o segredo para atravessar o rio?", a: "Observe o ritmo de cada faixa antes de pular. No rio, espere o próximo tronco chegar perto em vez de pular no escuro e desconfie das tartarugas: algumas afundam de tempos em tempos." },
+      { q: "Por que o jogo se chama Jogo do Jacaré e não Frogger?", a: "Porque é uma versão própria, com um jacaré como protagonista, inspirada na mecânica de travessia que o Frogger popularizou nos fliperamas em 1981." },
+    ],
+    en: [
+      { q: "How does the Alligator Game work?", a: "It is a Frogger-style crossing game: you guide the alligator across three road lanes, dodging cars, and then across the river, hopping onto logs and turtles, until you reach one of the little homes at the top. Once every home is filled, the stage advances and everything speeds up." },
+      { q: "How many lives do I have?", a: "Three. Getting hit by a car or falling into the water off a log or turtle costs one life; when all three are gone, the run ends." },
+      { q: "What is the trick to crossing the river?", a: "Watch each lane's rhythm before you jump. On the river, wait for the next log to come close instead of jumping blind, and be wary of turtles: some of them dive from time to time." },
+      { q: "Why is it called the Alligator Game and not Frogger?", a: "Because it is its own take, starring an alligator, inspired by the crossing mechanic Frogger made famous in arcades in 1981." },
+    ],
+  },
+  tiroaoalvo: {
+    pt: [
+      { q: "O que é o Tiro ao Alvo?", a: "Um jogo de reflexo inspirado no tiro ao prato: dois canhões, um de cada lado, lançam pratos de argila, e você atira no lado certo quando o prato passa pela zona de tiro, no centro da tela. A partida é dividida em rodadas, e cada prato perdido zera a sua sequência de acertos." },
+      { q: "Como melhorar a pontaria?", a: "Não há mira: o desafio é o tempo. Observe de qual canhão o prato saiu assim que ele é lançado e deixe o dedo pronto no lado certo. Acertos seguidos montam um multiplicador, então um tiro calmo vale mais que um chute apressado." },
+      { q: "Meu recorde no Tiro ao Alvo fica salvo?", a: "Sim, a maior pontuação fica guardada no navegador do aparelho em que você jogou. Limpar os dados do site apaga esse recorde local." },
+      { q: "Funciona no celular?", a: "Funciona: no celular aparecem dois botões, um de cada lado da tela. No computador, use a seta esquerda ou A para o lado esquerdo e a seta direita ou D para o lado direito." },
+    ],
+    en: [
+      { q: "What is Target Shooting?", a: "A reflex game inspired by clay pigeon shooting: two launchers, one on each side, fire clay discs, and you shoot on the matching side when the disc crosses the firing zone in the centre of the screen. The game is split into rounds, and every missed disc resets your hit streak." },
+      { q: "How do I improve my aim?", a: "There is no aiming: the challenge is timing. Notice which launcher fired the disc as soon as it leaves and keep your finger ready on that side. Consecutive hits build a multiplier, so a calm shot is worth more than a rushed one." },
+      { q: "Is my high score saved?", a: "Yes, your best score is stored in the browser of the device you played on. Clearing the site's data erases that local record." },
+      { q: "Does it work on a phone?", a: "It does: on a phone two buttons appear, one on each side of the screen. On a computer, use the left arrow or A for the left side and the right arrow or D for the right side." },
+    ],
+  },
+  "batalha-naval": {
+    pt: [
+      { q: "Posso jogar Batalha Naval contra o computador?", a: "Sim. Há três níveis de CPU: fácil, médio e difícil. No fácil ele atira ao acaso; a partir do médio, deixa de atirar ao acaso e passa a caçar o resto de um navio assim que acerta uma parte dele." },
+      { q: "Como jogar Batalha Naval online com um amigo?", a: "Escolha o modo online, crie uma sala e mande o código para a outra pessoa. Cada um posiciona a própria frota e os tiros se alternam em tempo real." },
+      { q: "Qual é a melhor estratégia de tiro?", a: "Comece atirando em padrão de tabuleiro de xadrez, pulando uma casa: a frota tem sete navios e o menor ocupa duas casas, então esse padrão encontra qualquer um com metade dos tiros. Quando acertar, investigue as casas vizinhas até descobrir a direção do navio." },
+      { q: "Onde posicionar meus navios?", a: "Evite padrões óbvios, como todos encostados na borda ou alinhados. Espalhe a frota pelo tabuleiro e deixe espaço entre os navios, para que um acerto não entregue o vizinho." },
+    ],
+    en: [
+      { q: "Can I play Battleship against the computer?", a: "Yes. There are three CPU levels: easy, medium and hard. On easy it fires at random; from medium up it stops firing at random and hunts down the rest of a ship as soon as it hits part of it." },
+      { q: "How do I play Battleship online with a friend?", a: "Pick online mode, create a room and send the code to the other person. Each player places their own fleet and shots alternate in real time." },
+      { q: "What is the best firing strategy?", a: "Start with a checkerboard pattern, skipping every other square: the fleet has seven ships and the smallest covers two squares, so this pattern finds any of them with half the shots. Once you hit, probe the neighbouring squares until you learn the ship's direction." },
+      { q: "Where should I place my ships?", a: "Avoid obvious patterns such as all of them along the edge or lined up. Spread the fleet across the board and leave space between ships so one hit does not give away its neighbour." },
+    ],
+  },
+  brickbreaker: {
+    pt: [
+      { q: "Quantas fases tem o Brick Breaker?", a: "25 fases divididas em 5 mundos. Ao concluir um mundo, o próximo é liberado, e o jogo lembra no seu navegador até onde você chegou." },
+      { q: "Para que servem os power-ups?", a: "Alguns blocos soltam power-ups ao serem quebrados. Pegue-os com a raquete para ganhar vantagens temporárias — mas nunca deixe a bola cair só para alcançar um deles." },
+      { q: "Como controlar a direção da bola?", a: "O ponto da raquete em que a bola bate decide o ângulo: no centro ela sobe mais reta, nas pontas sai inclinada. Use as pontas para mandar a bola para os cantos e por trás das fileiras de blocos." },
+      { q: "Meu progresso fica salvo?", a: "Fica no navegador: o maior mundo liberado, a fase mais alta e o recorde de pontos são guardados no aparelho. Em outro navegador ou depois de limpar os dados do site, o progresso começa do zero." },
+    ],
+    en: [
+      { q: "How many stages does Brick Breaker have?", a: "25 stages split into 5 worlds. Finishing a world unlocks the next one, and the game remembers in your browser how far you got." },
+      { q: "What are power-ups for?", a: "Some bricks drop power-ups when they break. Catch them with the paddle for temporary advantages — but never let the ball drop just to reach one." },
+      { q: "How do I control the ball's direction?", a: "Where the ball hits the paddle decides the angle: the centre sends it up straighter, the edges send it out at a slant. Use the edges to send the ball into the corners and behind rows of bricks." },
+      { q: "Is my progress saved?", a: "In your browser: the furthest world unlocked, the highest stage and your best score are stored on the device. In another browser, or after clearing the site's data, progress starts over." },
+    ],
+  },
+  "3invader": {
+    pt: [
+      { q: "Quantas fases e chefes o 3INVADER tem?", a: "25 fases em 5 mundos, com um chefe no fim de cada mundo — cinco chefes no total. Vencer o chefe de um mundo libera o seguinte." },
+      { q: "Dá para escolher a dificuldade?", a: "Sim, a dificuldade é escolhida no menu e o jogo lembra a sua escolha, assim como o volume da música e dos efeitos, no navegador." },
+      { q: "Como sobreviver aos chefes?", a: "Passe os primeiros segundos só desviando, para ler o padrão de ataque. Cada chefe tem momentos em que fica vulnerável; concentre o fogo neles e guarde os power-ups mais fortes para essas lutas." },
+      { q: "Quais são os controles do 3INVADER?", a: "No computador, setas esquerda e direita (ou A e D) para mover a nave e barra de espaço para atirar. No celular, os botões na tela fazem o movimento e o tiro." },
+    ],
+    en: [
+      { q: "How many stages and bosses does 3INVADER have?", a: "25 stages across 5 worlds, with a boss at the end of each world — five bosses in total. Beating a world's boss unlocks the next one." },
+      { q: "Can I choose the difficulty?", a: "Yes, difficulty is picked in the menu and the game remembers your choice, along with music and sound effect volume, in your browser." },
+      { q: "How do I survive the bosses?", a: "Spend the first seconds just dodging to read the attack pattern. Every boss has moments when it is vulnerable; focus your fire there and save your strongest power-ups for those fights." },
+      { q: "What are the controls in 3INVADER?", a: "On a computer, left and right arrows (or A and D) move the ship and the space bar fires. On a phone, on-screen buttons handle movement and shooting." },
+    ],
+  },
+  kungfucastle: {
+    pt: [
+      { q: "O Kung Fu Castle já está completo?", a: "Ainda não: o jogo está em desenvolvimento ativo. Hoje ele tem cinco fases, cada uma com o seu chefe, e continua recebendo ajustes de arte, som e equilíbrio." },
+      { q: "Quando o chefe da fase aparece?", a: "Depois que você derrota um número fixo de capangas na fase. O chefe tem mais vida e um golpe especial carregado — ele anuncia o golpe antes de soltar, e essa é a sua deixa para se afastar." },
+      { q: "Como recuperar vida?", a: "A vida se recupera sozinha, devagar, com o tempo. Quando estiver com pouca energia, recue, esquive e deixe a barra subir antes de voltar para o meio dos inimigos. Você tem três vidas por partida." },
+      { q: "Quais são os controles do Kung Fu Castle?", a: "No computador: setas ou A/D para andar (toque duplo para correr), seta para baixo ou S para agachar, espaço, seta para cima ou W para pular, Z ou N para soco e X ou M para chute. Um toque duplo para o lado oposto ao que você olha faz um mortal para trás, que serve de esquiva. No celular, use o direcional e os botões na tela." },
+    ],
+    en: [
+      { q: "Is Kung Fu Castle finished?", a: "Not yet: the game is in active development. Today it has five stages, each with its own boss, and it keeps getting art, sound and balance tweaks." },
+      { q: "When does the stage boss show up?", a: "After you defeat a set number of henchmen in the stage. The boss has more health and a charged special attack — it winds up before striking, and that is your cue to back off." },
+      { q: "How do I recover health?", a: "Health slowly regenerates on its own over time. When you are low, back off, dodge and let the bar refill before diving back into the crowd. You have three lives per run." },
+      { q: "What are the controls in Kung Fu Castle?", a: "On a computer: arrows or A/D to walk (double-tap to run), down arrow or S to crouch, space, up arrow or W to jump, Z or N to punch and X or M to kick. Double-tapping away from the direction you face performs a backflip that works as a dodge. On a phone, use the on-screen pad and buttons." },
+    ],
+  },
+};
+
+/** As perguntas de um jogo no idioma pedido (lista vazia se não houver). */
+export function gameFaq(slug, locale) {
+  const entry = GAME_FAQ[slug];
+  if (!entry) return [];
+  return (locale === "en" ? entry.en : entry.pt) ?? [];
+}
