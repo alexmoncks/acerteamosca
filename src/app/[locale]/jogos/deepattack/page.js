@@ -74,7 +74,7 @@ const content = {
       {
         summary: "Como jogar",
         body: [
-          "Sua nave avança automaticamente enquanto o corredor espacial rola em sua direção. Você controla o movimento lateral e os tiros, que saem retos para cima. Encostar numa parede do corredor ou num inimigo acaba com a partida na hora. Há quatro tipos de ameaça: inimigos vermelhos, que caem com um tiro; laranja, que fazem zigue-zague; roxos, maiores, que aguentam três tiros; e asteroides cinza, que não quebram e precisam ser desviados.",
+          "Sua nave avança automaticamente enquanto o corredor espacial rola em sua direção. Você controla o movimento lateral e os tiros, que saem retos para cima. As paredes do corredor apenas seguram a nave, que não consegue atravessá-las. A partida acaba ao bater num inimigo ou num asteroide, ou quando a energia chega a zero. Há quatro tipos de ameaça: inimigos vermelhos, que caem com um tiro; laranja, que fazem zigue-zague; roxos, maiores, que aguentam três tiros; e asteroides cinza, que não quebram e precisam ser desviados.",
           "Como no River Raid, a energia da nave cai sem parar: se chegar a zero, a partida acaba. As cápsulas verdes que descem pelo corredor recarregam a energia, então vale ir buscá-las. Com a distância, o corredor rola mais rápido, os inimigos aparecem com mais frequência e os tipos mais resistentes ficam mais comuns. O objetivo é ir o mais longe possível e bater o seu próprio recorde.",
         ],
       },
@@ -89,7 +89,7 @@ const content = {
         summary: "Dicas e estratégias",
         body: [
           "Os inimigos surgem em posições sorteadas, então não adianta decorar um padrão: o que funciona é ler a tela cedo. Como os tiros sobem em linha reta, posicione a nave embaixo do alvo antes de atirar, e com os inimigos em zigue-zague espere o momento em que eles cruzam a sua linha.",
-          "Priorize eliminar os inimigos que ameaçam sua trajetória em vez de perseguir pontuação isolada, e não gaste tiros nos asteroides. Fique de olho na barra de energia: quando ela estiver baixa, vale arriscar um desvio para pegar a próxima cápsula verde. Nas partes estreitas do corredor, fique longe das paredes — um toque nelas acaba com a partida.",
+          "Priorize eliminar os inimigos que ameaçam sua trajetória em vez de perseguir pontuação isolada, e não gaste tiros nos asteroides. Fique de olho na barra de energia: quando ela estiver baixa, vale arriscar um desvio para pegar a próxima cápsula verde. Nas partes estreitas do corredor a nave fica presa entre as paredes: use esse espaço para desviar de asteroides e inimigos, porque é o choque com eles — ou a energia no zero — que acaba com a partida.",
         ],
       },
       {
@@ -109,7 +109,7 @@ const content = {
       {
         summary: "How to play",
         body: [
-          "Your ship advances automatically while the space corridor scrolls toward you. You control sideways movement and shooting, and your shots fly straight up. Touching a corridor wall or an enemy ends the run on the spot. There are four kinds of threat: red enemies that go down in one shot; orange ones that zigzag; bigger purple ones that take three shots; and grey asteroids that cannot be destroyed and must be dodged.",
+          "Your ship advances automatically while the space corridor scrolls toward you. You control sideways movement and shooting, and your shots fly straight up. The corridor walls only hold the ship in: it cannot pass through them. The run ends when you hit an enemy or an asteroid, or when energy reaches zero. There are four kinds of threat: red enemies that go down in one shot; orange ones that zigzag; bigger purple ones that take three shots; and grey asteroids that cannot be destroyed and must be dodged.",
           "As in River Raid, your ship's energy drains constantly: if it hits zero, the run is over. The green capsules drifting down the corridor refill it, so it pays to go and grab them. The further you go, the faster the corridor scrolls, the more often enemies appear and the more common the tougher types become. The goal is to get as far as you can and beat your own high score.",
         ],
       },
@@ -124,7 +124,7 @@ const content = {
         summary: "Tips and strategies",
         body: [
           "Enemies spawn at random positions, so memorising a pattern does not help: what works is reading the screen early. Since your shots go straight up, line your ship up under the target before firing, and with zigzagging enemies wait for the moment they cross your line.",
-          "Prioritize eliminating enemies that threaten your path rather than chasing isolated points, and don't waste shots on asteroids. Keep an eye on the energy bar: when it is low, it is worth a detour to grab the next green capsule. In the narrow parts of the corridor, stay away from the walls — a single touch ends the run.",
+          "Prioritize eliminating enemies that threaten your path rather than chasing isolated points, and don't waste shots on asteroids. Keep an eye on the energy bar: when it is low, it is worth a detour to grab the next green capsule. In the narrow parts of the corridor the ship is held between the walls: use that space to dodge asteroids and enemies, because it is colliding with them — or running out of energy — that ends the run.",
         ],
       },
       {
