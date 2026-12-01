@@ -147,3 +147,87 @@ check("/faq and /jogos titles leave the brand to the layout template; the brand 
   assert.match(nav, /<Link href="\/" aria-label=\{t\("brand"\)\}/);
   assert.match(nav, /<span aria-hidden="true" style=\{\{ fontSize: 22 \}\}>🩴<\/span>/);
 });
+// Checagens da R3 (M3, M4, B5, B7, B8). Acrescentadas ao final de
+// tests/conteudo-fatos.test.mjs. Travadas no código de cada jogo: se o
+// texto antigo voltar, ou se o fato no .jsx mudar, o check falha.
+
+check("Deep Attack: walls hold the ship in; the run ends on enemy, asteroid or empty energy (M3)", () => {
+  const c = jsx("DeepAttack");
+  // A nave é presa no corredor com 2 px de folga ANTES da checagem de parede.
+  assert.match(c, /g\.playerX = Math\.max\(clampSeg\.leftWall \+ 2, Math\.min\(clampSeg\.rightWall - PLAYER_W - 2, g\.playerX\)\)/);
+  assert.match(c, /if \(shipLeft < clampSeg\.leftWall \|\| shipRight > clampSeg\.rightWall\)/);
+  assert.match(c, /g\.energy <= 0/);
+  assert.match(c, /aabb\(playerBox, \{ x: e\.x, y: e\.y, w: et\.w, h: et\.h \}\)/);
+  // Inimigos e asteroides entram no mesmo laço (asteroid é um ENEMY_TYPES).
+  assert.match(c, /asteroid: \{ w: 28, h: 28, hp: Infinity/);
+  semFrases("deepattack", /Encostar numa parede do corredor|Touching a corridor wall or an enemy ends|um toque nelas acaba|a single touch ends the run|batida, numa parede do corredor|crash, into a corridor wall|desvie das paredes e dos asteroides|dodge the walls and asteroids/i);
+  const t = textos("deepattack");
+  assert.match(t, /paredes do corredor apenas seguram/);
+  assert.match(t, /walls only hold the ship/);
+  assert.match(t, /bater num inimigo ou num asteroide/);
+  assert.match(t, /hit an enemy or an asteroid/);
+  assert.match(t, /energia chega a zero|energia, que cai sem parar, chega a zero/);
+  assert.match(t, /energy reaches zero|energy, which drains constantly, hits zero/);
+});
+
+check("Tiro ao Alvo: 3 rounds of 10; a miss resets the streak; points cap at the 4th hit (M4, B8)", () => {
+  const c = jsx("TiroAoAlvo");
+  assert.match(c, /const PLATES_PER_ROUND = 10;/);
+  assert.match(c, /const TOTAL_ROUNDS = 3;/);
+  assert.match(c, /const STREAK_POINTS = \[100, 200, 300, 500\];/);
+  // Errar só zera a sequência; o fim vem depois da 3ª rodada.
+  assert.match(c, /plate\.missed = true;[\s\S]*?gs\.streak = 0;/);
+  assert.match(c, /if \(gs\.round < TOTAL_ROUNDS - 1\) \{[\s\S]*?endGameRef\.current\(\);/);
+  semFrases("tiroaoalvo", /Errar três vezes encerra|Miss three times and the game is over|4x e assim por diante|4x combo and beyond|um erro dói menos que três seguidos|one miss hurts less than three in a row/i);
+  const t = textos("tiroaoalvo");
+  assert.match(t, /três rodadas de dez pratos/);
+  assert.match(t, /three rounds of ten (disks|discs)/);
+  assert.match(t, /não encerra o jogo|só termina no fim da terceira rodada/);
+  assert.match(t, /does not end the game|only ends after the third round/);
+  assert.match(t, /até o 4º|deixam de subir no 4º|no 4º acerto/);
+  assert.match(t, /up to the 4th|stop rising on the 4th|stops increasing/);
+});
+
+check("Batalha Naval: click to place; fleet is carrier, battleship, cruiser and submarine (B5)", () => {
+  const c = jsx("BatalhaNaval");
+  assert.match(c, /\{ id: "carrier", nameKey: "shipCarrier", size: 5, count: 1/);
+  assert.match(c, /\{ id: "battleship", nameKey: "shipBattleship", size: 4, count: 1/);
+  assert.match(c, /\{ id: "cruiser", nameKey: "shipCruiser", size: 3, count: 2/);
+  assert.match(c, /\{ id: "submarine", nameKey: "shipSubmarine", size: 2, count: 3/);
+  assert.match(c, /const TOTAL_SHIPS = 7;/);
+  assert.match(c, /const handlePlacementCellClick = useCallback/);
+  assert.ok(!/onDrag|draggable|onDragStart/.test(c), "o posicionamento ganhou arrastar: revise o texto");
+  const nomes = source("src/messages/pt.json");
+  assert.match(nomes, /"shipCarrier": "Porta-avioes"/);
+  assert.match(nomes, /"shipBattleship": "Navio de Guerra"/);
+  assert.match(nomes, /"shipCruiser": "Cruzador"/);
+  assert.match(nomes, /"shipSubmarine": "Submarino"/);
+  semFrases("batalha-naval", /arraste ou clique|drag or click|contratorpedeiros|destroyers, submarines/i);
+  const t = textos("batalha-naval");
+  assert.match(t, /porta-aviões \(5 casas\)/);
+  assert.match(t, /navio de guerra \(4\)/);
+  assert.match(t, /dois cruzadores \(3\)/);
+  assert.match(t, /três submarinos \(2\)/);
+  assert.match(t, /one carrier \(5 squares\)/);
+  assert.match(t, /two cruisers \(3\)/);
+  assert.match(t, /three submarines \(2\)/);
+  assert.match(t, /selecione o navio e clique no grid/);
+  assert.match(t, /select the ship and click the grid/);
+});
+
+check("Kung Fu Castle: no player combo; punch and kick have their own damage and knockback (B7)", () => {
+  const c = jsx("KungFuCastle");
+  assert.match(c, /punch:\s*\{ duration: 20,[\s\S]*?dmg: 1 \}/);
+  assert.match(c, /kick:\s*\{ duration: 24,[\s\S]*?dmg: 2 \}/);
+  // O dano de um golpe comum vem de atk.dmg, não de um multiplicador de combo.
+  assert.match(c, /e\.hp -= atk\.dmg \|\| 1;/);
+  assert.match(c, /e\.x \+= player\.facing \* \(isSpecial \? 30 : 14\);/);
+  // Não há multiplicador de combo do jogador; "ninja-combo" é animação de chefe.
+  assert.ok(!/player\.combo|comboMultiplier|comboDmg|combo_damage/.test(c));
+  semFrases("kungfucastle", /combos que causam mais dano|combos that deal more damage|combos de soco e chute|punch-and-kick combos/i);
+  const t = textos("kungfucastle");
+  assert.match(t, /chute causa mais dano e tem mais alcance que o soco/);
+  assert.match(t, /kick deals more damage and has more reach than a punch/);
+  assert.match(t, /cada golpe empurra o inimigo|Cada acerto empurra o inimigo/);
+  assert.match(t, /each hit pushes the enemy|Each successful hit pushes the enemy/);
+});
