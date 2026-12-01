@@ -55,7 +55,7 @@ const GROUPS = {
         p: "Partidas de segundos, em que vence quem reage mais rápido. Bons para uma pausa curta.",
         games: [
           { slug: "acerteamosca", name: "Acerte a Mosca", d: "O jogo que deu nome ao site: uma mosca voa pela tela, cada vez mais rápido, e você tem 30 segundos para acertá-la com o chinelo o máximo de vezes. Acertos seguidos montam um combo que multiplica os pontos, e qualquer clique errado o zera." },
-          { slug: "tiroaoalvo", name: "Tiro ao Alvo", d: "Dois canhões lançam pratos de argila, um de cada lado. Não há mira: você atira no lado certo quando o prato cruza a zona de tiro. Acertos em sequência aumentam o multiplicador." },
+          { slug: "tiroaoalvo", name: "Tiro ao Alvo", d: "Dois canhões lançam pratos de argila, um de cada lado. Não há mira: você atira no lado certo quando o prato cruza a zona de tiro. A partida tem três rodadas de dez pratos; a sequência zera no erro, e os pontos deixam de subir no 4º acerto seguido." },
         ],
       },
       {
@@ -112,7 +112,7 @@ const GROUPS = {
         p: "Matches that last seconds, won by whoever reacts fastest. Good for a short break.",
         games: [
           { slug: "acerteamosca", name: "Nailed the Fly", d: "The game the site is named after: a fly buzzes around the screen, faster and faster, and you have 30 seconds to swat it with a flip-flop as many times as you can. Consecutive hits build a combo that multiplies your points, and any missed click resets it." },
-          { slug: "tiroaoalvo", name: "Target Shooting", d: "Two launchers fire clay discs, one on each side. There is no aiming: you shoot on the right side when the disc crosses the firing zone. Hits in a row raise the multiplier." },
+          { slug: "tiroaoalvo", name: "Target Shooting", d: "Two launchers fire clay discs, one on each side. There is no aiming: you shoot on the right side when the disc crosses the firing zone. A match has three rounds of ten discs; a miss resets the streak, and the points stop rising on the 4th hit in a row." },
         ],
       },
       {

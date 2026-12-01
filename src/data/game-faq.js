@@ -143,14 +143,14 @@ export const GAME_FAQ = {
   },
   tiroaoalvo: {
     pt: [
-      { q: "O que é o Tiro ao Alvo?", a: "Um jogo de reflexo inspirado no tiro ao prato: dois canhões, um de cada lado, lançam pratos de argila, e você atira no lado certo quando o prato passa pela zona de tiro, no centro da tela. A partida é dividida em rodadas, e cada prato perdido zera a sua sequência de acertos." },
-      { q: "Como melhorar a pontaria?", a: "Não há mira: o desafio é o tempo. Observe de qual canhão o prato saiu assim que ele é lançado e deixe o dedo pronto no lado certo. Acertos seguidos montam um multiplicador, então um tiro calmo vale mais que um chute apressado." },
+      { q: "O que é o Tiro ao Alvo?", a: "Um jogo de reflexo inspirado no tiro ao prato: dois canhões, um de cada lado, lançam pratos de argila, e você atira no lado certo quando o prato passa pela zona de tiro, no centro da tela. A partida tem três rodadas de dez pratos, e cada prato perdido zera a sua sequência de acertos; o jogo só termina no fim da terceira rodada." },
+      { q: "Como melhorar a pontaria?", a: "Não há mira: o desafio é o tempo. Observe de qual canhão o prato saiu assim que ele é lançado e deixe o dedo pronto no lado certo. Acertos seguidos aumentam os pontos de cada prato até o 4º, e daí a pontuação por prato não sobe mais, então um tiro calmo vale mais que um chute apressado." },
       { q: "Meu recorde no Tiro ao Alvo fica salvo?", a: "Sim, a maior pontuação fica guardada no navegador do aparelho em que você jogou. Limpar os dados do site apaga esse recorde local." },
       { q: "Funciona no celular?", a: "Funciona: no celular aparecem dois botões, um de cada lado da tela. No computador, use a seta esquerda ou A para o lado esquerdo e a seta direita ou D para o lado direito." },
     ],
     en: [
-      { q: "What is Target Shooting?", a: "A reflex game inspired by clay pigeon shooting: two launchers, one on each side, fire clay discs, and you shoot on the matching side when the disc crosses the firing zone in the centre of the screen. The game is split into rounds, and every missed disc resets your hit streak." },
-      { q: "How do I improve my aim?", a: "There is no aiming: the challenge is timing. Notice which launcher fired the disc as soon as it leaves and keep your finger ready on that side. Consecutive hits build a multiplier, so a calm shot is worth more than a rushed one." },
+      { q: "What is Target Shooting?", a: "A reflex game inspired by clay pigeon shooting: two launchers, one on each side, fire clay discs, and you shoot on the matching side when the disc crosses the firing zone in the centre of the screen. A match has three rounds of ten discs, and every missed disc resets your hit streak; the game only ends after the third round." },
+      { q: "How do I improve my aim?", a: "There is no aiming: the challenge is timing. Notice which launcher fired the disc as soon as it leaves and keep your finger ready on that side. Consecutive hits raise the points per disc up to the 4th, and from then on the score per disc stops increasing, so a calm shot is worth more than a rushed one." },
       { q: "Is my high score saved?", a: "Yes, your best score is stored in the browser of the device you played on. Clearing the site's data erases that local record." },
       { q: "Does it work on a phone?", a: "It does: on a phone two buttons appear, one on each side of the screen. On a computer, use the left arrow or A for the left side and the right arrow or D for the right side." },
     ],

@@ -75,7 +75,7 @@ const content = {
         summary: "Como jogar",
         body: [
           "A tela mostra dois canhões — um à esquerda e um à direita. Cada um lança pratos de argila em trajetórias curvas distintas. Quando um prato atinge a zona de tiro — a área central da tela — você deve pressionar o botão correspondente ao lado de onde o prato veio para acertá-lo.",
-          "Errar três vezes encerra o jogo. Acertar pratos em sequência sem errar constrói um multiplicador de pontuação: combo de 2x, 3x, 4x e assim por diante. Quanto maior o combo, mais pontos cada prato acertado vale. Os pratos ficam mais rápidos conforme o nível avança — concentração e antecipação são fundamentais.",
+          "A partida tem três rodadas de dez pratos; cada prato perdido zera a sequência de acertos, mas não encerra o jogo — ele só termina no fim da terceira rodada. Acertos seguidos aumentam os pontos de cada prato até o 4º, e daí a pontuação por prato não sobe mais. Os pratos ficam mais rápidos a cada rodada — concentração e antecipação são fundamentais.",
         ],
       },
       {
@@ -89,7 +89,7 @@ const content = {
         summary: "Dicas e estratégias",
         body: [
           "A dica mais importante é apertar o botão um instante ANTES de o prato chegar ao centro — o seu reflexo humano tem uma pequena latência que você precisa compensar. Nos níveis iniciais, acerte todos os pratos para construir o maior combo possível antes que a velocidade aumente.",
-          "Quando dois pratos aparecerem ao mesmo tempo (um de cada lado), foque no que está mais próximo da zona de tiro primeiro. Em níveis avançados, se estiver com dificuldade, priorize o lado em que você erra menos e ignore o outro — um erro dói menos que três seguidos. O multiplicador de combo é a chave para pontuações altas: não quebre a sequência.",
+          "Quando dois pratos aparecerem ao mesmo tempo (um de cada lado), foque no que está mais próximo da zona de tiro primeiro. Em níveis avançados, se estiver com dificuldade, priorize o lado em que você erra menos e deixe o outro: um prato perdido só zera a sequência, e ainda dá para recuperar pontos no resto da rodada. Manter a sequência até o 4º acerto, quando os pontos deixam de subir, é a chave para pontuações altas.",
         ],
       },
       {
@@ -110,7 +110,7 @@ const content = {
         summary: "How to play",
         body: [
           "The screen shows two launchers — one on the left and one on the right. Each fires clay disks along different curved trajectories. When a disk reaches the shooting zone — the center area of the screen — press the button corresponding to the side the disk came from to hit it.",
-          "Miss three times and the game is over. Hit disks in consecutive succession to build a score multiplier: 2x, 3x, 4x combo and beyond. The higher your combo, the more points each hit scores. Disks fly faster as the level increases — anticipation and focus are everything.",
+          "A match has three rounds of ten disks; each missed disk resets your hit streak, but it does not end the game — that only happens after the third round. Consecutive hits raise the points per disk up to the 4th, and from then on the score per disk stops increasing. Disks fly faster each round — anticipation and focus are everything.",
         ],
       },
       {
@@ -124,7 +124,7 @@ const content = {
         summary: "Tips and strategies",
         body: [
           "The most important tip: press the button a split second BEFORE the disk reaches the center — your human reaction time has a small delay that you need to compensate for. In early levels, hit every disk to build the biggest possible combo before the speed ramps up.",
-          "When two disks appear simultaneously — one from each side — focus on the one closer to the shooting zone first. In advanced levels, if you're struggling, prioritize the side you miss less often and let the other go — one miss hurts less than three in a row. The combo multiplier is the key to high scores: never break the chain.",
+          "When two disks appear simultaneously — one from each side — focus on the one closer to the shooting zone first. In advanced levels, if you're struggling, prioritize the side you miss less often and let the other go: a missed disk only resets the streak, and you can still make points back in the rest of the round. Holding the streak up to the 4th hit, when the points stop rising, is the key to high scores.",
         ],
       },
       {
