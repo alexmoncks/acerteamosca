@@ -36,6 +36,13 @@ export const INSTITUTIONAL_PATHS = [
 ];
 
 /**
+ * Páginas de conteúdo do site inteiro (auditoria AdSense de 01/12/2026):
+ * o catálogo de jogos e as perguntas frequentes. Estão no menu do topo e no
+ * rodapé, e entram no sitemap.
+ */
+export const CONTENT_PATHS = ["/jogos", "/faq"];
+
+/**
  * Jogos publicados. O Kung Fu Castle fica de fora enquanto estiver em teste
  * (a página dele é noindex); para publicar, acrescente "kungfucastle" aqui.
  */
@@ -47,6 +54,7 @@ export const GAME_SLUGS = [
 
 export const INDEXABLE_PATHS = [
   "/",
+  ...CONTENT_PATHS,
   ...GAME_SLUGS.map((slug) => `/jogos/${slug}`),
   ...INSTITUTIONAL_PATHS,
 ];
