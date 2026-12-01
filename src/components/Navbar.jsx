@@ -40,13 +40,15 @@ export default function Navbar() {
       padding: "0 20px",
       zIndex: 1000,
     }}>
-      <Link href="/" style={{
+      {/* aria-label: abaixo de 480px o texto da marca some (display:none em
+          .nav-brand-text) e sobraria só o emoji, lido como "sandália". */}
+      <Link href="/" aria-label={t("brand")} style={{
         display: "flex",
         alignItems: "center",
         gap: 10,
         textDecoration: "none",
       }}>
-        <span style={{ fontSize: 22 }}>🩴</span>
+        <span aria-hidden="true" style={{ fontSize: 22 }}>🩴</span>
         <span className="nav-brand-text" style={{
           fontFamily: "'Press Start 2P', monospace",
           fontSize: 11,

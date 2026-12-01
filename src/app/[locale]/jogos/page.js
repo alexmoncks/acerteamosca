@@ -18,9 +18,10 @@ import { jsonLdHtml } from "@/lib/json-ld";
 export async function generateMetadata({ params }) {
   const { locale } = await params;
   const isPt = locale === "pt";
-  const title = isPt
-    ? "Todos os jogos online grátis | Acerte a Mosca"
-    : "All free online games | Nailed The Fly";
+  // Sem a marca: o titleTemplate do layout ("%s | Acerte a Mosca") já a
+  // acrescenta no <title>. O og:title não passa pelo template e leva a marca.
+  const title = isPt ? "Todos os jogos online grátis" : "All free online games";
+  const ogTitle = `${title} | ${siteName(locale)}`;
   const description = isPt
     ? "Catálogo completo do Acerte a Mosca: jogos de reflexo, arcade, puzzle e clássicos com multiplayer online. O que é cada jogo, os modos e para quem ele é."
     : "The full Nailed The Fly catalogue: reflex, arcade, puzzle and classic games with online multiplayer. What each game is, its modes and who it is for.";
@@ -34,7 +35,7 @@ export async function generateMetadata({ params }) {
       locale: isPt ? "pt_BR" : "en_US",
       url: localeUrl(locale, "/jogos"),
       siteName: siteName(locale),
-      title,
+      title: ogTitle,
       description,
       images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: siteName(locale) }],
     },
