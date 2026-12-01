@@ -151,23 +151,24 @@ check("/faq and /jogos titles leave the brand to the layout template; the brand 
 // tests/conteudo-fatos.test.mjs. Travadas no código de cada jogo: se o
 // texto antigo voltar, ou se o fato no .jsx mudar, o check falha.
 
-check("Deep Attack: walls hold the ship in; the run ends on enemy, asteroid or empty energy (M3)", () => {
+check("Deep Attack: touching a wall ends the run; the ship still cannot pass through (R4)", () => {
   const c = jsx("DeepAttack");
-  // A nave é presa no corredor com 2 px de folga ANTES da checagem de parede.
-  assert.match(c, /g\.playerX = Math\.max\(clampSeg\.leftWall \+ 2, Math\.min\(clampSeg\.rightWall - PLAYER_W - 2, g\.playerX\)\)/);
-  assert.match(c, /if \(shipLeft < clampSeg\.leftWall \|\| shipRight > clampSeg\.rightWall\)/);
+  assert.match(c, /shipHitsWall\(unclampedX, clampSeg\.leftWall, clampSeg\.rightWall\)/);
+  assert.match(c, /clampPlayerX\(unclampedX, clampSeg\.leftWall, clampSeg\.rightWall\)/);
+  assert.match(c, /if \(hitWall\)/);
   assert.match(c, /g\.energy <= 0/);
   assert.match(c, /aabb\(playerBox, \{ x: e\.x, y: e\.y, w: et\.w, h: et\.h \}\)/);
-  // Inimigos e asteroides entram no mesmo laço (asteroid é um ENEMY_TYPES).
   assert.match(c, /asteroid: \{ w: 28, h: 28, hp: Infinity/);
-  semFrases("deepattack", /Encostar numa parede do corredor|Touching a corridor wall or an enemy ends|um toque nelas acaba|a single touch ends the run|batida, numa parede do corredor|crash, into a corridor wall|desvie das paredes e dos asteroides|dodge the walls and asteroids/i);
+  semFrases("deepattack", /apenas seguram a nave|only hold the ship in|fica presa no corredor; desvie dos asteroides|held inside the corridor; dodge asteroids/i);
   const t = textos("deepattack");
-  assert.match(t, /paredes do corredor apenas seguram/);
-  assert.match(t, /walls only hold the ship/);
-  assert.match(t, /bater num inimigo ou num asteroide/);
-  assert.match(t, /hit an enemy or an asteroid/);
-  assert.match(t, /energia chega a zero|energia, que cai sem parar, chega a zero/);
-  assert.match(t, /energy reaches zero|energy, which drains constantly, hits zero/);
+  assert.match(t, /encostar nelas acaba a partida|encostar nela acaba a partida|encostar numa parede do corredor/);
+  assert.match(t, /touching them ends the run|touching it ends the run|touch a corridor wall/);
+  assert.match(t, /não (deixam a nave atravessar|atravessa a parede|atravessa o muro)/);
+  assert.match(t, /cannot pass through|do not let the ship pass through/);
+  assert.match(t, /inimigo ou num asteroide/);
+  assert.match(t, /enemy or an asteroid/);
+  assert.match(t, /energia chega a zero|energia, que cai sem parar, chega a zero|energia no zero/);
+  assert.match(t, /energy reach zero|energy, which drains constantly, hits zero|running out of energy/);
 });
 
 check("Tiro ao Alvo: 3 rounds of 10; a miss resets the streak; points cap at the 4th hit (M4, B8)", () => {

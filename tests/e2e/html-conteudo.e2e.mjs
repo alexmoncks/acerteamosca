@@ -42,7 +42,7 @@ const DESMENTIDAS = [
   /move-se horizontalmente|moves horizontally along the bottom/i,
   /sem download, sem cadastro|no download, no sign-up/i,
   /offline/i,
-  /Encostar numa parede do corredor|Touching a corridor wall or an enemy ends|um toque nelas acaba|a single touch ends the run|batida, numa parede do corredor|crash, into a corridor wall|desvie das paredes e dos asteroides|dodge the walls and asteroids/i,
+  /apenas seguram a nave|only hold the ship in|fica presa no corredor; desvie dos asteroides|held inside the corridor; dodge asteroids/i,
   /Errar três vezes encerra|Miss three times and the game is over|4x e assim por diante|4x combo and beyond|um erro dói menos que três seguidos|one miss hurts less than three in a row/i,
   /arraste ou clique|drag or click|contratorpedeiros|destroyers, submarines/i,
   /combos que causam mais dano|combos that deal more damage|combos de soco e chute|punch-and-kick combos/i,
