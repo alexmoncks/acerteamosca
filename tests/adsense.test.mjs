@@ -538,14 +538,16 @@ check("game pages: game_footer is the last thing, right after GameInfo (Kung Fu 
   }
 });
 
-check("home: home_top between the 3INVADER highlight and the games grid; home_bottom after the FAQ", () => {
+check("home: home_top between the featured banners and the games grid; home_bottom after the FAQ", () => {
   const src = semComentarios(source("src/app/[locale]/HomeClient.jsx"));
   const top = src.indexOf('<AdBanner placement="home_top" />');
   const bottom = src.indexOf('<AdBanner placement="home_bottom" />');
-  const destaqueFim = src.indexOf("</Link>");
+  const invader = src.indexOf('href="/jogos/3invader"');
+  const kungfu = src.indexOf('href="/jogos/kungfucastle"');
   const grade = src.indexOf("slugs.map(");
   const faqFim = src.lastIndexOf("</section>");
-  assert.ok(top > destaqueFim && top < grade, "home_top fora do lugar");
+  assert.ok(invader !== -1 && kungfu !== -1, "faltou banner de destaque");
+  assert.ok(invader < top && kungfu < top && top < grade, "home_top fora do lugar");
   assert.ok(bottom > faqFim, "home_bottom antes do fim do FAQ");
   assert.match(src.slice(faqFim), /^<\/section>\s*<AdBanner placement="home_bottom" \/>\s*<\/div>/);
 });

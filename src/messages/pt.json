@@ -20,6 +20,13 @@
       "line3": "A humanidade depende de você.",
       "cta": "JOGAR AGORA"
     },
+    "bannerKungfu": {
+      "title": "KUNG FU CASTLE",
+      "line1": "Enfrente hordas de inimigos e salve a princesa no castelo.",
+      "line2": "5 andares. 5 chefes. 3 vidas.",
+      "line3": "Só o que você aprendeu a fazer com as mãos.",
+      "cta": "JOGAR AGORA"
+    },
     "games": {
       "acerteamosca": { "name": "Acerte a Mosca", "desc": "Mate o mosquito com o chinelo antes que o tempo acabe!" },
       "pong": { "name": "Pong", "desc": "Clássico dos clássicos! Jogue contra o CPU, um amigo local ou online." },

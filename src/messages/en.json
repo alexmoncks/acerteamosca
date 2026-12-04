@@ -20,6 +20,13 @@
       "line3": "Humanity depends on you.",
       "cta": "PLAY NOW"
     },
+    "bannerKungfu": {
+      "title": "KUNG FU CASTLE",
+      "line1": "Fight through hordes of enemies and save the princess in the castle.",
+      "line2": "5 floors. 5 bosses. 3 lives.",
+      "line3": "Only what you learned to do with your hands.",
+      "cta": "PLAY NOW"
+    },
     "games": {
       "acerteamosca": { "name": "Nailed the Fly", "desc": "Swat the mosquito with the slipper before time runs out!" },
       "pong": { "name": "Pong", "desc": "The classic of classics! Play against CPU, a local friend, or online." },

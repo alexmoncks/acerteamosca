@@ -3,6 +3,8 @@
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import AdBanner from "@/components/AdBanner";
+import FeaturedGameBanner from "@/components/FeaturedGameBanner";
+import KungFuVitrine from "@/components/games/KungFuVitrine";
 
 const slugs = [
   { slug: "acerteamosca", emoji: "🦟", cor: "#00f0ff", destaque: true },
@@ -62,113 +64,44 @@ export default function HomeClient() {
         {t("subtitle")}
       </p>
 
-      {/* 3INVADER Cinematic Banner */}
-      <Link href="/jogos/3invader" style={{ textDecoration: "none", maxWidth: 900, width: "100%", marginBottom: 20 }}>
-        <div
-          style={{
-            position: "relative",
-            overflow: "hidden",
-            borderRadius: 12,
-            border: "2px solid #9a50d0",
-            boxShadow: "0 0 30px rgba(154,80,208,0.3)",
-            background: "#0a0a1a",
-            minHeight: 180,
-          }}
-        >
-          <div
-            style={{
-              position: "absolute",
-              inset: 0,
-              backgroundImage: "url(/images/3invader/intro-4.jpg)",
-              backgroundSize: "cover",
-              backgroundPosition: "center",
-            }}
+      {/*
+        Dois banners empilhados, no mesmo componente. Lado a lado apertaria
+        o título e o texto a 900px; um carrossel esconderia um dos CTAs.
+        No mobile a coluna já é o layout natural.
+      */}
+      <FeaturedGameBanner
+        href="/jogos/3invader"
+        title={t("banner3invader.title")}
+        line1={t("banner3invader.line1")}
+        line2={t("banner3invader.line2")}
+        line3={t("banner3invader.line3")}
+        cta={t("banner3invader.cta")}
+        accent="#9a50d0"
+        titleColor="#d4a0e8"
+        backgroundImage="/images/3invader/intro-4.jpg"
+        floatArt
+        art={
+          <img
+            src="/images/3invader/ship.png"
+            alt="ARROW-7"
+            width={96}
+            height={72}
           />
-          <div
-            style={{
-              position: "absolute",
-              inset: 0,
-              background: "linear-gradient(to right, rgba(5,5,16,0.92), rgba(5,5,16,0.4))",
-            }}
-          />
-          <div
-            style={{
-              position: "relative",
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "space-between",
-              padding: "24px 32px",
-              minHeight: 180,
-            }}
-          >
-            <div style={{ flex: 1, minWidth: 0 }}>
-              <h2
-                style={{
-                  fontFamily: "'Press Start 2P', monospace",
-                  fontSize: 22,
-                  color: "#d4a0e8",
-                  textShadow: "0 0 20px rgba(154,80,208,0.5)",
-                  marginBottom: 8,
-                  letterSpacing: 3,
-                }}
-              >
-                {t("banner3invader.title")}
-              </h2>
-              <p
-                style={{
-                  fontFamily: "'Fira Code', monospace",
-                  fontSize: 12,
-                  color: "#ccd6f6",
-                  lineHeight: 1.8,
-                  marginBottom: 16,
-                  maxWidth: 400,
-                }}
-              >
-                {t("banner3invader.line1")}
-                <br />
-                {t("banner3invader.line2")}
-                <br />
-                {t("banner3invader.line3")}
-              </p>
-              <span
-                style={{
-                  display: "inline-block",
-                  fontFamily: "'Press Start 2P', monospace",
-                  fontSize: 9,
-                  color: "#020824",
-                  background: "#9a50d0",
-                  borderRadius: 6,
-                  padding: "8px 20px",
-                  letterSpacing: 2,
-                  boxShadow: "0 0 15px rgba(154,80,208,0.4)",
-                }}
-              >
-                {t("banner3invader.cta")} &gt;&gt;
-              </span>
-            </div>
-            <div style={{ marginLeft: 24, flexShrink: 0 }}>
-              <img
-                src="/images/3invader/ship.png"
-                alt="ARROW-7"
-                width={96}
-                height={72}
-                style={{
-                  imageRendering: "pixelated",
-                  filter: "drop-shadow(0 0 12px rgba(0,240,255,0.5))",
-                  animation: "invBannerFloat 3s ease-in-out infinite",
-                }}
-              />
-            </div>
-          </div>
-        </div>
-      </Link>
-
-      <style>{`
-        @keyframes invBannerFloat {
-          0%, 100% { transform: translateY(0px); }
-          50% { transform: translateY(-8px); }
         }
-      `}</style>
+      />
+
+      <FeaturedGameBanner
+        href="/jogos/kungfucastle"
+        title={t("bannerKungfu.title")}
+        line1={t("bannerKungfu.line1")}
+        line2={t("bannerKungfu.line2")}
+        line3={t("bannerKungfu.line3")}
+        cta={t("bannerKungfu.cta")}
+        accent="#ffb000"
+        titleColor="#ffd36a"
+        backgroundImage="/images/kungfucastle/apresentacao/cena-01-titulo.png"
+        art={<KungFuVitrine escala={3} />}
+      />
 
       <AdBanner placement="home_top" />
 

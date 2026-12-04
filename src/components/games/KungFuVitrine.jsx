@@ -11,17 +11,20 @@
 //
 // O que este arquivo faz é desenhar. A ordem dos golpes e a conta do tempo
 // vivem em kungfu-vitrine.js, onde podem ser conferidas sem navegador.
+//
+// A home reusa este mesmo componente no banner de destaque, só mudando a
+// escala. prefers-reduced-motion continua no primeiro quadro do idle.
 
 import { useEffect, useRef, useState } from "react";
 import { PLAYER_ANIMS, PLAYER_FRAME_H } from "./kungfu-assets";
 import { SEQUENCIA, montarPlano, quadroEm } from "./kungfu-vitrine";
 
 /** 48px de folha viram 72px na tela — cabe nos 80 de altura da caixa do menu. */
-const ESCALA = 1.5;
+const ESCALA_MENU = 1.5;
 
 const NOMES = [...new Set(SEQUENCIA)];
 
-export default function KungFuVitrine() {
+export default function KungFuVitrine({ escala = ESCALA_MENU }) {
   const alvo = useRef(null);
   const [plano, setPlano] = useState(null);
 
@@ -82,21 +85,22 @@ export default function KungFuVitrine() {
       const el = alvo.current;
       if (el) {
         el.style.backgroundImage = `url(${PLAYER_ANIMS[anim].src})`;
-        el.style.backgroundPosition = `${-quadro * PLAYER_FRAME_H * ESCALA}px 0`;
+        el.style.backgroundPosition = `${-quadro * PLAYER_FRAME_H * escala}px 0`;
       }
       raf = requestAnimationFrame(passo);
     };
 
     raf = requestAnimationFrame(passo);
     return () => cancelAnimationFrame(raf);
-  }, [plano]);
+  }, [plano, escala]);
 
-  const lado = PLAYER_FRAME_H * ESCALA;
+  const lado = PLAYER_FRAME_H * escala;
 
   return (
     <div
       ref={alvo}
       aria-hidden="true"
+      className="kungfu-vitrine"
       style={{
         width: lado,
         height: lado,

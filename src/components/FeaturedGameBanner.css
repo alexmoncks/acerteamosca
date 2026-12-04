@@ -1,0 +1,132 @@
+.featured-game-banner {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  max-width: 900px;
+  width: 100%;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  border: 2px solid;
+  background: #0a0a1a;
+  min-height: 180px;
+  text-decoration: none;
+}
+
+.featured-game-banner__bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+}
+
+.featured-game-banner__shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(5, 5, 16, 0.92), rgba(5, 5, 16, 0.4));
+}
+
+.featured-game-banner__inner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 32px;
+  min-height: 180px;
+}
+
+.featured-game-banner__copy {
+  flex: 1;
+  min-width: 0;
+}
+
+.featured-game-banner__title {
+  font-family: "Press Start 2P", monospace;
+  font-size: 22px;
+  margin: 0 0 8px;
+  letter-spacing: 3px;
+  line-height: 1.35;
+}
+
+.featured-game-banner__lines {
+  font-family: "Fira Code", monospace;
+  font-size: 12px;
+  color: #ccd6f6;
+  line-height: 1.8;
+  margin: 0 0 16px;
+  max-width: 400px;
+}
+
+.featured-game-banner__cta {
+  display: inline-block;
+  font-family: "Press Start 2P", monospace;
+  font-size: 9px;
+  color: #020824;
+  border-radius: 6px;
+  padding: 8px 20px;
+  letter-spacing: 2px;
+}
+
+.featured-game-banner__art {
+  margin-left: 24px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.featured-game-banner__art img {
+  image-rendering: pixelated;
+  filter: drop-shadow(0 0 12px rgba(0, 240, 255, 0.5));
+}
+
+.featured-game-banner__art .kungfu-vitrine {
+  filter: drop-shadow(0 0 10px rgba(255, 176, 0, 0.45));
+}
+
+.featured-game-banner__float {
+  animation: featuredBannerFloat 3s ease-in-out infinite;
+}
+
+@keyframes featuredBannerFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .featured-game-banner__float {
+    animation: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .featured-game-banner__inner {
+    padding: 18px 16px;
+    min-height: 160px;
+  }
+
+  .featured-game-banner__title {
+    font-size: 13px;
+    letter-spacing: 1px;
+  }
+
+  .featured-game-banner__lines {
+    font-size: 11px;
+    margin-bottom: 12px;
+  }
+
+  .featured-game-banner__cta {
+    font-size: 8px;
+    padding: 8px 14px;
+  }
+
+  .featured-game-banner__art {
+    margin-left: 10px;
+    transform: scale(0.78);
+    transform-origin: center right;
+  }
+}
